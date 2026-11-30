@@ -1,7 +1,51 @@
 {
-  "updated": "2026-11-29T20:14:12Z",
-  "new_count": 0,
+  "updated": "2026-11-30T07:29:01Z",
+  "new_count": 4,
   "articles": [
+    {
+      "id": "d03339fe",
+      "title": "रबी सीजन में मटर की इन 3 किस्मों की करें खेती, 160 क्विंटल तक है उपज क्षमता",
+      "summary": "रबी सीजन में मटर की इन 3 किस्मों की करें खेती, 160 क्विंटल तक है उपज क्षमता",
+      "level": "central",
+      "category": "general",
+      "date": "2026-11-30",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/crop-cultivation/cultivate-these-3-pea-varieties-during-the-rabi-season-they-have-a-yield-potential-of-up-to-160-quintals/",
+      "important": false
+    },
+    {
+      "id": "e47ea1a3",
+      "title": "रायसेन के किसानों को जागरूक करने निकला कृषि विभाग का प्रचार रथ, विधायक ने दिखाई हरी झंडी",
+      "summary": "रायसेन के किसानों को जागरूक करने निकला कृषि विभाग का प्रचार रथ, विधायक ने दिखाई हरी झंडी",
+      "level": "state",
+      "category": "general",
+      "date": "2026-11-30",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/agriculture-departments-publicity-vehicle-aimed-at-raising-awareness-among-farmers-in-raisen-flagged-off-by-the-mla/",
+      "important": false
+    },
+    {
+      "id": "3790895d",
+      "title": "अरहर की फसल में फूल आने पर किसान न करें लापरवाही, अच्छी पैदावार के लिए करें ये उपाय",
+      "summary": "अरहर की फसल में फूल आने पर किसान न करें लापरवाही, अच्छी पैदावार के लिए करें ये उपाय",
+      "level": "state",
+      "category": "general",
+      "date": "2026-11-30",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-should-not-be-negligent-when-the-pigeon-pea-arhar-crop-reaches-the-flowering-stage-follow-these-measures-to-ensure-a-good-yield/",
+      "important": false
+    },
+    {
+      "id": "d773bfcd",
+      "title": "रायसेन की जानकी बाई ने 5 एकड़ में अपनाई समन्वित खेती, खेती के साथ मछली पालन से बढ़ी आमदनी",
+      "summary": "रायसेन की जानकी बाई ने 5 एकड़ में अपनाई समन्वित खेती, खेती के साथ मछली पालन से बढ़ी आमदनी",
+      "level": "state",
+      "category": "general",
+      "date": "2026-11-30",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/janki-bai-from-raisen-has-adopted-integrated-farming-on-5-acres-combining-agriculture-with-fish-farming-has-boosted-her-income/",
+      "important": false
+    },
     {
       "id": "1e8e8867",
       "title": "उर्वरक एनबीएस सब्सिडी समीक्षा करने की मांग",
@@ -506,50 +550,6 @@
       "date": "2026-11-25",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/chhindwara-farmers-seminar-organized-in-chargawan-karbal/",
-      "important": false
-    },
-    {
-      "id": "e45d6942",
-      "title": "सिवनी-छिंदवाड़ा में बढ़ेगी सिंचाई सुविधा, 3 लाख हेक्टेयर अतिरिक्त क्षेत्र को मिलेगा पानी",
-      "summary": "सिवनी-छिंदवाड़ा में बढ़ेगी सिंचाई सुविधा, 3 लाख हेक्टेयर अतिरिक्त क्षेत्र को मिलेगा पानी",
-      "level": "state",
-      "category": "scheme",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/irrigation-facilities-to-be-expanded-in-seoni-chhindwara-an-additional-3-lakh-hectares-of-land-will-receive-water/",
-      "important": false
-    },
-    {
-      "id": "d2f114cf",
-      "title": "हरदा में 25 से 27 नवंबर तक लगेंगी किसान चौपाल, खेती से जुड़ी योजनाओं की मिलेगी जानकारी",
-      "summary": "हरदा में 25 से 27 नवंबर तक लगेंगी किसान चौपाल, खेती से जुड़ी योजनाओं की मिलेगी जानकारी",
-      "level": "state",
-      "category": "scheme",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/kisan-chaupals-farmers-gatherings-will-be-held-in-harda-from-november-25-to-27-where-information-regarding-agriculture-related-schemes-will-be-provided/",
-      "important": false
-    },
-    {
-      "id": "c096d3af",
-      "title": "आगर मालवा में 20 हजार हेक्टेयर में माइक्रो इरीगेशन का लक्ष्य, किसानों को मिलेगा 55% तक अनुदान",
-      "summary": "आगर मालवा में 20 हजार हेक्टेयर में माइक्रो इरीगेशन का लक्ष्य, किसानों को मिलेगा 55% तक अनुदान",
-      "level": "state",
-      "category": "general",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/target-set-for-micro-irrigation-across-20000-hectares-in-agar-malwa-farmers-to-receive-subsidies-of-up-to-55/",
-      "important": false
-    },
-    {
-      "id": "1039b5c4",
-      "title": "अनूपपुर में मखाना की खेती को मिलेगा बढ़ावा, प्रशिक्षण के लिए 5 किसानों का दल रायपुर रवाना",
-      "summary": "अनूपपुर में मखाना की खेती को मिलेगा बढ़ावा, प्रशिक्षण के लिए 5 किसानों का दल रायपुर रवाना",
-      "level": "state",
-      "category": "general",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/makhana-cultivation-to-be-promoted-in-anuppur-a-group-of-5-farmers-leaves-for-raipur-for-training/",
       "important": false
     }
   ]
