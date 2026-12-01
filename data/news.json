@@ -1,7 +1,95 @@
 {
-  "updated": "2026-11-30T07:29:01Z",
-  "new_count": 4,
+  "updated": "2026-12-01T01:35:13Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "e70eeb64",
+      "title": "गन्ने की खेती को आधुनिक बनाने के लिए ग्वालियर में स्थापित होंगे शुगरकेन हाईटेक हब, 30 नवंबर तक करें आवेदन",
+      "summary": "गन्ने की खेती को आधुनिक बनाने के लिए ग्वालियर में स्थापित होंगे शुगरकेन हाईटेक हब, 30 नवंबर तक करें आवेदन",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/sugarcane-high-tech-hubs-to-be-established-in-gwalior-to-modernize-sugarcane-cultivation-apply-by-november-30/",
+      "important": false
+    },
+    {
+      "id": "0751fafd",
+      "title": "धान की पराली से मिट्टी की सेहत सुधारने के बताए तरीके, ICAR ने किसानों को मल्चर के उपयोग के लिए किया प्रेरित",
+      "summary": "धान की पराली से मिट्टी की सेहत सुधारने के बताए तरीके, ICAR ने किसानों को मल्चर के उपयोग के लिए किया प्रेरित",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/methods-shared-for-improving-soil-health-using-paddy-stubble-icar-encourages-farmers-to-use-mulchers/",
+      "important": false
+    },
+    {
+      "id": "ba203283",
+      "title": "छत्तीसगढ़ में 3,100 रुपए प्रति क्विंटल की दर से धान बेचकर किसान ने कमाए 1 लाख 440 रुपए, सरकारी खरीदी से मिला लाभ",
+      "summary": "छत्तीसगढ़ में 3,100 रुपए प्रति क्विंटल की दर से धान बेचकर किसान ने कमाए 1 लाख 440 रुपए, सरकारी खरीदी से मिला लाभ",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/in-chhattisgarh-a-farmer-earned-1-lakh-440-rupees-by-selling-paddy-at-a-rate-of-3100-rupees-per-quintal-a-benefit-gained-through-government-procurement/",
+      "important": false
+    },
+    {
+      "id": "6b494312",
+      "title": "बिहार के जनजातीय किसानों को संतुलित उर्वरक उपयोग की सलाह, ICAR ने खेत बचाओ अभियान के तहत किया जागरूक",
+      "summary": "बिहार के जनजातीय किसानों को संतुलित उर्वरक उपयोग की सलाह, ICAR ने खेत बचाओ अभियान के तहत किया जागरूक",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/tribal-farmers-in-bihar-advised-on-balanced-fertilizer-use-icar-raises-awareness-under-the-save-the-soil-farm-khet-bachao-campaign/",
+      "important": false
+    },
+    {
+      "id": "0e8665fb",
+      "title": "आज का गेहूं मंडी रेट (30 नवंबर 2026)",
+      "summary": "आज का गेहूं मंडी रेट (30 नवंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-november-30-2026/",
+      "important": false
+    },
+    {
+      "id": "d747b430",
+      "title": "आज का मक्का मंडी रेट (30 नवंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (30 नवंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-november-30-2026/",
+      "important": false
+    },
+    {
+      "id": "9f030047",
+      "title": "आज का धान मंडी रेट (30 नवंबर 2026)",
+      "summary": "आज का धान मंडी रेट (30 नवंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-november-30-2026/",
+      "important": false
+    },
+    {
+      "id": "cbd9c46b",
+      "title": "आज का सोयाबीन मंडी रेट (30 नवंबर 2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (30 नवंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-market-rate-november-30-2026/",
+      "important": false
+    },
     {
       "id": "d03339fe",
       "title": "रबी सीजन में मटर की इन 3 किस्मों की करें खेती, 160 क्विंटल तक है उपज क्षमता",
@@ -462,94 +550,6 @@
       "date": "2026-11-26",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/national-news/new-record-in-food-grain-production-national-output-crosses-378-5-lakh-tonnes/",
-      "important": false
-    },
-    {
-      "id": "c1821d72",
-      "title": "आज का मक्का मंडी रेट (25 नवंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (25 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-november-25-2026/",
-      "important": false
-    },
-    {
-      "id": "1f7061e3",
-      "title": "आज का सोयाबीन मंडी रेट (25 नवंबर 2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (25 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-november-25-2026/",
-      "important": false
-    },
-    {
-      "id": "104c1bea",
-      "title": "आज का गेहूं मंडी रेट (25 नवंबर 2026)",
-      "summary": "आज का गेहूं मंडी रेट (25 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-november-25-2026/",
-      "important": false
-    },
-    {
-      "id": "59ae010e",
-      "title": "श्योपुर : प्रेशराइज्ड सिंचाई परियोजनाओं हेतु चिन्हित ग्रामों में लगेंगे शिविर",
-      "summary": "श्योपुर : प्रेशराइज्ड सिंचाई परियोजनाओं हेतु चिन्हित ग्रामों में लगेंगे शिविर",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/sheopur-camps-to-be-held-in-villages-identified-for-pressurized-irrigation-projects/",
-      "important": false
-    },
-    {
-      "id": "2ebf9367",
-      "title": "श्योपुर : नकदी फसलों से जुड़कर किसान कर रहे कपास की खेती",
-      "summary": "श्योपुर : नकदी फसलों से जुड़कर किसान कर रहे कपास की खेती",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/sheopur-farmers-are-cultivating-cotton-by-shifting-to-cash-crops/",
-      "important": false
-    },
-    {
-      "id": "2d46a57e",
-      "title": "श्योपुर : पराली प्रबंधन की दिशा में बढ़ रहे किसान",
-      "summary": "श्योपुर : पराली प्रबंधन की दिशा में बढ़ रहे किसान",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/sheopur-farmers-moving-towards-stubble-management/",
-      "important": false
-    },
-    {
-      "id": "c02acc2c",
-      "title": "धानुका द्वारा बेरछा में किसान गोष्ठी आयोजित",
-      "summary": "धानुका द्वारा बेरछा में किसान गोष्ठी आयोजित",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-meeting-organized-by-dhanuka-in-berchha/",
-      "important": false
-    },
-    {
-      "id": "e70b1186",
-      "title": "छिंदवाड़ा : चारगांव कर्बल में कृषक संगोष्ठी आयोजित",
-      "summary": "छिंदवाड़ा : चारगांव कर्बल में कृषक संगोष्ठी आयोजित",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-11-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/chhindwara-farmers-seminar-organized-in-chargawan-karbal/",
       "important": false
     }
   ]
