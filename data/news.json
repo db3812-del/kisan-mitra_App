@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-01T01:35:13Z",
+  "updated": "2026-12-02T01:49:42Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "51f66d2b",
+      "title": "किसानों की नर्सरी पर मिलेगा अलग अनुदान, विक्रम विश्वविद्यालय में शुरू होगा बीएससी एग्रीकल्चर कोर्स: मुख्यमंत्री यादव",
+      "summary": "किसानों की नर्सरी पर मिलेगा अलग अनुदान, विक्रम विश्वविद्यालय में शुरू होगा बीएससी एग्रीकल्चर कोर्स: मुख्यमंत्री यादव",
+      "level": "state",
+      "category": "scheme",
+      "date": "2026-12-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/separate-subsidy-to-be-provided-for-farmers-nurseries-b-sc-agriculture-course-to-commence-at-vikram-university-chief-minister-yadav/",
+      "important": false
+    },
+    {
+      "id": "2d11daa6",
+      "title": "भारत का खाद्यान्न उत्पादन 5.8% बढ़कर 2025-26 में रिकॉर्ड 378.54 मिलियन टन पहुंचा",
+      "summary": "भारत का खाद्यान्न उत्पादन 5.8% बढ़कर 2025-26 में रिकॉर्ड 378.54 मिलियन टन पहुंचा",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/indias-food-grain-production-rose-by-5-8-to-reach-a-record-378-54-million-tonnes-in-2025-26/",
+      "important": false
+    },
+    {
+      "id": "7b72d751",
+      "title": "एग्रीटेक समिट में शिवराज सिंह चौहान ने खेती में AI, आधुनिक तकनीक और उद्योगों की भागीदारी बढ़ाने पर दिया जोर",
+      "summary": "एग्रीटेक समिट में शिवराज सिंह चौहान ने खेती में AI, आधुनिक तकनीक और उद्योगों की भागीदारी बढ़ाने पर दिया जोर",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/agritech-summit-shivraj-singh-chouhan-ai-in-agriculture-modern-technology-and-industry-participation/",
+      "important": false
+    },
+    {
+      "id": "e1a3de9b",
+      "title": "धनेशा क्रॉप साइंस: किसानों का भरोसेमंद साथी",
+      "summary": "धनेशा क्रॉप साइंस: किसानों का भरोसेमंद साथी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/industry-news/dhanesha-crop-science-a-trusted-partner-for-farmers/",
+      "important": false
+    },
+    {
+      "id": "7133c438",
+      "title": "आज का गेहूं मंडी रेट (01 दिसंबर2026)",
+      "summary": "आज का गेहूं मंडी रेट (01 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-01-2026/",
+      "important": false
+    },
+    {
+      "id": "8f769cb4",
+      "title": "आज का मक्का मंडी रेट (01 दिसंबर2026)",
+      "summary": "आज का मक्का मंडी रेट (01 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-01-december-2026/",
+      "important": false
+    },
+    {
+      "id": "00c55fb8",
+      "title": "आज का धान मंडी रेट (01 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (01 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-01-2026/",
+      "important": false
+    },
+    {
+      "id": "e55461b8",
+      "title": "आज का सोयाबीन मंडी रेट (01 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (01 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-01-december-2026/",
+      "important": false
+    },
     {
       "id": "e70eeb64",
       "title": "गन्ने की खेती को आधुनिक बनाने के लिए ग्वालियर में स्थापित होंगे शुगरकेन हाईटेक हब, 30 नवंबर तक करें आवेदन",
@@ -462,94 +550,6 @@
       "date": "2026-11-26",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/350-mustard-model-farms-established-in-mandsaur-agricultural-inputs-distributed-to-farmers-along-with-training/",
-      "important": false
-    },
-    {
-      "id": "0623d2d4",
-      "title": "उद्यानिकी फसलों से मालामाल हो रहे हरदा जिले के किसान",
-      "summary": "उद्यानिकी फसलों से मालामाल हो रहे हरदा जिले के किसान",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-in-harda-district-are-prospering-through-horticultural-crops/",
-      "important": false
-    },
-    {
-      "id": "030d5483",
-      "title": "नर्मदापुरम: बीज निगम प्रक्षेत्र बाबई में पहली बार सुपर सीडर से हुई गेहूं की बोनी",
-      "summary": "नर्मदापुरम: बीज निगम प्रक्षेत्र बाबई में पहली बार सुपर सीडर से हुई गेहूं की बोनी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/narmadapuram-wheat-sown-using-a-super-seeder-for-the-first-time-at-the-seed-corporation-farm-in-babai/",
-      "important": false
-    },
-    {
-      "id": "d9fcc489",
-      "title": "हरदा: 25 से 27 नवंबर तक जिले में आयोजित होंगी किसान चौपाल",
-      "summary": "हरदा: 25 से 27 नवंबर तक जिले में आयोजित होंगी किसान चौपाल",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/harda-kisan-chaupals-farmers-gatherings-to-be-held-in-the-district-from-november-25-to-27/",
-      "important": false
-    },
-    {
-      "id": "7ddfacf1",
-      "title": "गौतमपुरा में किसान मिलन एवं सम्मान समारोह आयोजित",
-      "summary": "गौतमपुरा में किसान मिलन एवं सम्मान समारोह आयोजित",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-meet-and-felicitation-ceremony-held-in-gautampura/",
-      "important": false
-    },
-    {
-      "id": "3a14e3db",
-      "title": "चौथे अंतरराष्ट्रीय खरपतवार सम्मेलन में जलवायु-सहिष्णु कृषि के लिए नवाचारों पर जोर",
-      "summary": "चौथे अंतरराष्ट्रीय खरपतवार सम्मेलन में जलवायु-सहिष्णु कृषि के लिए नवाचारों पर जोर",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/emphasis-on-innovations-for-climate-resilient-agriculture-at-the-4th-international-weed-conference/",
-      "important": false
-    },
-    {
-      "id": "c5f54848",
-      "title": "राजगढ़: बावली में नए विद्युत उपकेंद्र का लोकार्पण, 11 गांवों के 800 घरों और 700 कृषि पंपों को मिलेगी बेहतर बिजली सुविधा",
-      "summary": "राजगढ़: बावली में नए विद्युत उपकेंद्र का लोकार्पण, 11 गांवों के 800 घरों और 700 कृषि पंपों को मिलेगी बेहतर बिजली सुविधा",
-      "level": "state",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/rajgarh-new-electricity-substation-inaugurated-in-bawali-800-households-and-700-agricultural-pumps-across-11-villages-to-benefit-from-improved-power-supply-2/",
-      "important": false
-    },
-    {
-      "id": "df20aca6",
-      "title": "छत्तीसगढ़ में धान खरीदी तेज, अब तक 5.64 लाख क्विंटल धान का हुआ उपार्जन",
-      "summary": "छत्तीसगढ़ में धान खरीदी तेज, अब तक 5.64 लाख क्विंटल धान का हुआ उपार्जन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/paddy-procurement-picks-up-pace-in-chhattisgarh-5-64-lakh-quintals-of-paddy-procured-so-far/",
-      "important": false
-    },
-    {
-      "id": "9c8b7875",
-      "title": "खाद्यान्न उत्पादन का नया रिकॉर्ड देश में 3785लाख टन से अधिक पहुंचा उत्पादन",
-      "summary": "खाद्यान्न उत्पादन का नया रिकॉर्ड देश में 3785लाख टन से अधिक पहुंचा उत्पादन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/new-record-in-food-grain-production-national-output-crosses-378-5-lakh-tonnes/",
       "important": false
     }
   ]
