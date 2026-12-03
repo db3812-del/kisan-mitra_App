@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-02T01:49:42Z",
+  "updated": "2026-12-03T06:45:21Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "a1272762",
+      "title": "माटी के स्वास्थ्य के लिए संजीवनी बूटी है प्राकृतिक खेती",
+      "summary": "माटी के स्वास्थ्य के लिए संजीवनी बूटी है प्राकृतिक खेती",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-03",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/natural-farming-is-a-life-giving-elixir-for-soil-health/",
+      "important": false
+    },
+    {
+      "id": "df369d19",
+      "title": "मेटालोसेट चिलेट तकनीक से फसल के बढ़ते हिस्सों तक तेजी से पहुंचेंगे कैल्शियम, बोरॉन एवं अन्य सूक्ष्म तत्व",
+      "summary": "मेटालोसेट चिलेट तकनीक से फसल के बढ़ते हिस्सों तक तेजी से पहुंचेंगे कैल्शियम, बोरॉन एवं अन्य सूक्ष्म तत्व",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-03",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/industry-news/with-metalloset-chelate-technology-calcium-boron-and-other-micronutrients-will-reach-the-growing-parts-of-the-crop-rapidly/",
+      "important": false
+    },
+    {
+      "id": "06468405",
+      "title": "आज का गेहूं मंडी रेट (02 दिसंबर2026)",
+      "summary": "आज का गेहूं मंडी रेट (02 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-03",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-02-2026/",
+      "important": false
+    },
+    {
+      "id": "73a30e20",
+      "title": "आज का मक्का मंडी रेट (02 दिसंबर2026)",
+      "summary": "आज का मक्का मंडी रेट (02 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-03",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-02-2026/",
+      "important": false
+    },
+    {
+      "id": "34fe6b5a",
+      "title": "आज का धान मंडी रेट (02 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (02 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-03",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-02-2026/",
+      "important": false
+    },
+    {
+      "id": "c2ad2de8",
+      "title": "भारत में 2026-27 के लिए खाद्यान्न उत्पादन 3.6% घटने का प्रारंभिक अनुमान",
+      "summary": "भारत में 2026-27 के लिए खाद्यान्न उत्पादन 3.6% घटने का प्रारंभिक अनुमान",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-03",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/initial-estimate-points-to-a-3-6-decline-in-food-grain-production-in-india-for-2026-27/",
+      "important": false
+    },
+    {
+      "id": "cb74e4b1",
+      "title": "आज का सोयाबीन मंडी रेट (02 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (02 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-03",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-02-2026/",
+      "important": false
+    },
+    {
+      "id": "bda0c9b1",
+      "title": "ओलम एग्री और एसएमएल ने गन्ने की उत्पादकता बढ़ाने के लिए साझेदारी की",
+      "summary": "ओलम एग्री और एसएमएल ने गन्ने की उत्पादकता बढ़ाने के लिए साझेदारी की",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-03",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/industry-news/olam-agri-and-sml-partner-to-increase-sugarcane-productivity/",
+      "important": false
+    },
     {
       "id": "51f66d2b",
       "title": "किसानों की नर्सरी पर मिलेगा अलग अनुदान, विक्रम विश्वविद्यालय में शुरू होगा बीएससी एग्रीकल्चर कोर्स: मुख्यमंत्री यादव",
@@ -462,94 +550,6 @@
       "date": "2026-11-27",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-november-27-2026/",
-      "important": false
-    },
-    {
-      "id": "3445e9b2",
-      "title": "आज का मक्का मंडी रेट (27 नवंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (27 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-november-27-2026/",
-      "important": false
-    },
-    {
-      "id": "bdea4155",
-      "title": "आज का सोयाबीन मंडी रेट (27 नवंबर 2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (27 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-market-rate-november-27-2026/",
-      "important": false
-    },
-    {
-      "id": "d135c9a2",
-      "title": "कृषि विकास और किसान कल्याण के मुद्दों पर केंद्र-राज्य के बीच मंथन",
-      "summary": "कृषि विकास और किसान कल्याण के मुद्दों पर केंद्र-राज्य के बीच मंथन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/deliberations-between-the-centre-and-states-on-issues-of-agricultural-development-and-farmers-welfare/",
-      "important": false
-    },
-    {
-      "id": "9f5744fd",
-      "title": "दुधारू पशु प्रदाय योजना की होगी प्रभावी मॉनिटरिंग, पशुपालकों को मिले प्रशिक्षण और दूध बेचने की बेहतर सुविधा",
-      "summary": "दुधारू पशु प्रदाय योजना की होगी प्रभावी मॉनिटरिंग, पशुपालकों को मिले प्रशिक्षण और दूध बेचने की बेहतर सुविधा",
-      "level": "state",
-      "category": "price",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/the-milch-animal-provision-scheme-will-be-monitored-effectively-livestock-farmers-should-receive-training-and-better-facilities-for-selling-milk/",
-      "important": false
-    },
-    {
-      "id": "707a4064",
-      "title": "आज का गेहूं मंडी रेट (26 नवंबर 2026)",
-      "summary": "आज का गेहूं मंडी रेट (26 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-november-26-2026/",
-      "important": false
-    },
-    {
-      "id": "5c4c3b99",
-      "title": "आज का मक्का मंडी रेट (26 नवंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (26 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-26-november-2026/",
-      "important": false
-    },
-    {
-      "id": "ff05da2e",
-      "title": "आज का सोयाबीन मंडी रेट (26 नवंबर 2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (26 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-market-rate-november-26-2026/",
-      "important": false
-    },
-    {
-      "id": "0e0cfd3f",
-      "title": "मंदसौर में 350 सरसों मॉडल फार्म स्थापित, किसानों को प्रशिक्षण के साथ वितरित किए कृषि इनपुट",
-      "summary": "मंदसौर में 350 सरसों मॉडल फार्म स्थापित, किसानों को प्रशिक्षण के साथ वितरित किए कृषि इनपुट",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/350-mustard-model-farms-established-in-mandsaur-agricultural-inputs-distributed-to-farmers-along-with-training/",
       "important": false
     }
   ]
