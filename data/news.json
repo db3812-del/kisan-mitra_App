@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-03T06:45:21Z",
+  "updated": "2026-12-04T07:39:48Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "1f3bbe09",
+      "title": "मध्यप्रदेश की गौशालाओं में लगेंगे बायोगैस और CBG प्लांट, गोबर-गोमूत्र से बढ़ेगी कमाई",
+      "summary": "मध्यप्रदेश की गौशालाओं में लगेंगे बायोगैस और CBG प्लांट, गोबर-गोमूत्र से बढ़ेगी कमाई",
+      "level": "state",
+      "category": "general",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/biogas-and-cbg-plants-to-be-set-up-in-madhya-pradeshs-cow-shelters-earnings-to-increase-from-cow-dung-and-cow-urine/",
+      "important": false
+    },
+    {
+      "id": "0d3c0459",
+      "title": "टमाटर की बंपर पैदावार के लिए चुनें ये 7 किस्में, 70-85 दिन में हो जाती हैं तैयार; 700 क्विंटल तक उत्पादन क्षमता",
+      "summary": "टमाटर की बंपर पैदावार के लिए चुनें ये 7 किस्में, 70-85 दिन में हो जाती हैं तैयार; 700 क्विंटल तक उत्पादन क्षमता",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/crop-cultivation/choose-these-7-varieties-for-a-bumper-tomato-harvest-they-are-ready-in-70-85-days-and-have-a-production-capacity-of-up-to-700-quintals/",
+      "important": false
+    },
+    {
+      "id": "f03e6f5d",
+      "title": "विश्व मृदा दिवस पर विदिशा में 1,000 मृदा स्वास्थ्य उद्यमी होंगे समर्पित, देशभर में बनेंगे एक लाख उद्यमी",
+      "summary": "विश्व मृदा दिवस पर विदिशा में 1,000 मृदा स्वास्थ्य उद्यमी होंगे समर्पित, देशभर में बनेंगे एक लाख उद्यमी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/on-world-soil-day-1000-soil-health-entrepreneurs-will-be-dedicated-in-vidisha-one-lakh-such-entrepreneurs-will-be-created-across-the-country/",
+      "important": false
+    },
+    {
+      "id": "69e34c87",
+      "title": "टमाटर की रबी फसल में फल छेदक और फल मक्खी का खतरा, इन लक्षणों से पहचानें कीटों का प्रकोप",
+      "summary": "टमाटर की रबी फसल में फल छेदक और फल मक्खी का खतरा, इन लक्षणों से पहचानें कीटों का प्रकोप",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/crop-cultivation/risk-of-fruit-borer-and-fruit-fly-in-the-rabi-tomato-crop-identify-pest-infestations-by-these-signs/",
+      "important": false
+    },
+    {
+      "id": "654265c9",
+      "title": "किसान खेत में लगाएं वर्मी कम्पोस्ट यूनिट, सरकार दे रही 50 हजार रुपये तक सब्सिडी",
+      "summary": "किसान खेत में लगाएं वर्मी कम्पोस्ट यूनिट, सरकार दे रही 50 हजार रुपये तक सब्सिडी",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-can-set-up-vermicompost-units-on-their-land-the-government-is-offering-a-subsidy-of-up-to-50000-rupees/",
+      "important": false
+    },
+    {
+      "id": "006b83ea",
+      "title": "उत्तर प्रदेश में किसानों के कल्याण पर खर्च होंगे 1,147 करोड़ रुपए",
+      "summary": "उत्तर प्रदेश में किसानों के कल्याण पर खर्च होंगे 1,147 करोड़ रुपए",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/rs-1147-crore-will-be-spent-on-the-welfare-of-farmers-in-uttar-pradesh/",
+      "important": false
+    },
+    {
+      "id": "0e896cba",
+      "title": "अमरूद की इन 3 किस्मों से बढ़ेगी किसानों की कमाई, एक पेड़ से 90 किलो तक मिलेगी पैदावार",
+      "summary": "अमरूद की इन 3 किस्मों से बढ़ेगी किसानों की कमाई, एक पेड़ से 90 किलो तक मिलेगी पैदावार",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/crop-cultivation/these-3-guava-varieties-will-boost-farmers-earnings-with-a-yield-of-up-to-90-kg-per-tree/",
+      "important": false
+    },
+    {
+      "id": "6b604d95",
+      "title": "एस्कॉर्ट्स कुबोटा ने नवंबर में बेचे 10,393 ट्रैक्टर, घरेलू और निर्यात बिक्री में आई गिरावट",
+      "summary": "एस्कॉर्ट्स कुबोटा ने नवंबर में बेचे 10,393 ट्रैक्टर, घरेलू और निर्यात बिक्री में आई गिरावट",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/industry-news/escorts-kubota-sold-10393-tractors-in-november-domestic-and-export-sales-saw-a-decline/",
+      "important": false
+    },
     {
       "id": "a1272762",
       "title": "माटी के स्वास्थ्य के लिए संजीवनी बूटी है प्राकृतिक खेती",
@@ -462,94 +550,6 @@
       "date": "2026-11-28",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/national-news/record-crop-production-farmers-problems-remain-the-same/",
-      "important": false
-    },
-    {
-      "id": "a42a069a",
-      "title": "चने की कटाई में मजदूरों की कमी नहीं बनेगी बाधा, मशीन से कटाई के अनुकूल किस्म ‘आभा’ विकसित",
-      "summary": "चने की कटाई में मजदूरों की कमी नहीं बनेगी बाधा, मशीन से कटाई के अनुकूल किस्म ‘आभा’ विकसित",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-28",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/shortage-of-laborers-will-not-hinder-chickpea-harvesting-abha-a-variety-suitable-for-mechanical-harvesting-has-been-developed/",
-      "important": false
-    },
-    {
-      "id": "46bcf2c7",
-      "title": "मध्यप्रदेश में धान की MSP पर खरीदी 1 दिसंबर से होगी शुरू, 20 जनवरी तक चलेगा उपार्जन",
-      "summary": "मध्यप्रदेश में धान की MSP पर खरीदी 1 दिसंबर से होगी शुरू, 20 जनवरी तक चलेगा उपार्जन",
-      "level": "state",
-      "category": "price",
-      "date": "2026-11-28",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/in-madhya-pradesh-the-procurement-of-paddy-at-msp-will-begin-on-december-1-and-the-procurement-process-will-continue-until-january-20/",
-      "important": true
-    },
-    {
-      "id": "efc28039",
-      "title": "भारत के कृषि उत्पादन में नया कीर्तिमान, 2025-26 में रिकॉर्ड 3785.38 लाख टन पहुंचा खाद्यान्न उत्पादन",
-      "summary": "भारत के कृषि उत्पादन में नया कीर्तिमान, 2025-26 में रिकॉर्ड 3785.38 लाख टन पहुंचा खाद्यान्न उत्पादन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/new-milestone-in-indias-agricultural-production-foodgrain-output-reaches-a-record-3785-38-lakh-tonnes-in-2025-26/",
-      "important": false
-    },
-    {
-      "id": "60a3e934",
-      "title": "छत्तीसगढ़ के सुगंधित चावल की वैश्विक ब्रांडिंग की पहल, बार्सिलोना में कृषि मंत्री रामविचार नेताम ने की अहम चर्चा",
-      "summary": "छत्तीसगढ़ के सुगंधित चावल की वैश्विक ब्रांडिंग की पहल, बार्सिलोना में कृषि मंत्री रामविचार नेताम ने की अहम चर्चा",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/global-branding-initiative-of-chhattisgarhs-aromatic-rice-agriculture-minister-ramvichar-netam-held-important-discussion-in-barcelona/",
-      "important": false
-    },
-    {
-      "id": "b5f8d37c",
-      "title": "कृषि और ग्रामीण विकास की योजनाओं को मिलेगी गति, दिल्ली में सीएम मोहन यादव ने शिवराज सिंह चौहान से की चर्चा",
-      "summary": "कृषि और ग्रामीण विकास की योजनाओं को मिलेगी गति, दिल्ली में सीएम मोहन यादव ने शिवराज सिंह चौहान से की चर्चा",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-11-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/agriculture-and-rural-development-schemes-to-gain-momentum-cm-mohan-yadav-holds-discussions-with-shivraj-singh-chouhan-in-delhi/",
-      "important": false
-    },
-    {
-      "id": "6a654c51",
-      "title": "रायपुर : ग्रीष्मकालीन धान की जगह दलहन-तिलहन की खेती अपनाएं किसान, पानी की होगी बचत",
-      "summary": "रायपुर : ग्रीष्मकालीन धान की जगह दलहन-तिलहन की खेती अपनाएं किसान, पानी की होगी बचत",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/raipur-farmers-should-opt-for-pulses-and-oilseeds-instead-of-summer-paddy-this-will-save-water/",
-      "important": false
-    },
-    {
-      "id": "cd2d8b4b",
-      "title": "आज का गेहूं मंडी रेट (27 नवंबर 2026)",
-      "summary": "आज का गेहूं मंडी रेट (27 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-november-27-2026/",
-      "important": false
-    },
-    {
-      "id": "89f66599",
-      "title": "आज का धान मंडी रेट (27 नवंबर 2026) –",
-      "summary": "आज का धान मंडी रेट (27 नवंबर 2026) –",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-november-27-2026/",
       "important": false
     }
   ]
