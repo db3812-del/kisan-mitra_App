@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-04T07:39:48Z",
-  "new_count": 8,
+  "updated": "2026-12-04T20:34:25Z",
+  "new_count": 6,
   "articles": [
+    {
+      "id": "0f0a118a",
+      "title": "सोनालिका ने नवंबर में बेचे रिकॉर्ड 13,461 ट्रैक्टर, घरेलू बिक्री में 24% की शानदार वृद्धि",
+      "summary": "सोनालिका ने नवंबर में बेचे रिकॉर्ड 13,461 ट्रैक्टर, घरेलू बिक्री में 24% की शानदार वृद्धि",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/agriculture-machinery/sonalika-sold-a-record-13461-tractors-in-november-marking-an-impressive-24-growth-in-domestic-sales/",
+      "important": false
+    },
+    {
+      "id": "6dcb25c6",
+      "title": "आज का गेहूं मंडी रेट (04 दिसंबर2026)",
+      "summary": "आज का गेहूं मंडी रेट (04 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-04-2026/",
+      "important": false
+    },
+    {
+      "id": "9b4ea1d4",
+      "title": "आज का मक्का मंडी रेट (04 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (04 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-04-2026-2/",
+      "important": false
+    },
+    {
+      "id": "3d633a7e",
+      "title": "आज का धान मंडी रेट (04 दिसंबर2026)",
+      "summary": "आज का धान मंडी रेट (04 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-04-2026/",
+      "important": false
+    },
+    {
+      "id": "e310258f",
+      "title": "आज का सोयाबीन मंडी रेट (04 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (04 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-04-2026/",
+      "important": false
+    },
+    {
+      "id": "fe1a4467",
+      "title": "मेटालोसट कैल्शियम से बढ़ी खरबूजे और तरबूज की मिठास, मजबूती और शेल्फ लाइफ",
+      "summary": "मेटालोसट कैल्शियम से बढ़ी खरबूजे और तरबूज की मिठास, मजबूती और शेल्फ लाइफ",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-04",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/industry-news/metalosat-calcium-enhances-the-sweetness-firmness-and-shelf-life-of-muskmelons-and-watermelons/",
+      "important": false
+    },
     {
       "id": "1f3bbe09",
       "title": "मध्यप्रदेश की गौशालाओं में लगेंगे बायोगैस और CBG प्लांट, गोबर-गोमूत्र से बढ़ेगी कमाई",
@@ -484,72 +550,6 @@
       "date": "2026-11-29",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/publicity-vehicle-for-crop-residue-management-flagged-off/",
-      "important": false
-    },
-    {
-      "id": "042e48e9",
-      "title": "जयपुर से दिल्ली तक पहुंच रहे गुना के जरबेरा फूल, एक एकड़ से 20 लाख तक शुद्ध आय की संभावना",
-      "summary": "जयपुर से दिल्ली तक पहुंच रहे गुना के जरबेरा फूल, एक एकड़ से 20 लाख तक शुद्ध आय की संभावना",
-      "level": "central",
-      "category": "price",
-      "date": "2026-11-28",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/gerbera-flowers-from-guna-are-reaching-jaipur-and-delhi-potential-for-a-net-income-of-up-to-%e2%82%b920-lakh-per-acre/",
-      "important": false
-    },
-    {
-      "id": "2b3b986b",
-      "title": "फूलों की खेती से महक रही किसानों की जिंदगी, शहडोल के 400 किसान 100 हेक्टेयर में उगा रहे फूल; तनवीर सालाना कमा रहे 4 लाख",
-      "summary": "फूलों की खेती से महक रही किसानों की जिंदगी, शहडोल के 400 किसान 100 हेक्टेयर में उगा रहे फूल; तनवीर सालाना कमा रहे 4 लाख",
-      "level": "state",
-      "category": "general",
-      "date": "2026-11-28",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/flower-farming-brings-fragrance-to-farmers-lives-400-farmers-in-shahdol-are-cultivating-flowers-across-100-hectares-with-tanveer-earning-an-annual-income-of-4-lakh-rupees/",
-      "important": false
-    },
-    {
-      "id": "e6d97e00",
-      "title": "करनाल में राष्ट्रीय डेयरी पशु मेला शुरू, पहली बार बकरियां और बकरे बने आकर्षण का केंद्र",
-      "summary": "करनाल में राष्ट्रीय डेयरी पशु मेला शुरू, पहली बार बकरियां और बकरे बने आकर्षण का केंद्र",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-28",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/national-dairy-livestock-fair-begins-in-karnal-goats-both-female-and-male-become-the-center-of-attraction-for-the-first-time/",
-      "important": false
-    },
-    {
-      "id": "b977ccc8",
-      "title": "बड़वानी में 952.58 लाख रुपये की 4 सिंचाई परियोजनाओं का भूमिपूजन, 1,012 हेक्टेयर जमीन को मिलेगा पानी",
-      "summary": "बड़वानी में 952.58 लाख रुपये की 4 सिंचाई परियोजनाओं का भूमिपूजन, 1,012 हेक्टेयर जमीन को मिलेगा पानी",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-11-28",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/foundation-stone-laid-for-4-irrigation-projects-worth-rs-952-58-lakh-in-barwani-1012-hectares-of-land-to-receive-water/",
-      "important": false
-    },
-    {
-      "id": "8f34f4cf",
-      "title": "उद्यानिकी आयुक्त ने सीहोर जिले में योजनाओं और कृषि नवाचारों का लिया जायजा",
-      "summary": "उद्यानिकी आयुक्त ने सीहोर जिले में योजनाओं और कृषि नवाचारों का लिया जायजा",
-      "level": "state",
-      "category": "scheme",
-      "date": "2026-11-28",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/the-commissioner-of-horticulture-reviewed-schemes-and-agricultural-innovations-in-sehore-district/",
-      "important": false
-    },
-    {
-      "id": "0e33b514",
-      "title": "रिकॉर्ड फसल उत्पादन: किसान की मुश्किलें जस की तस",
-      "summary": "रिकॉर्ड फसल उत्पादन: किसान की मुश्किलें जस की तस",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-28",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/record-crop-production-farmers-problems-remain-the-same/",
       "important": false
     }
   ]
