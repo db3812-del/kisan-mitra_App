@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-06T06:52:11Z",
-  "new_count": 0,
+  "updated": "2026-12-06T20:11:24Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "5ce6f516",
+      "title": "रीजनरेटिव सोयाबीन सम्मेलन’: विशेषज्ञों की दो टूक-“सोयाबीन समस्या नहीं, बल्कि किसानों की समृद्धि और पोषण का समाधान है”",
+      "summary": "रीजनरेटिव सोयाबीन सम्मेलन’: विशेषज्ञों की दो टूक-“सोयाबीन समस्या नहीं, बल्कि किसानों की समृद्धि और पोषण का समाधान है”",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-06",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/regenerative-soybean-conference-experts-state-clearly-soybean-is-not-the-problem-rather-it-is-a-solution-for-farmers-prosperity-and-nutrition/",
+      "important": false
+    },
+    {
+      "id": "5b3c71d5",
+      "title": "भाभा परमाणु अनुसंधान केंद्र ने विकसित कीं गेहूं, धान और मूंग समेत 7 उन्नत किस्में, अधिक उपज और रोगों से बचाव में मददगार",
+      "summary": "भाभा परमाणु अनुसंधान केंद्र ने विकसित कीं गेहूं, धान और मूंग समेत 7 उन्नत किस्में, अधिक उपज और रोगों से बचाव में मददगार",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-06",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/bhabha-atomic-research-centre-has-developed-7-improved-varieties-of-crops-including-wheat-paddy-and-mung-bean-that-offer-higher-yields-and-better-resistance-to-diseases/",
+      "important": false
+    },
+    {
+      "id": "0787fb46",
+      "title": "तेलंगाना में नई बीज कोटिंग तकनीक से मूंगफली की पैदावार साढ़े सत्ताईस प्रतिशत तक बढ़ी",
+      "summary": "तेलंगाना में नई बीज कोटिंग तकनीक से मूंगफली की पैदावार साढ़े सत्ताईस प्रतिशत तक बढ़ी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-06",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/in-telangana-a-new-seed-coating-technology-has-increased-groundnut-yields-by-27-5-percent/",
+      "important": false
+    },
+    {
+      "id": "b80c2f0e",
+      "title": "भारत का कृषि निर्यात अप्रैल-सितंबर में उछला, बासमती चावल और मक्के ने तोड़े रिकॉर्ड",
+      "summary": "भारत का कृषि निर्यात अप्रैल-सितंबर में उछला, बासमती चावल और मक्के ने तोड़े रिकॉर्ड",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-06",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/indias-agricultural-exports-surged-during-april-september-basmati-rice-and-maize-set-records/",
+      "important": false
+    },
+    {
+      "id": "6089db52",
+      "title": "राजस्थान में गेहूं के कंडुआ रोग से बचाव, मेथी और आंवले की फसल के लिए भी वैज्ञानिकों की सलाह",
+      "summary": "राजस्थान में गेहूं के कंडुआ रोग से बचाव, मेथी और आंवले की फसल के लिए भी वैज्ञानिकों की सलाह",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-06",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/scientists-advise-on-prevention-of-wheat-smut-disease-in-rajasthan-including-fenugreek-and-amla-crops/",
+      "important": false
+    },
+    {
+      "id": "00a45556",
+      "title": "सवा करोड़ किसानों को मिला सूक्ष्म सिंचाई योजना का फायदा, एक किसान की आय लगभग दोगुनी हुई",
+      "summary": "सवा करोड़ किसानों को मिला सूक्ष्म सिंचाई योजना का फायदा, एक किसान की आय लगभग दोगुनी हुई",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-06",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/12-5-million-farmers-have-benefited-from-the-micro-irrigation-scheme-one-farmers-income-has-nearly-doubled/",
+      "important": false
+    },
+    {
+      "id": "cb6e1d37",
+      "title": "गेहूं में गुल्ली डंडा खरपतवार की समस्या, पंजाब के किसानों के लिए दवा और मात्रा की पूरी जानकारी",
+      "summary": "गेहूं में गुल्ली डंडा खरपतवार की समस्या, पंजाब के किसानों के लिए दवा और मात्रा की पूरी जानकारी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-06",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/crop-cultivation/the-problem-of-gulli-danda-phalaris-minor-weed-in-wheat-complete-information-on-herbicides-and-dosage-for-farmers-in-punjab/",
+      "important": false
+    },
+    {
+      "id": "a5e1e7c3",
+      "title": "बांकुड़ा की मजदूर से तीन हजार महिलाओं की अगुवा बनीं छबिता प्रमाणिक",
+      "summary": "बांकुड़ा की मजदूर से तीन हजार महिलाओं की अगुवा बनीं छबिता प्रमाणिक",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-06",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/chhabita-pramanik-from-a-laborer-in-bankura-has-become-a-leader-for-3000-women/",
+      "important": false
+    },
     {
       "id": "0f0a118a",
       "title": "सोनालिका ने नवंबर में बेचे रिकॉर्ड 13,461 ट्रैक्टर, घरेलू बिक्री में 24% की शानदार वृद्धि",
@@ -462,94 +550,6 @@
       "date": "2026-11-30",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/janki-bai-from-raisen-has-adopted-integrated-farming-on-5-acres-combining-agriculture-with-fish-farming-has-boosted-her-income/",
-      "important": false
-    },
-    {
-      "id": "1e8e8867",
-      "title": "उर्वरक एनबीएस सब्सिडी समीक्षा करने की मांग",
-      "summary": "उर्वरक एनबीएस सब्सिडी समीक्षा करने की मांग",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-11-29",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/demand-for-a-review-of-the-nbs-fertilizer-subsidy/",
-      "important": false
-    },
-    {
-      "id": "c48c52da",
-      "title": "बायो इनपुट रिसोर्स सेंटर से जैविक खेती में जाग्रति",
-      "summary": "बायो इनपुट रिसोर्स सेंटर से जैविक खेती में जाग्रति",
-      "level": "central",
-      "category": "general",
-      "date": "2026-11-29",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/promoting-awareness-of-organic-farming-through-bio-input-resource-centers/",
-      "important": false
-    },
-    {
-      "id": "4e916dad",
-      "title": "MP मक्का मंडी भाव: 7429 रुपए तक पहुंचा रेट, जानें आज किस मंडी में कितना भाव",
-      "summary": "MP मक्का मंडी भाव: 7429 रुपए तक पहुंचा रेट, जानें आज किस मंडी में कितना भाव",
-      "level": "state",
-      "category": "price",
-      "date": "2026-11-29",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/mp-maize-market-prices-rates-reach-up-to-%e2%82%b97429-find-out-the-prices-in-various-markets-today/",
-      "important": false
-    },
-    {
-      "id": "0de21b3e",
-      "title": "आज का गेहूं मंडी रेट (28 नवंबर 2026)",
-      "summary": "आज का गेहूं मंडी रेट (28 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-29",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-november-28-2026/",
-      "important": false
-    },
-    {
-      "id": "96005021",
-      "title": "आज का मक्का मंडी रेट (28 नवंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (28 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-29",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-november-28-2026/",
-      "important": false
-    },
-    {
-      "id": "629f6b5c",
-      "title": "आज का धान मंडी रेट (28 नवंबर 2026)",
-      "summary": "आज का धान मंडी रेट (28 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-29",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-november-28-2026/",
-      "important": false
-    },
-    {
-      "id": "c229d816",
-      "title": "आज का सोयाबीन मंडी रेट (28 नवंबर 2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (28 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-11-29",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-market-rate-november-28-2026/",
-      "important": false
-    },
-    {
-      "id": "736674a0",
-      "title": "नरवाई प्रबंधन के लिए प्रचार रथ को हरी झंडी",
-      "summary": "नरवाई प्रबंधन के लिए प्रचार रथ को हरी झंडी",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-11-29",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/publicity-vehicle-for-crop-residue-management-flagged-off/",
       "important": false
     }
   ]
