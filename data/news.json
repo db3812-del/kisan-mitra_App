@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-08T01:40:52Z",
-  "new_count": 6,
+  "updated": "2026-12-08T17:57:28Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "d71ae433",
+      "title": "छत्तीसगढ़ के किसान ने 3 एकड़ में उगाया जवाफूल धान, सामान्य धान से 29% ज्यादा दाम मिले;अब 15 एकड़ में खेती की तैयारी",
+      "summary": "छत्तीसगढ़ के किसान ने 3 एकड़ में उगाया जवाफूल धान, सामान्य धान से 29% ज्यादा दाम मिले;अब 15 एकड़ में खेती की तैयारी",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-08",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/a-farmer-in-chhattisgarh-cultivated-javaphool-paddy-on-3-acres-and-fetched-a-price-29-higher-than-that-of-regular-paddy-he-is-now-preparing-to-cultivate-it-across-15-acres/",
+      "important": false
+    },
+    {
+      "id": "e4253a07",
+      "title": "उद्यानिकी में अगला पड़ाव: क्षेत्र-विस्तार से फसलोत्तर प्रबंधन और मूल्य-श्रंखला की ओर",
+      "summary": "उद्यानिकी में अगला पड़ाव: क्षेत्र-विस्तार से फसलोत्तर प्रबंधन और मूल्य-श्रंखला की ओर",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-08",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/the-next-phase-in-horticulture-from-area-expansion-to-post-harvest-management-and-value-chains/",
+      "important": false
+    },
+    {
+      "id": "f14d4d63",
+      "title": "रबी सीजन में किसानों के काम आएंगे ये 4 दमदार 4WD ट्रैक्टर, जानें कीमत और फीचर्स",
+      "summary": "रबी सीजन में किसानों के काम आएंगे ये 4 दमदार 4WD ट्रैक्टर, जानें कीमत और फीचर्स",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-08",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/agriculture-machinery/these-4-powerful-4wd-tractors-will-be-useful-for-farmers-during-the-rabi-season-check-out-their-prices-and-features/",
+      "important": false
+    },
+    {
+      "id": "17786ce6",
+      "title": "नवंबर में ट्रैक्टर बिक्री को बड़ा झटका, 39.68% गिरावट के साथ 78 हजार यूनिट पर सिमटी सेल महिंद्रा का दबदबा कायम",
+      "summary": "नवंबर में ट्रैक्टर बिक्री को बड़ा झटका, 39.68% गिरावट के साथ 78 हजार यूनिट पर सिमटी सेल महिंद्रा का दबदबा कायम",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-08",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/agriculture-machinery/major-setback-for-tractor-sales-in-november-volume-drops-39-68-to-78000-units-while-mahindra-maintains-its-dominance/",
+      "important": false
+    },
+    {
+      "id": "e51ed2cc",
+      "title": "जल संरक्षण सहित कृषि ज्ञान बढाने गुजरात पहूचे कृषक राज्य बाहर प्रशिक्षण",
+      "summary": "जल संरक्षण सहित कृषि ज्ञान बढाने गुजरात पहूचे कृषक राज्य बाहर प्रशिक्षण",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-08",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-from-the-state-travel-to-gujarat-for-training-to-enhance-their-agricultural-knowledge-including-in-the-area-of-water-conservation/",
+      "important": false
+    },
+    {
+      "id": "c38c21a4",
+      "title": "आज का मक्का मंडी रेट (08 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (08 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-08",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-08-december-2026/",
+      "important": false
+    },
+    {
+      "id": "d1320432",
+      "title": "आज का धान मंडी रेट (08 दिसंबर2026)",
+      "summary": "आज का धान मंडी रेट (08 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-08",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rate-08-december-2026/",
+      "important": false
+    },
+    {
+      "id": "4b15fe2f",
+      "title": "आज का सोयाबीन मंडी रेट (08 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (08 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-08",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-08-2026/",
+      "important": false
+    },
     {
       "id": "c03f92a2",
       "title": "गेहूं में गुल्ली डंडा खरपतवार की समस्या: पंजाब के किसानों के लिए दवा और मात्रा की पूरी जानकारी",
@@ -462,94 +550,6 @@
       "date": "2026-12-02",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-01-december-2026/",
-      "important": false
-    },
-    {
-      "id": "00c55fb8",
-      "title": "आज का धान मंडी रेट (01 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (01 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-02",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-01-2026/",
-      "important": false
-    },
-    {
-      "id": "e55461b8",
-      "title": "आज का सोयाबीन मंडी रेट (01 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (01 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-02",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-01-december-2026/",
-      "important": false
-    },
-    {
-      "id": "e70eeb64",
-      "title": "गन्ने की खेती को आधुनिक बनाने के लिए ग्वालियर में स्थापित होंगे शुगरकेन हाईटेक हब, 30 नवंबर तक करें आवेदन",
-      "summary": "गन्ने की खेती को आधुनिक बनाने के लिए ग्वालियर में स्थापित होंगे शुगरकेन हाईटेक हब, 30 नवंबर तक करें आवेदन",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-01",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/sugarcane-high-tech-hubs-to-be-established-in-gwalior-to-modernize-sugarcane-cultivation-apply-by-november-30/",
-      "important": false
-    },
-    {
-      "id": "0751fafd",
-      "title": "धान की पराली से मिट्टी की सेहत सुधारने के बताए तरीके, ICAR ने किसानों को मल्चर के उपयोग के लिए किया प्रेरित",
-      "summary": "धान की पराली से मिट्टी की सेहत सुधारने के बताए तरीके, ICAR ने किसानों को मल्चर के उपयोग के लिए किया प्रेरित",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-01",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/methods-shared-for-improving-soil-health-using-paddy-stubble-icar-encourages-farmers-to-use-mulchers/",
-      "important": false
-    },
-    {
-      "id": "ba203283",
-      "title": "छत्तीसगढ़ में 3,100 रुपए प्रति क्विंटल की दर से धान बेचकर किसान ने कमाए 1 लाख 440 रुपए, सरकारी खरीदी से मिला लाभ",
-      "summary": "छत्तीसगढ़ में 3,100 रुपए प्रति क्विंटल की दर से धान बेचकर किसान ने कमाए 1 लाख 440 रुपए, सरकारी खरीदी से मिला लाभ",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-01",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/in-chhattisgarh-a-farmer-earned-1-lakh-440-rupees-by-selling-paddy-at-a-rate-of-3100-rupees-per-quintal-a-benefit-gained-through-government-procurement/",
-      "important": false
-    },
-    {
-      "id": "6b494312",
-      "title": "बिहार के जनजातीय किसानों को संतुलित उर्वरक उपयोग की सलाह, ICAR ने खेत बचाओ अभियान के तहत किया जागरूक",
-      "summary": "बिहार के जनजातीय किसानों को संतुलित उर्वरक उपयोग की सलाह, ICAR ने खेत बचाओ अभियान के तहत किया जागरूक",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-01",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/tribal-farmers-in-bihar-advised-on-balanced-fertilizer-use-icar-raises-awareness-under-the-save-the-soil-farm-khet-bachao-campaign/",
-      "important": false
-    },
-    {
-      "id": "0e8665fb",
-      "title": "आज का गेहूं मंडी रेट (30 नवंबर 2026)",
-      "summary": "आज का गेहूं मंडी रेट (30 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-01",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-november-30-2026/",
-      "important": false
-    },
-    {
-      "id": "d747b430",
-      "title": "आज का मक्का मंडी रेट (30 नवंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (30 नवंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-01",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-november-30-2026/",
       "important": false
     }
   ]
