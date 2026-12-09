@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-09T03:34:50Z",
-  "new_count": 0,
+  "updated": "2026-12-09T20:21:47Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "dcb0d509",
+      "title": "सफलता की कहानी: कुफरी हिमालिनी किस्म अपनाकर पश्चिम त्रिपुरा के किसान ने बढ़ाई आलू की पैदावार और कमाई",
+      "summary": "सफलता की कहानी: कुफरी हिमालिनी किस्म अपनाकर पश्चिम त्रिपुरा के किसान ने बढ़ाई आलू की पैदावार और कमाई",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-09",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/success-story-farmer-in-west-tripura-boosts-potato-yield-and-earnings-by-adopting-the-kufri-himalini-variety/",
+      "important": false
+    },
+    {
+      "id": "070e8e2b",
+      "title": "कीट-रोग समाधान: प्याज की फसल में चूसक कीट (माहू) का खतरा, जानें नीम और रासायनिक दोनों उपाय",
+      "summary": "कीट-रोग समाधान: प्याज की फसल में चूसक कीट (माहू) का खतरा, जानें नीम और रासायनिक दोनों उपाय",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-09",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/pest-and-disease-solutions-the-threat-of-sucking-pests-aphids-in-onion-crops-learn-about-both-neem-based-and-chemical-control-methods/",
+      "important": false
+    },
+    {
+      "id": "13a2e61d",
+      "title": "धार में लहलहाया पीला सोना, गेहूं सीमित सरसों बढ़ी",
+      "summary": "धार में लहलहाया पीला सोना, गेहूं सीमित सरसों बढ़ी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-09",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/yellow-gold-flourishes-in-dhar-wheat-acreage-remains-limited-while-mustard-cultivation-increases/",
+      "important": false
+    },
+    {
+      "id": "f7eb058e",
+      "title": "मुर्गीपालन में दाना प्रबंधन: कम लागत, अधिक मुनाफा",
+      "summary": "मुर्गीपालन में दाना प्रबंधन: कम लागत, अधिक मुनाफा",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-09",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/animal-husbandry/feed-management-in-poultry-farming-low-cost-higher-profit-2/",
+      "important": false
+    },
+    {
+      "id": "17bc44e9",
+      "title": "आज का गेहूं मंडी रेट (09 दिसंबर2026)",
+      "summary": "आज का गेहूं मंडी रेट (09 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-09",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-09-2026/",
+      "important": false
+    },
+    {
+      "id": "b837bf90",
+      "title": "आज का मक्का मंडी रेट (09 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (09 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-09",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-09-2026/",
+      "important": false
+    },
+    {
+      "id": "2675b99e",
+      "title": "आज का धान मंडी रेट (09 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (09 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-09",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-09-2026/",
+      "important": false
+    },
+    {
+      "id": "57e156c5",
+      "title": "आज का सोयाबीन मंडी रेट (09 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (09 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-09",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-09-2026/",
+      "important": false
+    },
     {
       "id": "d71ae433",
       "title": "छत्तीसगढ़ के किसान ने 3 एकड़ में उगाया जवाफूल धान, सामान्य धान से 29% ज्यादा दाम मिले;अब 15 एकड़ में खेती की तैयारी",
@@ -462,94 +550,6 @@
       "date": "2026-12-03",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/national-news/initial-estimate-points-to-a-3-6-decline-in-food-grain-production-in-india-for-2026-27/",
-      "important": false
-    },
-    {
-      "id": "cb74e4b1",
-      "title": "आज का सोयाबीन मंडी रेट (02 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (02 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-03",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-02-2026/",
-      "important": false
-    },
-    {
-      "id": "bda0c9b1",
-      "title": "ओलम एग्री और एसएमएल ने गन्ने की उत्पादकता बढ़ाने के लिए साझेदारी की",
-      "summary": "ओलम एग्री और एसएमएल ने गन्ने की उत्पादकता बढ़ाने के लिए साझेदारी की",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-03",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/industry-news/olam-agri-and-sml-partner-to-increase-sugarcane-productivity/",
-      "important": false
-    },
-    {
-      "id": "51f66d2b",
-      "title": "किसानों की नर्सरी पर मिलेगा अलग अनुदान, विक्रम विश्वविद्यालय में शुरू होगा बीएससी एग्रीकल्चर कोर्स: मुख्यमंत्री यादव",
-      "summary": "किसानों की नर्सरी पर मिलेगा अलग अनुदान, विक्रम विश्वविद्यालय में शुरू होगा बीएससी एग्रीकल्चर कोर्स: मुख्यमंत्री यादव",
-      "level": "state",
-      "category": "scheme",
-      "date": "2026-12-02",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/separate-subsidy-to-be-provided-for-farmers-nurseries-b-sc-agriculture-course-to-commence-at-vikram-university-chief-minister-yadav/",
-      "important": false
-    },
-    {
-      "id": "2d11daa6",
-      "title": "भारत का खाद्यान्न उत्पादन 5.8% बढ़कर 2025-26 में रिकॉर्ड 378.54 मिलियन टन पहुंचा",
-      "summary": "भारत का खाद्यान्न उत्पादन 5.8% बढ़कर 2025-26 में रिकॉर्ड 378.54 मिलियन टन पहुंचा",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-02",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/indias-food-grain-production-rose-by-5-8-to-reach-a-record-378-54-million-tonnes-in-2025-26/",
-      "important": false
-    },
-    {
-      "id": "7b72d751",
-      "title": "एग्रीटेक समिट में शिवराज सिंह चौहान ने खेती में AI, आधुनिक तकनीक और उद्योगों की भागीदारी बढ़ाने पर दिया जोर",
-      "summary": "एग्रीटेक समिट में शिवराज सिंह चौहान ने खेती में AI, आधुनिक तकनीक और उद्योगों की भागीदारी बढ़ाने पर दिया जोर",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-02",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/agritech-summit-shivraj-singh-chouhan-ai-in-agriculture-modern-technology-and-industry-participation/",
-      "important": false
-    },
-    {
-      "id": "e1a3de9b",
-      "title": "धनेशा क्रॉप साइंस: किसानों का भरोसेमंद साथी",
-      "summary": "धनेशा क्रॉप साइंस: किसानों का भरोसेमंद साथी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-02",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/industry-news/dhanesha-crop-science-a-trusted-partner-for-farmers/",
-      "important": false
-    },
-    {
-      "id": "7133c438",
-      "title": "आज का गेहूं मंडी रेट (01 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (01 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-02",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-01-2026/",
-      "important": false
-    },
-    {
-      "id": "8f769cb4",
-      "title": "आज का मक्का मंडी रेट (01 दिसंबर2026)",
-      "summary": "आज का मक्का मंडी रेट (01 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-02",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-01-december-2026/",
       "important": false
     }
   ]
