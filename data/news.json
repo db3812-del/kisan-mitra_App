@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-09T20:21:47Z",
+  "updated": "2026-12-10T13:57:50Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "9d384bc1",
+      "title": "राजस्थान में प्रमाणित बीजों की मांग बढ़ी, बिक्री 3.6 गुना पहुंची",
+      "summary": "राजस्थान में प्रमाणित बीजों की मांग बढ़ी, बिक्री 3.6 गुना पहुंची",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-10",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/demand-for-certified-seeds-rises-in-rajasthan-sales-reach-3-6-times-the-previous-level/",
+      "important": false
+    },
+    {
+      "id": "d7846c82",
+      "title": "25 दिसंबर तक गेहूं की बुआई का मौका, किसानों को कृषि वैज्ञानिकों की सलाह",
+      "summary": "25 दिसंबर तक गेहूं की बुआई का मौका, किसानों को कृषि वैज्ञानिकों की सलाह",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-10",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-advised-by-agricultural-scientists-wheat-can-be-sown-until-december-25/",
+      "important": false
+    },
+    {
+      "id": "91ce617b",
+      "title": "सबमिशन ऑन एग्रीकल्चर एक्टेंशन “आत्मा” अंतर्गत फार्म स्कूल एवं फसल प्रदर्शन का प्रक्षेत्र भ्रमण",
+      "summary": "सबमिशन ऑन एग्रीकल्चर एक्टेंशन “आत्मा” अंतर्गत फार्म स्कूल एवं फसल प्रदर्शन का प्रक्षेत्र भ्रमण",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-10",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/field-visit-to-farm-schools-and-crop-demonstration-sites-under-the-sub-mission-on-agricultural-extension-atma/",
+      "important": false
+    },
+    {
+      "id": "8c47ad69",
+      "title": "प्राकृतिक खेती को बढ़ावा देने कैलवास में तैयार हो रहे जैव उत्पाद, 125 किसानों का बनाया क्लस्टर",
+      "summary": "प्राकृतिक खेती को बढ़ावा देने कैलवास में तैयार हो रहे जैव उत्पाद, 125 किसानों का बनाया क्लस्टर",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-10",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/bio-products-being-prepared-in-kailwas-to-promote-natural-farming-a-cluster-of-125-farmers-has-been-formed/",
+      "important": false
+    },
+    {
+      "id": "43e4c244",
+      "title": "आज का गेहूं मंडी रेट (10 दिसंबर2026)",
+      "summary": "आज का गेहूं मंडी रेट (10 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-10",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-10-2026/",
+      "important": false
+    },
+    {
+      "id": "4d7c2626",
+      "title": "आज का मक्का मंडी रेट (10 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (10 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-10",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-10-2026/",
+      "important": false
+    },
+    {
+      "id": "ba578166",
+      "title": "आज का सोयाबीन मंडी रेट (10 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (10 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-10",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-10-2026/",
+      "important": false
+    },
+    {
+      "id": "72f484da",
+      "title": "पांढुर्ना जिले को तत्काल सूखाग्रस्त घोषित किया जाए- कमल नाथ",
+      "summary": "पांढुर्ना जिले को तत्काल सूखाग्रस्त घोषित किया जाए- कमल नाथ",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-10",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/pandhurna-district-should-be-declared-drought-affected-immediately-kamal-nath/",
+      "important": false
+    },
     {
       "id": "dcb0d509",
       "title": "सफलता की कहानी: कुफरी हिमालिनी किस्म अपनाकर पश्चिम त्रिपुरा के किसान ने बढ़ाई आलू की पैदावार और कमाई",
@@ -462,94 +550,6 @@
       "date": "2026-12-04",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/rs-1147-crore-will-be-spent-on-the-welfare-of-farmers-in-uttar-pradesh/",
-      "important": false
-    },
-    {
-      "id": "0e896cba",
-      "title": "अमरूद की इन 3 किस्मों से बढ़ेगी किसानों की कमाई, एक पेड़ से 90 किलो तक मिलेगी पैदावार",
-      "summary": "अमरूद की इन 3 किस्मों से बढ़ेगी किसानों की कमाई, एक पेड़ से 90 किलो तक मिलेगी पैदावार",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/crop-cultivation/these-3-guava-varieties-will-boost-farmers-earnings-with-a-yield-of-up-to-90-kg-per-tree/",
-      "important": false
-    },
-    {
-      "id": "6b604d95",
-      "title": "एस्कॉर्ट्स कुबोटा ने नवंबर में बेचे 10,393 ट्रैक्टर, घरेलू और निर्यात बिक्री में आई गिरावट",
-      "summary": "एस्कॉर्ट्स कुबोटा ने नवंबर में बेचे 10,393 ट्रैक्टर, घरेलू और निर्यात बिक्री में आई गिरावट",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/industry-news/escorts-kubota-sold-10393-tractors-in-november-domestic-and-export-sales-saw-a-decline/",
-      "important": false
-    },
-    {
-      "id": "a1272762",
-      "title": "माटी के स्वास्थ्य के लिए संजीवनी बूटी है प्राकृतिक खेती",
-      "summary": "माटी के स्वास्थ्य के लिए संजीवनी बूटी है प्राकृतिक खेती",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-03",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/natural-farming-is-a-life-giving-elixir-for-soil-health/",
-      "important": false
-    },
-    {
-      "id": "df369d19",
-      "title": "मेटालोसेट चिलेट तकनीक से फसल के बढ़ते हिस्सों तक तेजी से पहुंचेंगे कैल्शियम, बोरॉन एवं अन्य सूक्ष्म तत्व",
-      "summary": "मेटालोसेट चिलेट तकनीक से फसल के बढ़ते हिस्सों तक तेजी से पहुंचेंगे कैल्शियम, बोरॉन एवं अन्य सूक्ष्म तत्व",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-03",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/industry-news/with-metalloset-chelate-technology-calcium-boron-and-other-micronutrients-will-reach-the-growing-parts-of-the-crop-rapidly/",
-      "important": false
-    },
-    {
-      "id": "06468405",
-      "title": "आज का गेहूं मंडी रेट (02 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (02 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-03",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-02-2026/",
-      "important": false
-    },
-    {
-      "id": "73a30e20",
-      "title": "आज का मक्का मंडी रेट (02 दिसंबर2026)",
-      "summary": "आज का मक्का मंडी रेट (02 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-03",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-02-2026/",
-      "important": false
-    },
-    {
-      "id": "34fe6b5a",
-      "title": "आज का धान मंडी रेट (02 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (02 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-03",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-02-2026/",
-      "important": false
-    },
-    {
-      "id": "c2ad2de8",
-      "title": "भारत में 2026-27 के लिए खाद्यान्न उत्पादन 3.6% घटने का प्रारंभिक अनुमान",
-      "summary": "भारत में 2026-27 के लिए खाद्यान्न उत्पादन 3.6% घटने का प्रारंभिक अनुमान",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-03",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/initial-estimate-points-to-a-3-6-decline-in-food-grain-production-in-india-for-2026-27/",
       "important": false
     }
   ]
