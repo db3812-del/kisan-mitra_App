@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-10T13:57:50Z",
-  "new_count": 8,
+  "updated": "2026-12-11T09:02:31Z",
+  "new_count": 7,
   "articles": [
+    {
+      "id": "7705b389",
+      "title": "देश में सिंचाई का दायरा बढ़कर 62.76% हुआ, लेकिन किसानों की औसत जोत घटकर 0.96 हेक्टेयर रह गई",
+      "summary": "देश में सिंचाई का दायरा बढ़कर 62.76% हुआ, लेकिन किसानों की औसत जोत घटकर 0.96 हेक्टेयर रह गई",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-11",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/the-reach-of-irrigation-in-the-country-has-expanded-to-62-76-but-the-average-landholding-of-farmers-has-shrunk-to-0-96-hectares/",
+      "important": false
+    },
+    {
+      "id": "903c353e",
+      "title": "सौर ऊर्जा से खेतों तक पहुंचेगा नदी-नालों का पानी, सामुदायिक सिंचाई योजना को मंजूरी",
+      "summary": "सौर ऊर्जा से खेतों तक पहुंचेगा नदी-नालों का पानी, सामुदायिक सिंचाई योजना को मंजूरी",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-11",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/river-and-stream-water-to-reach-farmlands-via-solar-power-community-irrigation-scheme-approved/",
+      "important": false
+    },
+    {
+      "id": "6f77e091",
+      "title": "छत्तीसगढ़ में 15 दिसंबर से होगी कोदो-कुटकी और रागी की खरीदी",
+      "summary": "छत्तीसगढ़ में 15 दिसंबर से होगी कोदो-कुटकी और रागी की खरीदी",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-11",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/procurement-of-kodo-kutki-and-ragi-to-begin-in-chhattisgarh-from-december-15/",
+      "important": false
+    },
+    {
+      "id": "e7cf2aa4",
+      "title": "रबी फसलों का बीमा कराने 31 दिसंबर तक मिलेगा मौका, उज्जैन जिले में इफको टोकियो कंपनी करेगी बीमा",
+      "summary": "रबी फसलों का बीमा कराने 31 दिसंबर तक मिलेगा मौका, उज्जैन जिले में इफको टोकियो कंपनी करेगी बीमा",
+      "level": "central",
+      "category": "insurance",
+      "date": "2026-12-11",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/you-will-get-a-chance-to-get-insurance-of-rabi-crops-till-31st-december-iffco-tokio-company-will-do-insurance-in-ujjain-district/",
+      "important": true
+    },
+    {
+      "id": "c9db8e0c",
+      "title": "प्याज की फसल पर माहू का हमला, सर्दी बढ़ने के साथ किसानों की बढ़ी चिंता",
+      "summary": "प्याज की फसल पर माहू का हमला, सर्दी बढ़ने के साथ किसानों की बढ़ी चिंता",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-11",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/aphid-infestation-hits-onion-crop-farmers-concerns-grow-as-cold-weather-intensifies/",
+      "important": false
+    },
+    {
+      "id": "7de43b48",
+      "title": "शुगरकेन ट्रेश श्रेडर / कटर कृषि यंत्र के लिए आवेदन की तारीख 14 दिसंबर तक बढ़ी",
+      "summary": "शुगरकेन ट्रेश श्रेडर / कटर कृषि यंत्र के लिए आवेदन की तारीख 14 दिसंबर तक बढ़ी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-11",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/application-date-for-sugarcane-trash-shredder-cutter-agricultural-equipment-extended-till-14-december/",
+      "important": false
+    },
+    {
+      "id": "a028daa4",
+      "title": "90 फीसदी मादा बछियों के जन्म की संभावना, सेक्स्ड सीमेन तकनीक से बदलेगी पशुपालन की तस्वीर",
+      "summary": "90 फीसदी मादा बछियों के जन्म की संभावना, सेक्स्ड सीमेन तकनीक से बदलेगी पशुपालन की तस्वीर",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-11",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/90-chance-of-female-calf-births-sexed-semen-technology-set-to-transform-animal-husbandry/",
+      "important": false
+    },
     {
       "id": "9d384bc1",
       "title": "राजस्थान में प्रमाणित बीजों की मांग बढ़ी, बिक्री 3.6 गुना पहुंची",
@@ -473,83 +550,6 @@
       "date": "2026-12-04",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-04-2026/",
-      "important": false
-    },
-    {
-      "id": "fe1a4467",
-      "title": "मेटालोसट कैल्शियम से बढ़ी खरबूजे और तरबूज की मिठास, मजबूती और शेल्फ लाइफ",
-      "summary": "मेटालोसट कैल्शियम से बढ़ी खरबूजे और तरबूज की मिठास, मजबूती और शेल्फ लाइफ",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/industry-news/metalosat-calcium-enhances-the-sweetness-firmness-and-shelf-life-of-muskmelons-and-watermelons/",
-      "important": false
-    },
-    {
-      "id": "1f3bbe09",
-      "title": "मध्यप्रदेश की गौशालाओं में लगेंगे बायोगैस और CBG प्लांट, गोबर-गोमूत्र से बढ़ेगी कमाई",
-      "summary": "मध्यप्रदेश की गौशालाओं में लगेंगे बायोगैस और CBG प्लांट, गोबर-गोमूत्र से बढ़ेगी कमाई",
-      "level": "state",
-      "category": "general",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/biogas-and-cbg-plants-to-be-set-up-in-madhya-pradeshs-cow-shelters-earnings-to-increase-from-cow-dung-and-cow-urine/",
-      "important": false
-    },
-    {
-      "id": "0d3c0459",
-      "title": "टमाटर की बंपर पैदावार के लिए चुनें ये 7 किस्में, 70-85 दिन में हो जाती हैं तैयार; 700 क्विंटल तक उत्पादन क्षमता",
-      "summary": "टमाटर की बंपर पैदावार के लिए चुनें ये 7 किस्में, 70-85 दिन में हो जाती हैं तैयार; 700 क्विंटल तक उत्पादन क्षमता",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/crop-cultivation/choose-these-7-varieties-for-a-bumper-tomato-harvest-they-are-ready-in-70-85-days-and-have-a-production-capacity-of-up-to-700-quintals/",
-      "important": false
-    },
-    {
-      "id": "f03e6f5d",
-      "title": "विश्व मृदा दिवस पर विदिशा में 1,000 मृदा स्वास्थ्य उद्यमी होंगे समर्पित, देशभर में बनेंगे एक लाख उद्यमी",
-      "summary": "विश्व मृदा दिवस पर विदिशा में 1,000 मृदा स्वास्थ्य उद्यमी होंगे समर्पित, देशभर में बनेंगे एक लाख उद्यमी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/on-world-soil-day-1000-soil-health-entrepreneurs-will-be-dedicated-in-vidisha-one-lakh-such-entrepreneurs-will-be-created-across-the-country/",
-      "important": false
-    },
-    {
-      "id": "69e34c87",
-      "title": "टमाटर की रबी फसल में फल छेदक और फल मक्खी का खतरा, इन लक्षणों से पहचानें कीटों का प्रकोप",
-      "summary": "टमाटर की रबी फसल में फल छेदक और फल मक्खी का खतरा, इन लक्षणों से पहचानें कीटों का प्रकोप",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/crop-cultivation/risk-of-fruit-borer-and-fruit-fly-in-the-rabi-tomato-crop-identify-pest-infestations-by-these-signs/",
-      "important": false
-    },
-    {
-      "id": "654265c9",
-      "title": "किसान खेत में लगाएं वर्मी कम्पोस्ट यूनिट, सरकार दे रही 50 हजार रुपये तक सब्सिडी",
-      "summary": "किसान खेत में लगाएं वर्मी कम्पोस्ट यूनिट, सरकार दे रही 50 हजार रुपये तक सब्सिडी",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-can-set-up-vermicompost-units-on-their-land-the-government-is-offering-a-subsidy-of-up-to-50000-rupees/",
-      "important": false
-    },
-    {
-      "id": "006b83ea",
-      "title": "उत्तर प्रदेश में किसानों के कल्याण पर खर्च होंगे 1,147 करोड़ रुपए",
-      "summary": "उत्तर प्रदेश में किसानों के कल्याण पर खर्च होंगे 1,147 करोड़ रुपए",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/rs-1147-crore-will-be-spent-on-the-welfare-of-farmers-in-uttar-pradesh/",
       "important": false
     }
   ]
