@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-11T09:02:31Z",
-  "new_count": 7,
+  "updated": "2026-12-12T05:35:42Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "ef384d67",
+      "title": "क्या है वेजिटेबल सपोर्ट सिस्टम, जिसके जरिए जमीन से ऊपर उगाई जाती हैं सब्जियां? जानिए किसानों को फायदे",
+      "summary": "क्या है वेजिटेबल सपोर्ट सिस्टम, जिसके जरिए जमीन से ऊपर उगाई जाती हैं सब्जियां? जानिए किसानों को फायदे",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/crop-cultivation/what-is-a-vegetable-support-system-which-allows-vegetables-to-be-grown-above-the-ground-learn-about-the-benefits-for-farmers/",
+      "important": false
+    },
+    {
+      "id": "b0ef2810",
+      "title": "आज का गेहूं मंडी रेट (11 दिसंबर2026)",
+      "summary": "आज का गेहूं मंडी रेट (11 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-11-2026/",
+      "important": false
+    },
+    {
+      "id": "8ec8e50a",
+      "title": "आज का मक्का मंडी रेट (11 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (11 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rates-december-11-2026/",
+      "important": false
+    },
+    {
+      "id": "1f464dd2",
+      "title": "आज का धान मंडी रेट (11 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (11 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/uncategorized/todays-paddy-mandi-rates-december-11-2026/",
+      "important": false
+    },
+    {
+      "id": "198b2827",
+      "title": "आज का सोयाबीन मंडी रेट (11 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (11 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-11-2026/",
+      "important": false
+    },
+    {
+      "id": "ca29aa70",
+      "title": "आलीराजपुर : किसानों को मिल रही उर्वरक की ई-टोकन बुकिंग सुविधा",
+      "summary": "आलीराजपुर : किसानों को मिल रही उर्वरक की ई-टोकन बुकिंग सुविधा",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/alirajpur-e-token-booking-facility-available-to-farmers-for-fertilizers/",
+      "important": false
+    },
+    {
+      "id": "525db98e",
+      "title": "सिवनी से पहली बार ओमान के लिए हरी मिर्च और अमरूद का निर्यात शुरू",
+      "summary": "सिवनी से पहली बार ओमान के लिए हरी मिर्च और अमरूद का निर्यात शुरू",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/for-the-first-time-export-of-green-chillies-and-guavas-to-oman-started-from-seoni/",
+      "important": false
+    },
+    {
+      "id": "85cdabe3",
+      "title": "मंडला : उद्यानिकी योजनाओं में अनुदान के लिए ऑनलाइन आवेदन आमंत्रित",
+      "summary": "मंडला : उद्यानिकी योजनाओं में अनुदान के लिए ऑनलाइन आवेदन आमंत्रित",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/mandla-online-applications-invited-for-subsidies-under-horticulture-schemes/",
+      "important": false
+    },
     {
       "id": "7705b389",
       "title": "देश में सिंचाई का दायरा बढ़कर 62.76% हुआ, लेकिन किसानों की औसत जोत घटकर 0.96 हेक्टेयर रह गई",
@@ -462,94 +550,6 @@
       "date": "2026-12-06",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/scientists-advise-on-prevention-of-wheat-smut-disease-in-rajasthan-including-fenugreek-and-amla-crops/",
-      "important": false
-    },
-    {
-      "id": "00a45556",
-      "title": "सवा करोड़ किसानों को मिला सूक्ष्म सिंचाई योजना का फायदा, एक किसान की आय लगभग दोगुनी हुई",
-      "summary": "सवा करोड़ किसानों को मिला सूक्ष्म सिंचाई योजना का फायदा, एक किसान की आय लगभग दोगुनी हुई",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-06",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/12-5-million-farmers-have-benefited-from-the-micro-irrigation-scheme-one-farmers-income-has-nearly-doubled/",
-      "important": false
-    },
-    {
-      "id": "cb6e1d37",
-      "title": "गेहूं में गुल्ली डंडा खरपतवार की समस्या, पंजाब के किसानों के लिए दवा और मात्रा की पूरी जानकारी",
-      "summary": "गेहूं में गुल्ली डंडा खरपतवार की समस्या, पंजाब के किसानों के लिए दवा और मात्रा की पूरी जानकारी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-06",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/crop-cultivation/the-problem-of-gulli-danda-phalaris-minor-weed-in-wheat-complete-information-on-herbicides-and-dosage-for-farmers-in-punjab/",
-      "important": false
-    },
-    {
-      "id": "a5e1e7c3",
-      "title": "बांकुड़ा की मजदूर से तीन हजार महिलाओं की अगुवा बनीं छबिता प्रमाणिक",
-      "summary": "बांकुड़ा की मजदूर से तीन हजार महिलाओं की अगुवा बनीं छबिता प्रमाणिक",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-06",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/chhabita-pramanik-from-a-laborer-in-bankura-has-become-a-leader-for-3000-women/",
-      "important": false
-    },
-    {
-      "id": "0f0a118a",
-      "title": "सोनालिका ने नवंबर में बेचे रिकॉर्ड 13,461 ट्रैक्टर, घरेलू बिक्री में 24% की शानदार वृद्धि",
-      "summary": "सोनालिका ने नवंबर में बेचे रिकॉर्ड 13,461 ट्रैक्टर, घरेलू बिक्री में 24% की शानदार वृद्धि",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/agriculture-machinery/sonalika-sold-a-record-13461-tractors-in-november-marking-an-impressive-24-growth-in-domestic-sales/",
-      "important": false
-    },
-    {
-      "id": "6dcb25c6",
-      "title": "आज का गेहूं मंडी रेट (04 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (04 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-04-2026/",
-      "important": false
-    },
-    {
-      "id": "9b4ea1d4",
-      "title": "आज का मक्का मंडी रेट (04 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (04 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-04-2026-2/",
-      "important": false
-    },
-    {
-      "id": "3d633a7e",
-      "title": "आज का धान मंडी रेट (04 दिसंबर2026)",
-      "summary": "आज का धान मंडी रेट (04 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-04-2026/",
-      "important": false
-    },
-    {
-      "id": "e310258f",
-      "title": "आज का सोयाबीन मंडी रेट (04 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (04 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-04",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-04-2026/",
       "important": false
     }
   ]
