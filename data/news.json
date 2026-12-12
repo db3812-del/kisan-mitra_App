@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-12T05:35:42Z",
+  "updated": "2026-12-12T21:52:47Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "d542e47a",
+      "title": "मुरैना : जिले के 347 खाद विक्रय केंद्रों पर उर्वरक ई-टोकन बुकिंग की सुविधा",
+      "summary": "मुरैना : जिले के 347 खाद विक्रय केंद्रों पर उर्वरक ई-टोकन बुकिंग की सुविधा",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/morena-facility-for-e-token-booking-of-fertilizers-available-at-347-fertilizer-retail-outlets-in-the-district/",
+      "important": false
+    },
+    {
+      "id": "4fcc94d8",
+      "title": "मुरैना : परंपरागत कृषि विकास योजना से जैविक खेती को मिलेगा बढ़ावा",
+      "summary": "मुरैना : परंपरागत कृषि विकास योजना से जैविक खेती को मिलेगा बढ़ावा",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/morena-organic-farming-to-get-a-boost-through-paramparagat-krishi-vikas-yojana/",
+      "important": false
+    },
+    {
+      "id": "ce8e0075",
+      "title": "सोयाबीन अनुसंधान संस्थान का 40 वाँ स्थापना दिवस समारोह संपन्न",
+      "summary": "सोयाबीन अनुसंधान संस्थान का 40 वाँ स्थापना दिवस समारोह संपन्न",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/40th-foundation-day-celebration-of-the-institute-of-soybean-research-concludes/",
+      "important": false
+    },
+    {
+      "id": "627cce2e",
+      "title": "सिंहस्थ में रोज दौड़ेंगी 200 से अधिक ट्रेनें, रेलवे ने शुरू की व्यापक तैयारियां",
+      "summary": "सिंहस्थ में रोज दौड़ेंगी 200 से अधिक ट्रेनें, रेलवे ने शुरू की व्यापक तैयारियां",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/over-200-trains-to-run-daily-during-simhastha-railways-begins-extensive-preparations/",
+      "important": false
+    },
+    {
+      "id": "691e725e",
+      "title": "पशु रोगों की समय रहते मिलेगी चेतावनी, भारत की तकनीक समझने बेंगलुरु पहुंचा केन्याई दल",
+      "summary": "पशु रोगों की समय रहते मिलेगी चेतावनी, भारत की तकनीक समझने बेंगलुरु पहुंचा केन्याई दल",
+      "level": "central",
+      "category": "insurance",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/kenyan-delegation-arrives-in-bengaluru-to-study-indian-technology-for-early-warning-of-animal-diseases/",
+      "important": false
+    },
+    {
+      "id": "4a464fa7",
+      "title": "डेयरी कारोबार को आधुनिक बनाने की तैयारी, हिसार में 16 दिसंबर से मेगा डेयरी एक्सपो",
+      "summary": "डेयरी कारोबार को आधुनिक बनाने की तैयारी, हिसार में 16 दिसंबर से मेगा डेयरी एक्सपो",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/plans-to-modernize-the-dairy-business-mega-dairy-expo-to-be-held-in-hisar-starting-december-16/",
+      "important": false
+    },
+    {
+      "id": "0e6215bf",
+      "title": "फसल पूरी बर्बाद होने पर भी किसानों को मिलेगी कृषक उन्नति योजना की सहायता",
+      "summary": "फसल पूरी बर्बाद होने पर भी किसानों को मिलेगी कृषक उन्नति योजना की सहायता",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-will-receive-assistance-under-the-krishak-unnati-yojana-even-if-their-entire-crop-is-destroyed/",
+      "important": false
+    },
+    {
+      "id": "1a3ce27a",
+      "title": "महाराष्ट्र में खाद की टैगिंग पर रोक",
+      "summary": "महाराष्ट्र में खाद की टैगिंग पर रोक",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-12",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/ban-on-tagging-of-fertilizers-in-maharashtra/",
+      "important": false
+    },
     {
       "id": "ef384d67",
       "title": "क्या है वेजिटेबल सपोर्ट सिस्टम, जिसके जरिए जमीन से ऊपर उगाई जाती हैं सब्जियां? जानिए किसानों को फायदे",
@@ -462,94 +550,6 @@
       "date": "2026-12-08",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-07-2026/",
-      "important": false
-    },
-    {
-      "id": "97a00778",
-      "title": "आज का धान मंडी रेट (07 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (07 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-07-2026/",
-      "important": false
-    },
-    {
-      "id": "bc165eb9",
-      "title": "आज का सोयाबीन मंडी रेट (07 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (07 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-07-2026/",
-      "important": false
-    },
-    {
-      "id": "34e1bcf6",
-      "title": "एपीडा की पहल से रायपुर से हैम्बर्ग भेजे गए कैमोमाइल के सूखे फूल, 910 किलो की पहली खेप रवाना; किसानों को मिलेगी 70% अधिक ",
-      "summary": "एपीडा की पहल से रायपुर से हैम्बर्ग भेजे गए कैमोमाइल के सूखे फूल, 910 किलो की पहली खेप रवाना; किसानों को मिलेगी 70% अधिक कीमत",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/through-an-apeda-initiative-dried-chamomile-flowers-have-been-shipped-from-raipur-to-hamburg-the-first-consignment-of-910-kg-has-been-dispatched-and-farmers-will-receive-70-higher-prices/",
-      "important": false
-    },
-    {
-      "id": "5ce6f516",
-      "title": "रीजनरेटिव सोयाबीन सम्मेलन’: विशेषज्ञों की दो टूक-“सोयाबीन समस्या नहीं, बल्कि किसानों की समृद्धि और पोषण का समाधान है”",
-      "summary": "रीजनरेटिव सोयाबीन सम्मेलन’: विशेषज्ञों की दो टूक-“सोयाबीन समस्या नहीं, बल्कि किसानों की समृद्धि और पोषण का समाधान है”",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-06",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/regenerative-soybean-conference-experts-state-clearly-soybean-is-not-the-problem-rather-it-is-a-solution-for-farmers-prosperity-and-nutrition/",
-      "important": false
-    },
-    {
-      "id": "5b3c71d5",
-      "title": "भाभा परमाणु अनुसंधान केंद्र ने विकसित कीं गेहूं, धान और मूंग समेत 7 उन्नत किस्में, अधिक उपज और रोगों से बचाव में मददगार",
-      "summary": "भाभा परमाणु अनुसंधान केंद्र ने विकसित कीं गेहूं, धान और मूंग समेत 7 उन्नत किस्में, अधिक उपज और रोगों से बचाव में मददगार",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-06",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/bhabha-atomic-research-centre-has-developed-7-improved-varieties-of-crops-including-wheat-paddy-and-mung-bean-that-offer-higher-yields-and-better-resistance-to-diseases/",
-      "important": false
-    },
-    {
-      "id": "0787fb46",
-      "title": "तेलंगाना में नई बीज कोटिंग तकनीक से मूंगफली की पैदावार साढ़े सत्ताईस प्रतिशत तक बढ़ी",
-      "summary": "तेलंगाना में नई बीज कोटिंग तकनीक से मूंगफली की पैदावार साढ़े सत्ताईस प्रतिशत तक बढ़ी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-06",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/in-telangana-a-new-seed-coating-technology-has-increased-groundnut-yields-by-27-5-percent/",
-      "important": false
-    },
-    {
-      "id": "b80c2f0e",
-      "title": "भारत का कृषि निर्यात अप्रैल-सितंबर में उछला, बासमती चावल और मक्के ने तोड़े रिकॉर्ड",
-      "summary": "भारत का कृषि निर्यात अप्रैल-सितंबर में उछला, बासमती चावल और मक्के ने तोड़े रिकॉर्ड",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-06",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/indias-agricultural-exports-surged-during-april-september-basmati-rice-and-maize-set-records/",
-      "important": false
-    },
-    {
-      "id": "6089db52",
-      "title": "राजस्थान में गेहूं के कंडुआ रोग से बचाव, मेथी और आंवले की फसल के लिए भी वैज्ञानिकों की सलाह",
-      "summary": "राजस्थान में गेहूं के कंडुआ रोग से बचाव, मेथी और आंवले की फसल के लिए भी वैज्ञानिकों की सलाह",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-06",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/scientists-advise-on-prevention-of-wheat-smut-disease-in-rajasthan-including-fenugreek-and-amla-crops/",
       "important": false
     }
   ]
