@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-13T12:47:35Z",
-  "new_count": 0,
+  "updated": "2026-12-14T07:33:07Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "99a31481",
+      "title": "सिवनी : उपार्जन केंद्र का कलेक्टर ने किया निरीक्षण",
+      "summary": "सिवनी : उपार्जन केंद्र का कलेक्टर ने किया निरीक्षण",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-14",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/seoni-collector-inspects-procurement-center/",
+      "important": false
+    },
+    {
+      "id": "4e5afd9f",
+      "title": "खरीफ धान उपार्जन में किसानों की सुविधा सर्वोपरि – कलेक्टर डिंडोरी",
+      "summary": "खरीफ धान उपार्जन में किसानों की सुविधा सर्वोपरि – कलेक्टर डिंडोरी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-14",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-convenience-is-paramount-in-kharif-paddy-procurement-collector-dindori/",
+      "important": false
+    },
+    {
+      "id": "104797b2",
+      "title": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा",
+      "summary": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-14",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/dindori-review-of-schemes-of-the-department-of-horticulture-and-food-processing/",
+      "important": false
+    },
+    {
+      "id": "5ffbca6e",
+      "title": "धान खरीदी केंद्रों पर स्लॉट की निर्धारित सीमा बढ़ाएं : कलेक्टर जबलपुर",
+      "summary": "धान खरीदी केंद्रों पर स्लॉट की निर्धारित सीमा बढ़ाएं : कलेक्टर जबलपुर",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-14",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/increase-the-fixed-slot-limit-at-paddy-procurement-centers-jabalpur-collector/",
+      "important": false
+    },
+    {
+      "id": "ec4b7d84",
+      "title": "जबलपुर: प्राकृतिक खेती के सब्जी प्रक्षेत्र का किया भ्रमण",
+      "summary": "जबलपुर: प्राकृतिक खेती के सब्जी प्रक्षेत्र का किया भ्रमण",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-14",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/jabalpur-visited-the-vegetable-farm-dedicated-to-natural-farming/",
+      "important": false
+    },
+    {
+      "id": "c8c7943b",
+      "title": "जबलपुर : दलहन और तिलहन का उत्पादन बढ़ाने किसानों को दी तकनीकी जानकारी",
+      "summary": "जबलपुर : दलहन और तिलहन का उत्पादन बढ़ाने किसानों को दी तकनीकी जानकारी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-14",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/jabalpur-farmers-provided-with-technical-information-to-boost-pulse-and-oilseed-production/",
+      "important": false
+    },
+    {
+      "id": "5d66832a",
+      "title": "शिवपुरी : उप संचालक कृषि ने किया गेहूं फसल का निरीक्षण",
+      "summary": "शिवपुरी : उप संचालक कृषि ने किया गेहूं फसल का निरीक्षण",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-14",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/shivpuri-deputy-director-of-agriculture-inspected-the-wheat-crop/",
+      "important": false
+    },
+    {
+      "id": "b26e6ad7",
+      "title": "ग्वालियर: धान एवं मोटे अनाज की खरीदी के लिये 4 उपार्जन केन्द्र बनाए",
+      "summary": "ग्वालियर: धान एवं मोटे अनाज की खरीदी के लिये 4 उपार्जन केन्द्र बनाए",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-14",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/gwalior-4-procurement-centres-set-up-for-the-purchase-of-paddy-and-coarse-grains/",
+      "important": false
+    },
     {
       "id": "d542e47a",
       "title": "मुरैना : जिले के 347 खाद विक्रय केंद्रों पर उर्वरक ई-टोकन बुकिंग की सुविधा",
@@ -462,94 +550,6 @@
       "date": "2026-12-08",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/agriculture-machinery/these-4-powerful-4wd-tractors-will-be-useful-for-farmers-during-the-rabi-season-check-out-their-prices-and-features/",
-      "important": false
-    },
-    {
-      "id": "17786ce6",
-      "title": "नवंबर में ट्रैक्टर बिक्री को बड़ा झटका, 39.68% गिरावट के साथ 78 हजार यूनिट पर सिमटी सेल महिंद्रा का दबदबा कायम",
-      "summary": "नवंबर में ट्रैक्टर बिक्री को बड़ा झटका, 39.68% गिरावट के साथ 78 हजार यूनिट पर सिमटी सेल महिंद्रा का दबदबा कायम",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/agriculture-machinery/major-setback-for-tractor-sales-in-november-volume-drops-39-68-to-78000-units-while-mahindra-maintains-its-dominance/",
-      "important": false
-    },
-    {
-      "id": "e51ed2cc",
-      "title": "जल संरक्षण सहित कृषि ज्ञान बढाने गुजरात पहूचे कृषक राज्य बाहर प्रशिक्षण",
-      "summary": "जल संरक्षण सहित कृषि ज्ञान बढाने गुजरात पहूचे कृषक राज्य बाहर प्रशिक्षण",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-from-the-state-travel-to-gujarat-for-training-to-enhance-their-agricultural-knowledge-including-in-the-area-of-water-conservation/",
-      "important": false
-    },
-    {
-      "id": "c38c21a4",
-      "title": "आज का मक्का मंडी रेट (08 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (08 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-08-december-2026/",
-      "important": false
-    },
-    {
-      "id": "d1320432",
-      "title": "आज का धान मंडी रेट (08 दिसंबर2026)",
-      "summary": "आज का धान मंडी रेट (08 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rate-08-december-2026/",
-      "important": false
-    },
-    {
-      "id": "4b15fe2f",
-      "title": "आज का सोयाबीन मंडी रेट (08 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (08 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-08-2026/",
-      "important": false
-    },
-    {
-      "id": "c03f92a2",
-      "title": "गेहूं में गुल्ली डंडा खरपतवार की समस्या: पंजाब के किसानों के लिए दवा और मात्रा की पूरी जानकारी",
-      "summary": "गेहूं में गुल्ली डंडा खरपतवार की समस्या: पंजाब के किसानों के लिए दवा और मात्रा की पूरी जानकारी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/crop-cultivation/the-problem-of-gulli-danda-phalaris-minor-weed-in-wheat-complete-information-on-herbicides-and-dosage-for-farmers-in-punjab/",
-      "important": false
-    },
-    {
-      "id": "fc39964f",
-      "title": "आज का गेहूं मंडी रेट (07 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (07 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-07-2026/",
-      "important": false
-    },
-    {
-      "id": "2ab49b72",
-      "title": "आज का मक्का मंडी रेट (07 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (07 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-07-2026/",
       "important": false
     }
   ]
