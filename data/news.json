@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-14T07:33:07Z",
+  "updated": "2026-12-15T09:52:44Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "4f246f18",
+      "title": "उर्वरक सब्सिडी से करीब 9 करोड़ किसानों को लाभ, कृषि उत्पादन बढ़ाने में मिली मदद",
+      "summary": "उर्वरक सब्सिडी से करीब 9 करोड़ किसानों को लाभ, कृषि उत्पादन बढ़ाने में मिली मदद",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-15",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/fertilizer-subsidy-benefits-around-9-crore-farmers-helps-boost-agricultural-production/",
+      "important": false
+    },
+    {
+      "id": "1b20e5d1",
+      "title": "कृषि वैज्ञानिक श्री सिपानी उदयपुर में सम्मानित",
+      "summary": "कृषि वैज्ञानिक श्री सिपानी उदयपुर में सम्मानित",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-15",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/agricultural-scientist-mr-sipani-honored-in-udaipur/",
+      "important": false
+    },
+    {
+      "id": "bcd2d5ed",
+      "title": "कांग्रेस ने पांढुर्ना जिले को तत्काल सूखाग्रस्त घोषित करने हेतु ज्ञापन सौंपा",
+      "summary": "कांग्रेस ने पांढुर्ना जिले को तत्काल सूखाग्रस्त घोषित करने हेतु ज्ञापन सौंपा",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-15",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/the-congress-submitted-a-memorandum-demanding-that-pandhurna-district-be-declared-drought-affected-immediately/",
+      "important": false
+    },
+    {
+      "id": "9cdd7f30",
+      "title": "विदिशा: सर्वोत्तम कृषक पुरस्कार हेतु 15 दिसम्बर तक आवेदन आमंत्रित",
+      "summary": "विदिशा: सर्वोत्तम कृषक पुरस्कार हेतु 15 दिसम्बर तक आवेदन आमंत्रित",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-15",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/vidisha-applications-invited-for-best-farmer-award-until-december-15/",
+      "important": false
+    },
+    {
+      "id": "7d73990a",
+      "title": "चीन से ज्यादा चावल उगा रहा भारत, फिर भी खेती की उत्पादकता में क्यों पिछड़ रहा देश? इक्रियर की रिपोर्ट में बताई गई वजह",
+      "summary": "चीन से ज्यादा चावल उगा रहा भारत, फिर भी खेती की उत्पादकता में क्यों पिछड़ रहा देश? इक्रियर की रिपोर्ट में बताई गई वजह",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-15",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/india-produces-more-rice-than-china-yet-why-does-it-lag-behind-in-agricultural-productivity-an-icrier-report-explains-the-reasons/",
+      "important": false
+    },
+    {
+      "id": "944e8fcf",
+      "title": "देश के करीब आधे जिलों में बारिश की कमी, रबी फसलों की बुवाई 7.4% घटी; गेहूं उत्पादन पर बढ़ी चिंता",
+      "summary": "देश के करीब आधे जिलों में बारिश की कमी, रबी फसलों की बुवाई 7.4% घटी; गेहूं उत्पादन पर बढ़ी चिंता",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-15",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/rainfall-deficit-in-nearly-half-the-countrys-districts-sowing-of-rabi-crops-down-by-7-4-concerns-over-wheat-production-rise/",
+      "important": false
+    },
+    {
+      "id": "4da02103",
+      "title": "इथोपिया के प्रतिनिधिमंडल ने मध्यप्रदेश की मंडी व्यवस्था का अध्ययन किया",
+      "summary": "इथोपिया के प्रतिनिधिमंडल ने मध्यप्रदेश की मंडी व्यवस्था का अध्ययन किया",
+      "level": "state",
+      "category": "market",
+      "date": "2026-12-15",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/an-ethiopian-delegation-studied-the-agricultural-market-system-of-madhya-pradesh/",
+      "important": false
+    },
+    {
+      "id": "bf637b04",
+      "title": "25 दिसंबर को ग्वालियर में होगा किसान कल्याण वर्ष का समापन, अमित शाह होंगे मुख्य अतिथि : मुख्यमंत्री डॉ. यादव",
+      "summary": "25 दिसंबर को ग्वालियर में होगा किसान कल्याण वर्ष का समापन, अमित शाह होंगे मुख्य अतिथि : मुख्यमंत्री डॉ. यादव",
+      "level": "state",
+      "category": "general",
+      "date": "2026-12-15",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/the-farmers-welfare-year-will-conclude-in-gwalior-on-december-25-with-amit-shah-as-the-chief-guest-chief-minister-dr-yadav/",
+      "important": false
+    },
     {
       "id": "99a31481",
       "title": "सिवनी : उपार्जन केंद्र का कलेक्टर ने किया निरीक्षण",
@@ -462,94 +550,6 @@
       "date": "2026-12-09",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/yellow-gold-flourishes-in-dhar-wheat-acreage-remains-limited-while-mustard-cultivation-increases/",
-      "important": false
-    },
-    {
-      "id": "f7eb058e",
-      "title": "मुर्गीपालन में दाना प्रबंधन: कम लागत, अधिक मुनाफा",
-      "summary": "मुर्गीपालन में दाना प्रबंधन: कम लागत, अधिक मुनाफा",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-09",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/animal-husbandry/feed-management-in-poultry-farming-low-cost-higher-profit-2/",
-      "important": false
-    },
-    {
-      "id": "17bc44e9",
-      "title": "आज का गेहूं मंडी रेट (09 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (09 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-09",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-09-2026/",
-      "important": false
-    },
-    {
-      "id": "b837bf90",
-      "title": "आज का मक्का मंडी रेट (09 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (09 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-09",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-09-2026/",
-      "important": false
-    },
-    {
-      "id": "2675b99e",
-      "title": "आज का धान मंडी रेट (09 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (09 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-09",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-09-2026/",
-      "important": false
-    },
-    {
-      "id": "57e156c5",
-      "title": "आज का सोयाबीन मंडी रेट (09 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (09 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-09",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-09-2026/",
-      "important": false
-    },
-    {
-      "id": "d71ae433",
-      "title": "छत्तीसगढ़ के किसान ने 3 एकड़ में उगाया जवाफूल धान, सामान्य धान से 29% ज्यादा दाम मिले;अब 15 एकड़ में खेती की तैयारी",
-      "summary": "छत्तीसगढ़ के किसान ने 3 एकड़ में उगाया जवाफूल धान, सामान्य धान से 29% ज्यादा दाम मिले;अब 15 एकड़ में खेती की तैयारी",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/a-farmer-in-chhattisgarh-cultivated-javaphool-paddy-on-3-acres-and-fetched-a-price-29-higher-than-that-of-regular-paddy-he-is-now-preparing-to-cultivate-it-across-15-acres/",
-      "important": false
-    },
-    {
-      "id": "e4253a07",
-      "title": "उद्यानिकी में अगला पड़ाव: क्षेत्र-विस्तार से फसलोत्तर प्रबंधन और मूल्य-श्रंखला की ओर",
-      "summary": "उद्यानिकी में अगला पड़ाव: क्षेत्र-विस्तार से फसलोत्तर प्रबंधन और मूल्य-श्रंखला की ओर",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/the-next-phase-in-horticulture-from-area-expansion-to-post-harvest-management-and-value-chains/",
-      "important": false
-    },
-    {
-      "id": "f14d4d63",
-      "title": "रबी सीजन में किसानों के काम आएंगे ये 4 दमदार 4WD ट्रैक्टर, जानें कीमत और फीचर्स",
-      "summary": "रबी सीजन में किसानों के काम आएंगे ये 4 दमदार 4WD ट्रैक्टर, जानें कीमत और फीचर्स",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-08",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/agriculture-machinery/these-4-powerful-4wd-tractors-will-be-useful-for-farmers-during-the-rabi-season-check-out-their-prices-and-features/",
       "important": false
     }
   ]
