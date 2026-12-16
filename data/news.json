@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-16T05:46:25Z",
+  "updated": "2026-12-16T16:55:41Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "3fafdca8",
+      "title": "देवास : मशरूम उत्पादन पर पांच दिवसीय प्रशिक्षण संपन्न",
+      "summary": "देवास : मशरूम उत्पादन पर पांच दिवसीय प्रशिक्षण संपन्न",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/dewas-five-day-training-on-mushroom-production-concludes/",
+      "important": false
+    },
+    {
+      "id": "82d6a672",
+      "title": "पशुपालकों को राहत, नंदिनी डेयरी योजनाओं में आवेदन की तारीख बढ़ी; अब 18 दिसंबर तक मिलेगा मौका",
+      "summary": "पशुपालकों को राहत, नंदिनी डेयरी योजनाओं में आवेदन की तारीख बढ़ी; अब 18 दिसंबर तक मिलेगा मौका",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/relief-for-livestock-farmers-application-deadline-for-nandini-dairy-schemes-extended-now-open-until-december-18/",
+      "important": true
+    },
+    {
+      "id": "9c30d45c",
+      "title": "नाबार्ड द्वारा भोपाल में राज्य ग्रामीण विकास सम्मेलन का आयोजन",
+      "summary": "नाबार्ड द्वारा भोपाल में राज्य ग्रामीण विकास सम्मेलन का आयोजन",
+      "level": "state",
+      "category": "general",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/state-rural-development-conference-organized-by-nabard-in-bhopal/",
+      "important": false
+    },
+    {
+      "id": "884645cc",
+      "title": "खाड़ी देशों में भारतीय प्याज निर्यात पर शिपिंग संकट और यमन से बढ़ती प्रतिस्पर्धा का असर",
+      "summary": "खाड़ी देशों में भारतीय प्याज निर्यात पर शिपिंग संकट और यमन से बढ़ती प्रतिस्पर्धा का असर",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/impact-of-the-shipping-crisis-and-rising-competition-from-yemen-on-indian-onion-exports-to-gulf-countries/",
+      "important": false
+    },
+    {
+      "id": "a2305bce",
+      "title": "सीहोर : अमानक बीज लॉट की शेष मात्रा के क्रय-विक्रय एवं स्थानांतरण पर तत्काल प्रभाव से प्रतिबंध",
+      "summary": "सीहोर : अमानक बीज लॉट की शेष मात्रा के क्रय-विक्रय एवं स्थानांतरण पर तत्काल प्रभाव से प्रतिबंध",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/sehore-purchase-sale-and-transfer-of-the-remaining-stock-of-substandard-seed-lots-prohibited-with-immediate-effect/",
+      "important": false
+    },
+    {
+      "id": "4012ff1c",
+      "title": "डिंडोरी में बनेगा आधुनिक ‘श्री अन्न’ अनुसंधान संस्थान",
+      "summary": "डिंडोरी में बनेगा आधुनिक ‘श्री अन्न’ अनुसंधान संस्थान",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/a-modern-shri-anna-research-institute-will-be-established-in-dindori/",
+      "important": false
+    },
+    {
+      "id": "99bd1e54",
+      "title": "महाराष्ट्र में ई-फसल सर्वे अटकने पर भी नहीं रुकेगा किसानों का सरकारी लाभ, 31 दिसंबर तक बढ़ी ऑफलाइन निरीक्षण की तारीख",
+      "summary": "महाराष्ट्र में ई-फसल सर्वे अटकने पर भी नहीं रुकेगा किसानों का सरकारी लाभ, 31 दिसंबर तक बढ़ी ऑफलाइन निरीक्षण की तारीख",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-in-maharashtra-will-continue-to-receive-government-benefits-even-if-the-e-crop-survey-process-faces-delays-the-deadline-for-offline-inspections-has-been-extended-until-december-31/",
+      "important": true
+    },
+    {
+      "id": "6b529f43",
+      "title": "सागर : शासकीय योजना से किसान के खेत में पहुंची सौर ऊर्जा",
+      "summary": "सागर : शासकीय योजना से किसान के खेत में पहुंची सौर ऊर्जा",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/sagar-solar-energy-reaches-a-farmers-field-through-a-government-scheme/",
+      "important": false
+    },
     {
       "id": "0238354a",
       "title": "भारत-अमेरिका व्यापार समझौते से किसानों को मिलेंगे नए बाजार, बासमती चावल, मसाले और चाय के निर्यात को मिलेगा बढ़ावा",
@@ -462,94 +550,6 @@
       "date": "2026-12-11",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/river-and-stream-water-to-reach-farmlands-via-solar-power-community-irrigation-scheme-approved/",
-      "important": false
-    },
-    {
-      "id": "6f77e091",
-      "title": "छत्तीसगढ़ में 15 दिसंबर से होगी कोदो-कुटकी और रागी की खरीदी",
-      "summary": "छत्तीसगढ़ में 15 दिसंबर से होगी कोदो-कुटकी और रागी की खरीदी",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-11",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/procurement-of-kodo-kutki-and-ragi-to-begin-in-chhattisgarh-from-december-15/",
-      "important": false
-    },
-    {
-      "id": "e7cf2aa4",
-      "title": "रबी फसलों का बीमा कराने 31 दिसंबर तक मिलेगा मौका, उज्जैन जिले में इफको टोकियो कंपनी करेगी बीमा",
-      "summary": "रबी फसलों का बीमा कराने 31 दिसंबर तक मिलेगा मौका, उज्जैन जिले में इफको टोकियो कंपनी करेगी बीमा",
-      "level": "central",
-      "category": "insurance",
-      "date": "2026-12-11",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/you-will-get-a-chance-to-get-insurance-of-rabi-crops-till-31st-december-iffco-tokio-company-will-do-insurance-in-ujjain-district/",
-      "important": true
-    },
-    {
-      "id": "c9db8e0c",
-      "title": "प्याज की फसल पर माहू का हमला, सर्दी बढ़ने के साथ किसानों की बढ़ी चिंता",
-      "summary": "प्याज की फसल पर माहू का हमला, सर्दी बढ़ने के साथ किसानों की बढ़ी चिंता",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-11",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/aphid-infestation-hits-onion-crop-farmers-concerns-grow-as-cold-weather-intensifies/",
-      "important": false
-    },
-    {
-      "id": "7de43b48",
-      "title": "शुगरकेन ट्रेश श्रेडर / कटर कृषि यंत्र के लिए आवेदन की तारीख 14 दिसंबर तक बढ़ी",
-      "summary": "शुगरकेन ट्रेश श्रेडर / कटर कृषि यंत्र के लिए आवेदन की तारीख 14 दिसंबर तक बढ़ी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-11",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/application-date-for-sugarcane-trash-shredder-cutter-agricultural-equipment-extended-till-14-december/",
-      "important": false
-    },
-    {
-      "id": "a028daa4",
-      "title": "90 फीसदी मादा बछियों के जन्म की संभावना, सेक्स्ड सीमेन तकनीक से बदलेगी पशुपालन की तस्वीर",
-      "summary": "90 फीसदी मादा बछियों के जन्म की संभावना, सेक्स्ड सीमेन तकनीक से बदलेगी पशुपालन की तस्वीर",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-11",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/90-chance-of-female-calf-births-sexed-semen-technology-set-to-transform-animal-husbandry/",
-      "important": false
-    },
-    {
-      "id": "9d384bc1",
-      "title": "राजस्थान में प्रमाणित बीजों की मांग बढ़ी, बिक्री 3.6 गुना पहुंची",
-      "summary": "राजस्थान में प्रमाणित बीजों की मांग बढ़ी, बिक्री 3.6 गुना पहुंची",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-10",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/demand-for-certified-seeds-rises-in-rajasthan-sales-reach-3-6-times-the-previous-level/",
-      "important": false
-    },
-    {
-      "id": "d7846c82",
-      "title": "25 दिसंबर तक गेहूं की बुआई का मौका, किसानों को कृषि वैज्ञानिकों की सलाह",
-      "summary": "25 दिसंबर तक गेहूं की बुआई का मौका, किसानों को कृषि वैज्ञानिकों की सलाह",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-10",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-advised-by-agricultural-scientists-wheat-can-be-sown-until-december-25/",
-      "important": false
-    },
-    {
-      "id": "91ce617b",
-      "title": "सबमिशन ऑन एग्रीकल्चर एक्टेंशन “आत्मा” अंतर्गत फार्म स्कूल एवं फसल प्रदर्शन का प्रक्षेत्र भ्रमण",
-      "summary": "सबमिशन ऑन एग्रीकल्चर एक्टेंशन “आत्मा” अंतर्गत फार्म स्कूल एवं फसल प्रदर्शन का प्रक्षेत्र भ्रमण",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-10",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/field-visit-to-farm-schools-and-crop-demonstration-sites-under-the-sub-mission-on-agricultural-extension-atma/",
       "important": false
     }
   ]
