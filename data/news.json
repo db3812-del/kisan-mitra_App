@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-15T09:52:44Z",
+  "updated": "2026-12-16T05:46:25Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "0238354a",
+      "title": "भारत-अमेरिका व्यापार समझौते से किसानों को मिलेंगे नए बाजार, बासमती चावल, मसाले और चाय के निर्यात को मिलेगा बढ़ावा",
+      "summary": "भारत-अमेरिका व्यापार समझौते से किसानों को मिलेंगे नए बाजार, बासमती चावल, मसाले और चाय के निर्यात को मिलेगा बढ़ावा",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/the-india-us-trade-agreement-will-provide-new-markets-for-farmers-and-boost-the-export-of-basmati-rice-spices-and-tea/",
+      "important": false
+    },
+    {
+      "id": "62aa6315",
+      "title": "जैन इरिगेशन द्वारा 14 दिसंबर से 10 जनवरी तक कृषि महोत्सव का आयोजन",
+      "summary": "जैन इरिगेशन द्वारा 14 दिसंबर से 10 जनवरी तक कृषि महोत्सव का आयोजन",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/industry-news/agriculture-festival-organized-by-jain-irrigation-from-14-december-to-10-january/",
+      "important": false
+    },
+    {
+      "id": "ba89edb6",
+      "title": "पंजाब के किसानों के लिए केंद्र का बड़ा कदम, जलभराव और खारी जमीन की समस्या दूर करने के लिए बनेगी विशेष टास्क फोर्स",
+      "summary": "पंजाब के किसानों के लिए केंद्र का बड़ा कदम, जलभराव और खारी जमीन की समस्या दूर करने के लिए बनेगी विशेष टास्क फोर्स",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/major-move-by-the-centre-for-farmers-in-punjab-a-special-task-force-to-be-formed-to-address-the-issues-of-waterlogging-and-saline-soil/",
+      "important": false
+    },
+    {
+      "id": "e441cf8c",
+      "title": "रतलाम: प्रदेश में पशुपालकों के लिए ‘ई-मैत्री सेवा-1962’ आरंभ",
+      "summary": "रतलाम: प्रदेश में पशुपालकों के लिए ‘ई-मैत्री सेवा-1962’ आरंभ",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/animal-husbandry/ratlam-e-maitri-seva-1962-launched-for-livestock-farmers-in-the-state/",
+      "important": false
+    },
+    {
+      "id": "dd5d4e6d",
+      "title": "आत्मा बोर्ड से विभिन्न गतिविधियों का अनुमोदन",
+      "summary": "आत्मा बोर्ड से विभिन्न गतिविधियों का अनुमोदन",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/approval-of-various-activities-by-the-atma-board/",
+      "important": false
+    },
+    {
+      "id": "4dd666fb",
+      "title": "महाराष्ट्र में राजगढ़ के कृषक सीखेंगे उन्नत तकनीक",
+      "summary": "महाराष्ट्र में राजगढ़ के कृषक सीखेंगे उन्नत तकनीक",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-in-rajgarh-maharashtra-will-learn-advanced-techniques/",
+      "important": false
+    },
+    {
+      "id": "b1665104",
+      "title": "प्राकृतिक खेती को बढ़ावा देने में बायो रिसोर्स",
+      "summary": "प्राकृतिक खेती को बढ़ावा देने में बायो रिसोर्स",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/bio-resources-in-promoting-natural-farming/",
+      "important": false
+    },
+    {
+      "id": "6e81fe67",
+      "title": "नर्मदा माइक्रो सिंचाई परियोजना से किसानों को मिलने लगा पानी, अब तक 60 गांवों तक पहुंचा सिंचाई जल",
+      "summary": "नर्मदा माइक्रो सिंचाई परियोजना से किसानों को मिलने लगा पानी, अब तक 60 गांवों तक पहुंचा सिंचाई जल",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-16",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-have-started-receiving-water-from-the-narmada-micro-irrigation-project-irrigation-water-has-reached-60-villages-so-far/",
+      "important": false
+    },
     {
       "id": "4f246f18",
       "title": "उर्वरक सब्सिडी से करीब 9 करोड़ किसानों को लाभ, कृषि उत्पादन बढ़ाने में मिली मदद",
@@ -462,94 +550,6 @@
       "date": "2026-12-10",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/field-visit-to-farm-schools-and-crop-demonstration-sites-under-the-sub-mission-on-agricultural-extension-atma/",
-      "important": false
-    },
-    {
-      "id": "8c47ad69",
-      "title": "प्राकृतिक खेती को बढ़ावा देने कैलवास में तैयार हो रहे जैव उत्पाद, 125 किसानों का बनाया क्लस्टर",
-      "summary": "प्राकृतिक खेती को बढ़ावा देने कैलवास में तैयार हो रहे जैव उत्पाद, 125 किसानों का बनाया क्लस्टर",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-10",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/bio-products-being-prepared-in-kailwas-to-promote-natural-farming-a-cluster-of-125-farmers-has-been-formed/",
-      "important": false
-    },
-    {
-      "id": "43e4c244",
-      "title": "आज का गेहूं मंडी रेट (10 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (10 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-10",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-10-2026/",
-      "important": false
-    },
-    {
-      "id": "4d7c2626",
-      "title": "आज का मक्का मंडी रेट (10 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (10 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-10",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-10-2026/",
-      "important": false
-    },
-    {
-      "id": "ba578166",
-      "title": "आज का सोयाबीन मंडी रेट (10 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (10 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-10",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-10-2026/",
-      "important": false
-    },
-    {
-      "id": "72f484da",
-      "title": "पांढुर्ना जिले को तत्काल सूखाग्रस्त घोषित किया जाए- कमल नाथ",
-      "summary": "पांढुर्ना जिले को तत्काल सूखाग्रस्त घोषित किया जाए- कमल नाथ",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-10",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/pandhurna-district-should-be-declared-drought-affected-immediately-kamal-nath/",
-      "important": false
-    },
-    {
-      "id": "dcb0d509",
-      "title": "सफलता की कहानी: कुफरी हिमालिनी किस्म अपनाकर पश्चिम त्रिपुरा के किसान ने बढ़ाई आलू की पैदावार और कमाई",
-      "summary": "सफलता की कहानी: कुफरी हिमालिनी किस्म अपनाकर पश्चिम त्रिपुरा के किसान ने बढ़ाई आलू की पैदावार और कमाई",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-09",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/success-story-farmer-in-west-tripura-boosts-potato-yield-and-earnings-by-adopting-the-kufri-himalini-variety/",
-      "important": false
-    },
-    {
-      "id": "070e8e2b",
-      "title": "कीट-रोग समाधान: प्याज की फसल में चूसक कीट (माहू) का खतरा, जानें नीम और रासायनिक दोनों उपाय",
-      "summary": "कीट-रोग समाधान: प्याज की फसल में चूसक कीट (माहू) का खतरा, जानें नीम और रासायनिक दोनों उपाय",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-09",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/pest-and-disease-solutions-the-threat-of-sucking-pests-aphids-in-onion-crops-learn-about-both-neem-based-and-chemical-control-methods/",
-      "important": false
-    },
-    {
-      "id": "13a2e61d",
-      "title": "धार में लहलहाया पीला सोना, गेहूं सीमित सरसों बढ़ी",
-      "summary": "धार में लहलहाया पीला सोना, गेहूं सीमित सरसों बढ़ी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-09",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/yellow-gold-flourishes-in-dhar-wheat-acreage-remains-limited-while-mustard-cultivation-increases/",
       "important": false
     }
   ]
