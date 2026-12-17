@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-17T12:42:40Z",
-  "new_count": 0,
+  "updated": "2026-12-17T21:55:06Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "7d653a0e",
+      "title": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा की",
+      "summary": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा की",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-17",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/dindori-reviewed-the-schemes-of-the-department-of-horticulture-and-food-processing/",
+      "important": false
+    },
+    {
+      "id": "f7ee3f37",
+      "title": "डिंडोरी : जीरो टिल सीड ड्रिल तकनीक से गेहूं की बुवाई का प्रदर्शन आयोजित",
+      "summary": "डिंडोरी : जीरो टिल सीड ड्रिल तकनीक से गेहूं की बुवाई का प्रदर्शन आयोजित",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-17",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/dindori-demonstration-of-wheat-sowing-using-zero-till-seed-drill-technology-organized/",
+      "important": false
+    },
+    {
+      "id": "7a38f1e0",
+      "title": "नरसिंहपुर : रामकुमार ने आधुनिक तकनीक और फसल विविधीकरण से खेती को बनाया लाभ का धंधा",
+      "summary": "नरसिंहपुर : रामकुमार ने आधुनिक तकनीक और फसल विविधीकरण से खेती को बनाया लाभ का धंधा",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-17",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/narsinghpur-ramkumar-has-turned-farming-into-a-profitable-venture-through-modern-technology-and-crop-diversification/",
+      "important": false
+    },
+    {
+      "id": "f74250f9",
+      "title": "नरसिंहपुर में बनेगी प्रदेश की आदर्श एवं मॉडल मंडी – मंत्री श्री पटेल",
+      "summary": "नरसिंहपुर में बनेगी प्रदेश की आदर्श एवं मॉडल मंडी – मंत्री श्री पटेल",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-17",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/narsinghpur-to-host-the-states-ideal-model-agricultural-market-mandi-minister-mr-patel/",
+      "important": false
+    },
+    {
+      "id": "726f2e70",
+      "title": "यूपी का अनुपूरक बजट: किसानों के लिए 12,500 करोड़ रुपये आवंटित, दुर्घटना बीमा और दलहन-तिलहन की खेती को मिलेगा बढ़ावा",
+      "summary": "यूपी का अनुपूरक बजट: किसानों के लिए 12,500 करोड़ रुपये आवंटित, दुर्घटना बीमा और दलहन-तिलहन की खेती को मिलेगा बढ़ावा",
+      "level": "central",
+      "category": "insurance",
+      "date": "2026-12-17",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/ups-supplementary-budget-rs-12500-crore-allocated-for-farmers-to-boost-accident-insurance-and-the-cultivation-of-pulses-and-oilseeds/",
+      "important": false
+    },
+    {
+      "id": "b7b76c41",
+      "title": "नरसिंहपुर : जिला स्तरीय कृषि स्थायी समिति की समीक्षा बैठक संपन्न",
+      "summary": "नरसिंहपुर : जिला स्तरीय कृषि स्थायी समिति की समीक्षा बैठक संपन्न",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-17",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/narsinghpur-review-meeting-of-the-district-level-standing-committee-on-agriculture-concludes/",
+      "important": false
+    },
+    {
+      "id": "d199ac32",
+      "title": "कटनी : धान व मटर का अवैध परिवहन करते चार ट्रक पकड़े",
+      "summary": "कटनी : धान व मटर का अवैध परिवहन करते चार ट्रक पकड़े",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-17",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/katni-four-trucks-intercepted-while-illegally-transporting-paddy-and-peas/",
+      "important": false
+    },
+    {
+      "id": "29b5a18d",
+      "title": "जबलपुर कलेक्टर ने देखी जैविक खेती, जैविक गुड़ एवं साइलेज निर्माण इकाई",
+      "summary": "जबलपुर कलेक्टर ने देखी जैविक खेती, जैविक गुड़ एवं साइलेज निर्माण इकाई",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-17",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/jabalpur-collector-inspected-the-organic-farming-organic-jaggery-and-silage-production-unit/",
+      "important": false
+    },
     {
       "id": "3fafdca8",
       "title": "देवास : मशरूम उत्पादन पर पांच दिवसीय प्रशिक्षण संपन्न",
@@ -462,94 +550,6 @@
       "date": "2026-12-12",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-11-2026/",
-      "important": false
-    },
-    {
-      "id": "8ec8e50a",
-      "title": "आज का मक्का मंडी रेट (11 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (11 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rates-december-11-2026/",
-      "important": false
-    },
-    {
-      "id": "1f464dd2",
-      "title": "आज का धान मंडी रेट (11 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (11 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/uncategorized/todays-paddy-mandi-rates-december-11-2026/",
-      "important": false
-    },
-    {
-      "id": "198b2827",
-      "title": "आज का सोयाबीन मंडी रेट (11 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (11 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-11-2026/",
-      "important": false
-    },
-    {
-      "id": "ca29aa70",
-      "title": "आलीराजपुर : किसानों को मिल रही उर्वरक की ई-टोकन बुकिंग सुविधा",
-      "summary": "आलीराजपुर : किसानों को मिल रही उर्वरक की ई-टोकन बुकिंग सुविधा",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/alirajpur-e-token-booking-facility-available-to-farmers-for-fertilizers/",
-      "important": false
-    },
-    {
-      "id": "525db98e",
-      "title": "सिवनी से पहली बार ओमान के लिए हरी मिर्च और अमरूद का निर्यात शुरू",
-      "summary": "सिवनी से पहली बार ओमान के लिए हरी मिर्च और अमरूद का निर्यात शुरू",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/for-the-first-time-export-of-green-chillies-and-guavas-to-oman-started-from-seoni/",
-      "important": false
-    },
-    {
-      "id": "85cdabe3",
-      "title": "मंडला : उद्यानिकी योजनाओं में अनुदान के लिए ऑनलाइन आवेदन आमंत्रित",
-      "summary": "मंडला : उद्यानिकी योजनाओं में अनुदान के लिए ऑनलाइन आवेदन आमंत्रित",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/mandla-online-applications-invited-for-subsidies-under-horticulture-schemes/",
-      "important": false
-    },
-    {
-      "id": "7705b389",
-      "title": "देश में सिंचाई का दायरा बढ़कर 62.76% हुआ, लेकिन किसानों की औसत जोत घटकर 0.96 हेक्टेयर रह गई",
-      "summary": "देश में सिंचाई का दायरा बढ़कर 62.76% हुआ, लेकिन किसानों की औसत जोत घटकर 0.96 हेक्टेयर रह गई",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-11",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/the-reach-of-irrigation-in-the-country-has-expanded-to-62-76-but-the-average-landholding-of-farmers-has-shrunk-to-0-96-hectares/",
-      "important": false
-    },
-    {
-      "id": "903c353e",
-      "title": "सौर ऊर्जा से खेतों तक पहुंचेगा नदी-नालों का पानी, सामुदायिक सिंचाई योजना को मंजूरी",
-      "summary": "सौर ऊर्जा से खेतों तक पहुंचेगा नदी-नालों का पानी, सामुदायिक सिंचाई योजना को मंजूरी",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-11",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/river-and-stream-water-to-reach-farmlands-via-solar-power-community-irrigation-scheme-approved/",
       "important": false
     }
   ]
