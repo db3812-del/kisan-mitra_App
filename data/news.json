@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-18T04:49:06Z",
-  "new_count": 0,
+  "updated": "2026-12-18T12:20:23Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "944fd081",
+      "title": "खंडवा कलेक्टर ने जावर सिंचाई परियोजना क्षेत्र की व्यवस्थाओं का लिया जायजा",
+      "summary": "खंडवा कलेक्टर ने जावर सिंचाई परियोजना क्षेत्र की व्यवस्थाओं का लिया जायजा",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-18",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/khandwa-collector-inspected-the-arrangements-in-the-jawar-irrigation-project-area/",
+      "important": false
+    },
+    {
+      "id": "ebd3d374",
+      "title": "भारत की पहली पंजीकृत सुअर नस्ल घुंघरू का जीनोम अनुक्रमण, गुवाहाटी के वैज्ञानिकों ने हासिल की बड़ी उपलब्धि",
+      "summary": "भारत की पहली पंजीकृत सुअर नस्ल घुंघरू का जीनोम अनुक्रमण, गुवाहाटी के वैज्ञानिकों ने हासिल की बड़ी उपलब्धि",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-18",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/genome-sequencing-of-ghungroo-indias-first-registered-pig-breed-achieved-by-scientists-in-guwahati-a-major-breakthrough/",
+      "important": false
+    },
+    {
+      "id": "1de7554e",
+      "title": "भारत-अमेरिका और भारत-ईयू व्यापार समझौतों से किसानों के लिए खुलेंगे वैश्विक बाजारों के नए द्वार: शिवराज सिंह चौहान",
+      "summary": "भारत-अमेरिका और भारत-ईयू व्यापार समझौतों से किसानों के लिए खुलेंगे वैश्विक बाजारों के नए द्वार: शिवराज सिंह चौहान",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-18",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/india-us-and-india-eu-trade-agreements-will-open-new-doors-to-global-markets-for-farmers-shivraj-singh-chouhan/",
+      "important": false
+    },
+    {
+      "id": "21bdf307",
+      "title": "आज का गेहूं मंडी रेट (18 दिसंबर2026)",
+      "summary": "आज का गेहूं मंडी रेट (18 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-18",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-18-2026/",
+      "important": false
+    },
+    {
+      "id": "4df08cb8",
+      "title": "आज का मक्का मंडी रेट (18 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (18 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-18",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-18-2026/",
+      "important": false
+    },
+    {
+      "id": "f1b9842c",
+      "title": "आज का धान मंडी रेट (18 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (18 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-18",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-18-2026/",
+      "important": false
+    },
+    {
+      "id": "100199a0",
+      "title": "इफको की ‘संकट हरण बीमा योजना’ से दो किसान परिवारों को मिली ₹2.80 लाख की राहत",
+      "summary": "इफको की ‘संकट हरण बीमा योजना’ से दो किसान परिवारों को मिली ₹2.80 लाख की राहत",
+      "level": "central",
+      "category": "insurance",
+      "date": "2026-12-18",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/two-farming-families-received-relief-of-%e2%82%b92-80-lakh-through-iffcos-sankat-haran-bima-yojana-crisis-relief-insurance-scheme/",
+      "important": false
+    },
+    {
+      "id": "5fb7fcde",
+      "title": "आज का सोयाबीन मंडी रेट (18 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (18 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-18",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-18-2026/",
+      "important": false
+    },
     {
       "id": "7d653a0e",
       "title": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा की",
@@ -462,94 +550,6 @@
       "date": "2026-12-12",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/morena-organic-farming-to-get-a-boost-through-paramparagat-krishi-vikas-yojana/",
-      "important": false
-    },
-    {
-      "id": "ce8e0075",
-      "title": "सोयाबीन अनुसंधान संस्थान का 40 वाँ स्थापना दिवस समारोह संपन्न",
-      "summary": "सोयाबीन अनुसंधान संस्थान का 40 वाँ स्थापना दिवस समारोह संपन्न",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/40th-foundation-day-celebration-of-the-institute-of-soybean-research-concludes/",
-      "important": false
-    },
-    {
-      "id": "627cce2e",
-      "title": "सिंहस्थ में रोज दौड़ेंगी 200 से अधिक ट्रेनें, रेलवे ने शुरू की व्यापक तैयारियां",
-      "summary": "सिंहस्थ में रोज दौड़ेंगी 200 से अधिक ट्रेनें, रेलवे ने शुरू की व्यापक तैयारियां",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/over-200-trains-to-run-daily-during-simhastha-railways-begins-extensive-preparations/",
-      "important": false
-    },
-    {
-      "id": "691e725e",
-      "title": "पशु रोगों की समय रहते मिलेगी चेतावनी, भारत की तकनीक समझने बेंगलुरु पहुंचा केन्याई दल",
-      "summary": "पशु रोगों की समय रहते मिलेगी चेतावनी, भारत की तकनीक समझने बेंगलुरु पहुंचा केन्याई दल",
-      "level": "central",
-      "category": "insurance",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/kenyan-delegation-arrives-in-bengaluru-to-study-indian-technology-for-early-warning-of-animal-diseases/",
-      "important": false
-    },
-    {
-      "id": "4a464fa7",
-      "title": "डेयरी कारोबार को आधुनिक बनाने की तैयारी, हिसार में 16 दिसंबर से मेगा डेयरी एक्सपो",
-      "summary": "डेयरी कारोबार को आधुनिक बनाने की तैयारी, हिसार में 16 दिसंबर से मेगा डेयरी एक्सपो",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/plans-to-modernize-the-dairy-business-mega-dairy-expo-to-be-held-in-hisar-starting-december-16/",
-      "important": false
-    },
-    {
-      "id": "0e6215bf",
-      "title": "फसल पूरी बर्बाद होने पर भी किसानों को मिलेगी कृषक उन्नति योजना की सहायता",
-      "summary": "फसल पूरी बर्बाद होने पर भी किसानों को मिलेगी कृषक उन्नति योजना की सहायता",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-will-receive-assistance-under-the-krishak-unnati-yojana-even-if-their-entire-crop-is-destroyed/",
-      "important": false
-    },
-    {
-      "id": "1a3ce27a",
-      "title": "महाराष्ट्र में खाद की टैगिंग पर रोक",
-      "summary": "महाराष्ट्र में खाद की टैगिंग पर रोक",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/ban-on-tagging-of-fertilizers-in-maharashtra/",
-      "important": false
-    },
-    {
-      "id": "ef384d67",
-      "title": "क्या है वेजिटेबल सपोर्ट सिस्टम, जिसके जरिए जमीन से ऊपर उगाई जाती हैं सब्जियां? जानिए किसानों को फायदे",
-      "summary": "क्या है वेजिटेबल सपोर्ट सिस्टम, जिसके जरिए जमीन से ऊपर उगाई जाती हैं सब्जियां? जानिए किसानों को फायदे",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/crop-cultivation/what-is-a-vegetable-support-system-which-allows-vegetables-to-be-grown-above-the-ground-learn-about-the-benefits-for-farmers/",
-      "important": false
-    },
-    {
-      "id": "b0ef2810",
-      "title": "आज का गेहूं मंडी रेट (11 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (11 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-11-2026/",
       "important": false
     }
   ]
