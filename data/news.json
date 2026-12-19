@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-19T04:40:09Z",
-  "new_count": 0,
+  "updated": "2026-12-19T11:44:42Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "e6264065",
+      "title": "तीन साल में विकास की नई इबारत, अब युवाओं के लिए ढाई लाख नौकरियों का लक्ष्य",
+      "summary": "तीन साल में विकास की नई इबारत, अब युवाओं के लिए ढाई लाख नौकरियों का लक्ष्य",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/a-new-chapter-of-development-written-in-three-years-now-a-target-of-2-5-lakh-jobs-for-the-youth/",
+      "important": false
+    },
+    {
+      "id": "779b6ae4",
+      "title": "परंपरागत खेती छोड़ बाजार की मांग पर जोर, अनूपपुर के 40 एकड़ में लहलहा रही चिया सीड की फसल",
+      "summary": "परंपरागत खेती छोड़ बाजार की मांग पर जोर, अनूपपुर के 40 एकड़ में लहलहा रही चिया सीड की फसल",
+      "level": "state",
+      "category": "market",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/moving-away-from-traditional-farming-to-focus-on-market-demand-a-chia-seed-crop-is-now-flourishing-across-40-acres-in-anuppur/",
+      "important": false
+    },
+    {
+      "id": "72da0e1a",
+      "title": "यूपी में 2.74 लाख टन उड़द खरीदेगी केंद्र सरकार, छत्तीसगढ़ में मूंग-तुअर और मूंगफली की भी होगी MSP पर खरीदी",
+      "summary": "यूपी में 2.74 लाख टन उड़द खरीदेगी केंद्र सरकार, छत्तीसगढ़ में मूंग-तुअर और मूंगफली की भी होगी MSP पर खरीदी",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/the-central-government-will-procure-2-74-lakh-tonnes-of-urad-black-gram-in-up-in-chhattisgarh-moong-green-gram-tur-pigeon-pea-and-groundnut-will-also-be-procured-at-msp/",
+      "important": true
+    },
+    {
+      "id": "4dae4d1b",
+      "title": "25 दिसंबर के बाद भी कर सकते हैं गेहूं की बुवाई, ICAR ने जारी की पछेती किस्मों की सलाह; किसानों को प्रमाणित बीज चुनने की ",
+      "summary": "25 दिसंबर के बाद भी कर सकते हैं गेहूं की बुवाई, ICAR ने जारी की पछेती किस्मों की सलाह; किसानों को प्रमाणित बीज चुनने की हिदायत",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/wheat-can-be-sown-even-after-december-25-icar-recommends-late-sown-varieties-and-advises-farmers-to-opt-for-certified-seeds/",
+      "important": false
+    },
+    {
+      "id": "abc4636f",
+      "title": "रबी सीजन में किसानों को कमाई का मौका, दिसंबर में टमाटर, मूली, पालक और पत्ता गोभी की खेती से बढ़ा सकते हैं आमदनी",
+      "summary": "रबी सीजन में किसानों को कमाई का मौका, दिसंबर में टमाटर, मूली, पालक और पत्ता गोभी की खेती से बढ़ा सकते हैं आमदनी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/crop-cultivation/an-opportunity-for-farmers-to-earn-during-the-rabi-season-cultivating-tomatoes-radishes-spinach-and-cabbage-in-december-can-help-increase-their-income/",
+      "important": false
+    },
+    {
+      "id": "77f203b6",
+      "title": "सूखे की मार झेल रहे किसानों को सरकार का भरोसा, दो दिन खेतों में उतरकर नुकसान का आकलन करेंगे मंत्री",
+      "summary": "सूखे की मार झेल रहे किसानों को सरकार का भरोसा, दो दिन खेतों में उतरकर नुकसान का आकलन करेंगे मंत्री",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/government-assures-farmers-hit-by-drought-ministers-to-spend-two-days-in-the-fields-to-assess-the-damage/",
+      "important": false
+    },
+    {
+      "id": "c8143778",
+      "title": "एग्रीज़ी ने जीता खाद्य प्रसंस्करण प्रौद्योगिकी और नवाचार पुरस्कार",
+      "summary": "एग्रीज़ी ने जीता खाद्य प्रसंस्करण प्रौद्योगिकी और नवाचार पुरस्कार",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/agrizy-wins-food-processing-technology-and-innovation-award/",
+      "important": false
+    },
+    {
+      "id": "490ab7b5",
+      "title": "आज का गेहूं मंडी रेट (19 दिसंबर2026)",
+      "summary": "आज का गेहूं मंडी रेट (19 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-19-december-2026/",
+      "important": false
+    },
     {
       "id": "944fd081",
       "title": "खंडवा कलेक्टर ने जावर सिंचाई परियोजना क्षेत्र की व्यवस्थाओं का लिया जायजा",
@@ -462,94 +550,6 @@
       "date": "2026-12-14",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/farmers-convenience-is-paramount-in-kharif-paddy-procurement-collector-dindori/",
-      "important": false
-    },
-    {
-      "id": "104797b2",
-      "title": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा",
-      "summary": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-14",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/dindori-review-of-schemes-of-the-department-of-horticulture-and-food-processing/",
-      "important": false
-    },
-    {
-      "id": "5ffbca6e",
-      "title": "धान खरीदी केंद्रों पर स्लॉट की निर्धारित सीमा बढ़ाएं : कलेक्टर जबलपुर",
-      "summary": "धान खरीदी केंद्रों पर स्लॉट की निर्धारित सीमा बढ़ाएं : कलेक्टर जबलपुर",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-14",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/increase-the-fixed-slot-limit-at-paddy-procurement-centers-jabalpur-collector/",
-      "important": false
-    },
-    {
-      "id": "ec4b7d84",
-      "title": "जबलपुर: प्राकृतिक खेती के सब्जी प्रक्षेत्र का किया भ्रमण",
-      "summary": "जबलपुर: प्राकृतिक खेती के सब्जी प्रक्षेत्र का किया भ्रमण",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-14",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/jabalpur-visited-the-vegetable-farm-dedicated-to-natural-farming/",
-      "important": false
-    },
-    {
-      "id": "c8c7943b",
-      "title": "जबलपुर : दलहन और तिलहन का उत्पादन बढ़ाने किसानों को दी तकनीकी जानकारी",
-      "summary": "जबलपुर : दलहन और तिलहन का उत्पादन बढ़ाने किसानों को दी तकनीकी जानकारी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-14",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/jabalpur-farmers-provided-with-technical-information-to-boost-pulse-and-oilseed-production/",
-      "important": false
-    },
-    {
-      "id": "5d66832a",
-      "title": "शिवपुरी : उप संचालक कृषि ने किया गेहूं फसल का निरीक्षण",
-      "summary": "शिवपुरी : उप संचालक कृषि ने किया गेहूं फसल का निरीक्षण",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-14",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/shivpuri-deputy-director-of-agriculture-inspected-the-wheat-crop/",
-      "important": false
-    },
-    {
-      "id": "b26e6ad7",
-      "title": "ग्वालियर: धान एवं मोटे अनाज की खरीदी के लिये 4 उपार्जन केन्द्र बनाए",
-      "summary": "ग्वालियर: धान एवं मोटे अनाज की खरीदी के लिये 4 उपार्जन केन्द्र बनाए",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-14",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/gwalior-4-procurement-centres-set-up-for-the-purchase-of-paddy-and-coarse-grains/",
-      "important": false
-    },
-    {
-      "id": "d542e47a",
-      "title": "मुरैना : जिले के 347 खाद विक्रय केंद्रों पर उर्वरक ई-टोकन बुकिंग की सुविधा",
-      "summary": "मुरैना : जिले के 347 खाद विक्रय केंद्रों पर उर्वरक ई-टोकन बुकिंग की सुविधा",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/morena-facility-for-e-token-booking-of-fertilizers-available-at-347-fertilizer-retail-outlets-in-the-district/",
-      "important": false
-    },
-    {
-      "id": "4fcc94d8",
-      "title": "मुरैना : परंपरागत कृषि विकास योजना से जैविक खेती को मिलेगा बढ़ावा",
-      "summary": "मुरैना : परंपरागत कृषि विकास योजना से जैविक खेती को मिलेगा बढ़ावा",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-12",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/morena-organic-farming-to-get-a-boost-through-paramparagat-krishi-vikas-yojana/",
       "important": false
     }
   ]
