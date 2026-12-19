@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-19T11:44:42Z",
+  "updated": "2026-12-19T16:48:54Z",
   "new_count": 8,
   "articles": [
+    {
+      "id": "9b40a03c",
+      "title": "आज का मक्का मंडी रेट (19 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (19 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-19-december-2026/",
+      "important": false
+    },
+    {
+      "id": "ff3ddf34",
+      "title": "आज का धान मंडी रेट (19 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (19 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-19-2026/",
+      "important": false
+    },
+    {
+      "id": "ced63f26",
+      "title": "आज का सोयाबीन मंडी रेट (19 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (19 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-19-2026/",
+      "important": false
+    },
+    {
+      "id": "b5d3db1c",
+      "title": "कृषक वैज्ञानिक संवाद में प्राकृतिक खेती प्रमुख",
+      "summary": "कृषक वैज्ञानिक संवाद में प्राकृतिक खेती प्रमुख",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/natural-farming-takes-center-stage-in-farmer-scientist-dialogue/",
+      "important": false
+    },
+    {
+      "id": "151f62a0",
+      "title": "केस कंस्ट्रक्शन इक्विपमेंट ने 770 एनएक्सई प्लस बैकहो लोडर लॉन्च किया",
+      "summary": "केस कंस्ट्रक्शन इक्विपमेंट ने 770 एनएक्सई प्लस बैकहो लोडर लॉन्च किया",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/case-construction-equipment-has-launched-the-770-nxe-plus-backhoe-loader/",
+      "important": false
+    },
+    {
+      "id": "f0cdd403",
+      "title": "पांढुर्ना जिला कांग्रेस कमेटी प्रतिनिधिमंडल ने कलेक्टर से मुलाकात की",
+      "summary": "पांढुर्ना जिला कांग्रेस कमेटी प्रतिनिधिमंडल ने कलेक्टर से मुलाकात की",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/a-delegation-from-the-pandhurna-district-congress-committee-met-with-the-collector/",
+      "important": false
+    },
+    {
+      "id": "1dace594",
+      "title": "उमरिया में कृषक संगोष्ठी, कार्यशाला एवं प्रदर्शनी संपन्न",
+      "summary": "उमरिया में कृषक संगोष्ठी, कार्यशाला एवं प्रदर्शनी संपन्न",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-seminar-workshop-and-exhibition-concluded-in-umaria/",
+      "important": false
+    },
+    {
+      "id": "6ad5b76b",
+      "title": "आत्मा से कृषि अनुसंधानो में देखी उन्नत तकनीक",
+      "summary": "आत्मा से कृषि अनुसंधानो में देखी उन्नत तकनीक",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-19",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/advanced-techniques-observed-in-agricultural-research-through-atma/",
+      "important": false
+    },
     {
       "id": "e6264065",
       "title": "तीन साल में विकास की नई इबारत, अब युवाओं के लिए ढाई लाख नौकरियों का लक्ष्य",
@@ -462,94 +550,6 @@
       "date": "2026-12-15",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/agricultural-scientist-mr-sipani-honored-in-udaipur/",
-      "important": false
-    },
-    {
-      "id": "bcd2d5ed",
-      "title": "कांग्रेस ने पांढुर्ना जिले को तत्काल सूखाग्रस्त घोषित करने हेतु ज्ञापन सौंपा",
-      "summary": "कांग्रेस ने पांढुर्ना जिले को तत्काल सूखाग्रस्त घोषित करने हेतु ज्ञापन सौंपा",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-15",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/the-congress-submitted-a-memorandum-demanding-that-pandhurna-district-be-declared-drought-affected-immediately/",
-      "important": false
-    },
-    {
-      "id": "9cdd7f30",
-      "title": "विदिशा: सर्वोत्तम कृषक पुरस्कार हेतु 15 दिसम्बर तक आवेदन आमंत्रित",
-      "summary": "विदिशा: सर्वोत्तम कृषक पुरस्कार हेतु 15 दिसम्बर तक आवेदन आमंत्रित",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-15",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/vidisha-applications-invited-for-best-farmer-award-until-december-15/",
-      "important": false
-    },
-    {
-      "id": "7d73990a",
-      "title": "चीन से ज्यादा चावल उगा रहा भारत, फिर भी खेती की उत्पादकता में क्यों पिछड़ रहा देश? इक्रियर की रिपोर्ट में बताई गई वजह",
-      "summary": "चीन से ज्यादा चावल उगा रहा भारत, फिर भी खेती की उत्पादकता में क्यों पिछड़ रहा देश? इक्रियर की रिपोर्ट में बताई गई वजह",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-15",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/india-produces-more-rice-than-china-yet-why-does-it-lag-behind-in-agricultural-productivity-an-icrier-report-explains-the-reasons/",
-      "important": false
-    },
-    {
-      "id": "944e8fcf",
-      "title": "देश के करीब आधे जिलों में बारिश की कमी, रबी फसलों की बुवाई 7.4% घटी; गेहूं उत्पादन पर बढ़ी चिंता",
-      "summary": "देश के करीब आधे जिलों में बारिश की कमी, रबी फसलों की बुवाई 7.4% घटी; गेहूं उत्पादन पर बढ़ी चिंता",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-15",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/rainfall-deficit-in-nearly-half-the-countrys-districts-sowing-of-rabi-crops-down-by-7-4-concerns-over-wheat-production-rise/",
-      "important": false
-    },
-    {
-      "id": "4da02103",
-      "title": "इथोपिया के प्रतिनिधिमंडल ने मध्यप्रदेश की मंडी व्यवस्था का अध्ययन किया",
-      "summary": "इथोपिया के प्रतिनिधिमंडल ने मध्यप्रदेश की मंडी व्यवस्था का अध्ययन किया",
-      "level": "state",
-      "category": "market",
-      "date": "2026-12-15",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/an-ethiopian-delegation-studied-the-agricultural-market-system-of-madhya-pradesh/",
-      "important": false
-    },
-    {
-      "id": "bf637b04",
-      "title": "25 दिसंबर को ग्वालियर में होगा किसान कल्याण वर्ष का समापन, अमित शाह होंगे मुख्य अतिथि : मुख्यमंत्री डॉ. यादव",
-      "summary": "25 दिसंबर को ग्वालियर में होगा किसान कल्याण वर्ष का समापन, अमित शाह होंगे मुख्य अतिथि : मुख्यमंत्री डॉ. यादव",
-      "level": "state",
-      "category": "general",
-      "date": "2026-12-15",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/the-farmers-welfare-year-will-conclude-in-gwalior-on-december-25-with-amit-shah-as-the-chief-guest-chief-minister-dr-yadav/",
-      "important": false
-    },
-    {
-      "id": "99a31481",
-      "title": "सिवनी : उपार्जन केंद्र का कलेक्टर ने किया निरीक्षण",
-      "summary": "सिवनी : उपार्जन केंद्र का कलेक्टर ने किया निरीक्षण",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-14",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/seoni-collector-inspects-procurement-center/",
-      "important": false
-    },
-    {
-      "id": "4e5afd9f",
-      "title": "खरीफ धान उपार्जन में किसानों की सुविधा सर्वोपरि – कलेक्टर डिंडोरी",
-      "summary": "खरीफ धान उपार्जन में किसानों की सुविधा सर्वोपरि – कलेक्टर डिंडोरी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-14",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-convenience-is-paramount-in-kharif-paddy-procurement-collector-dindori/",
       "important": false
     }
   ]
