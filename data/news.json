@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-21T04:55:09Z",
-  "new_count": 0,
+  "updated": "2026-12-21T14:44:05Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "0505d9e0",
+      "title": "आज का मक्का मंडी रेट (21 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (21 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-21",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-21-2026/",
+      "important": false
+    },
+    {
+      "id": "7186c850",
+      "title": "आज का धान मंडी रेट (21 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (21 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-21",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-21-2026/",
+      "important": false
+    },
+    {
+      "id": "ff4c4bf5",
+      "title": "आज का सोयाबीन मंडी रेट (21 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (21 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-21",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-21-2026/",
+      "important": false
+    },
+    {
+      "id": "7e799cff",
+      "title": "मशरूम उत्पादन को उद्यमिता से जोड़ पुष्पक ने भरी उड़ान",
+      "summary": "मशरूम उत्पादन को उद्यमिता से जोड़ पुष्पक ने भरी उड़ान",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-21",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/pushpak-takes-flight-by-linking-mushroom-production-with-entrepreneurship/",
+      "important": false
+    },
+    {
+      "id": "ddcb8d99",
+      "title": "गोगांवा फार्मर प्रोड्यूसर कंपनी द्वारा किसान कार्यशाला आयोजित",
+      "summary": "गोगांवा फार्मर प्रोड्यूसर कंपनी द्वारा किसान कार्यशाला आयोजित",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-21",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-workshop-organized-by-gogawa-farmer-producer-company-2/",
+      "important": false
+    },
+    {
+      "id": "165b010f",
+      "title": "रायसेन : खेती के साथ खेत की मेड़ों पर फलदार एवं वानिकी वृक्ष लगाएं",
+      "summary": "रायसेन : खेती के साथ खेत की मेड़ों पर फलदार एवं वानिकी वृक्ष लगाएं",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-21",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/raisen-plant-fruit-bearing-and-forestry-trees-along-the-field-boundaries-alongside-your-crops/",
+      "important": false
+    },
+    {
+      "id": "ff331400",
+      "title": "रायसेन : गेहूं की फसल में ज़रूरत से ज़्यादा यूरिया का प्रयोग नुकसानदायक",
+      "summary": "रायसेन : गेहूं की फसल में ज़रूरत से ज़्यादा यूरिया का प्रयोग नुकसानदायक",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-21",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/raisen-excessive-use-of-urea-in-wheat-crops-is-harmful/",
+      "important": false
+    },
+    {
+      "id": "0e81ecd2",
+      "title": "ग्राम बुधवाड़ा के प्रगतिशील किसान नारायण मीना की प्रेरणादायक कहानी",
+      "summary": "ग्राम बुधवाड़ा के प्रगतिशील किसान नारायण मीना की प्रेरणादायक कहानी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-21",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/the-inspiring-story-of-narayan-meena-a-progressive-farmer-from-the-village-of-budhwada/",
+      "important": false
+    },
     {
       "id": "9b40a03c",
       "title": "आज का मक्का मंडी रेट (19 दिसंबर 2026)",
@@ -462,94 +550,6 @@
       "date": "2026-12-16",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/industry-news/agriculture-festival-organized-by-jain-irrigation-from-14-december-to-10-january/",
-      "important": false
-    },
-    {
-      "id": "ba89edb6",
-      "title": "पंजाब के किसानों के लिए केंद्र का बड़ा कदम, जलभराव और खारी जमीन की समस्या दूर करने के लिए बनेगी विशेष टास्क फोर्स",
-      "summary": "पंजाब के किसानों के लिए केंद्र का बड़ा कदम, जलभराव और खारी जमीन की समस्या दूर करने के लिए बनेगी विशेष टास्क फोर्स",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/major-move-by-the-centre-for-farmers-in-punjab-a-special-task-force-to-be-formed-to-address-the-issues-of-waterlogging-and-saline-soil/",
-      "important": false
-    },
-    {
-      "id": "e441cf8c",
-      "title": "रतलाम: प्रदेश में पशुपालकों के लिए ‘ई-मैत्री सेवा-1962’ आरंभ",
-      "summary": "रतलाम: प्रदेश में पशुपालकों के लिए ‘ई-मैत्री सेवा-1962’ आरंभ",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/animal-husbandry/ratlam-e-maitri-seva-1962-launched-for-livestock-farmers-in-the-state/",
-      "important": false
-    },
-    {
-      "id": "dd5d4e6d",
-      "title": "आत्मा बोर्ड से विभिन्न गतिविधियों का अनुमोदन",
-      "summary": "आत्मा बोर्ड से विभिन्न गतिविधियों का अनुमोदन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/approval-of-various-activities-by-the-atma-board/",
-      "important": false
-    },
-    {
-      "id": "4dd666fb",
-      "title": "महाराष्ट्र में राजगढ़ के कृषक सीखेंगे उन्नत तकनीक",
-      "summary": "महाराष्ट्र में राजगढ़ के कृषक सीखेंगे उन्नत तकनीक",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-in-rajgarh-maharashtra-will-learn-advanced-techniques/",
-      "important": false
-    },
-    {
-      "id": "b1665104",
-      "title": "प्राकृतिक खेती को बढ़ावा देने में बायो रिसोर्स",
-      "summary": "प्राकृतिक खेती को बढ़ावा देने में बायो रिसोर्स",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/bio-resources-in-promoting-natural-farming/",
-      "important": false
-    },
-    {
-      "id": "6e81fe67",
-      "title": "नर्मदा माइक्रो सिंचाई परियोजना से किसानों को मिलने लगा पानी, अब तक 60 गांवों तक पहुंचा सिंचाई जल",
-      "summary": "नर्मदा माइक्रो सिंचाई परियोजना से किसानों को मिलने लगा पानी, अब तक 60 गांवों तक पहुंचा सिंचाई जल",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-have-started-receiving-water-from-the-narmada-micro-irrigation-project-irrigation-water-has-reached-60-villages-so-far/",
-      "important": false
-    },
-    {
-      "id": "4f246f18",
-      "title": "उर्वरक सब्सिडी से करीब 9 करोड़ किसानों को लाभ, कृषि उत्पादन बढ़ाने में मिली मदद",
-      "summary": "उर्वरक सब्सिडी से करीब 9 करोड़ किसानों को लाभ, कृषि उत्पादन बढ़ाने में मिली मदद",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-15",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/fertilizer-subsidy-benefits-around-9-crore-farmers-helps-boost-agricultural-production/",
-      "important": false
-    },
-    {
-      "id": "1b20e5d1",
-      "title": "कृषि वैज्ञानिक श्री सिपानी उदयपुर में सम्मानित",
-      "summary": "कृषि वैज्ञानिक श्री सिपानी उदयपुर में सम्मानित",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-15",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/agricultural-scientist-mr-sipani-honored-in-udaipur/",
       "important": false
     }
   ]
