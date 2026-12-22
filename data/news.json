@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-22T13:45:48Z",
-  "new_count": 0,
+  "updated": "2026-12-22T22:52:24Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "189253db",
+      "title": "बालाघाट : ग्रीष्मकालीन धान की जगह लगाएं मूंग, उड़द और मक्का",
+      "summary": "बालाघाट : ग्रीष्मकालीन धान की जगह लगाएं मूंग, उड़द और मक्का",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-22",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/balaghat-cultivate-mung-bean-urad-bean-and-maize-instead-of-summer-paddy/",
+      "important": false
+    },
+    {
+      "id": "94b679e9",
+      "title": "देश का खाद्यान्न उत्पादन 378 मिलियन टन पहुंचा, चावल उत्पादन में भारत दुनिया में नंबर वन- कृषि मंत्री शिवराज सिंह",
+      "summary": "देश का खाद्यान्न उत्पादन 378 मिलियन टन पहुंचा, चावल उत्पादन में भारत दुनिया में नंबर वन- कृषि मंत्री शिवराज सिंह",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-22",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/the-countrys-food-grain-production-has-reached-378-million-tonnes-india-ranks-number-one-in-the-world-in-rice-production-agriculture-minister-shivraj-singh/",
+      "important": false
+    },
+    {
+      "id": "a78e4889",
+      "title": "तमिलनाडु को सूक्ष्म सिंचाई योजना के तहत मिले 3,229 करोड़ रुपये, 13.74 लाख हेक्टेयर में पहुंची सुविधा",
+      "summary": "तमिलनाडु को सूक्ष्म सिंचाई योजना के तहत मिले 3,229 करोड़ रुपये, 13.74 लाख हेक्टेयर में पहुंची सुविधा",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-22",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/tamil-nadu-receives-rs-3229-crore-under-the-micro-irrigation-scheme-facility-extended-to-13-74-lakh-hectares/",
+      "important": false
+    },
+    {
+      "id": "20b4717c",
+      "title": "वित्त वर्ष 2027 में धीमी पड़ सकती है ट्रैक्टर बिक्री की रफ्तार, ICRA ने जताई 1-4% ग्रोथ की उम्मीद",
+      "summary": "वित्त वर्ष 2027 में धीमी पड़ सकती है ट्रैक्टर बिक्री की रफ्तार, ICRA ने जताई 1-4% ग्रोथ की उम्मीद",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-22",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/tractor-sales-growth-may-slow-down-in-fy2027-icra-projects-1-4-growth/",
+      "important": false
+    },
+    {
+      "id": "fc0fb83e",
+      "title": "10 साल में दोगुने से ज्यादा हुआ मक्का उत्पादन, 550 लाख टन पहुंचा आंकड़ा",
+      "summary": "10 साल में दोगुने से ज्यादा हुआ मक्का उत्पादन, 550 लाख टन पहुंचा आंकड़ा",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-22",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/maize-production-has-more-than-doubled-in-10-years-reaching-55-million-tonnes/",
+      "important": false
+    },
+    {
+      "id": "27a1cfa7",
+      "title": "देश में बागवानी उत्पादन 3,869 लाख टन पहुंचा, आंध्र प्रदेश में बनेगा ग्लोबल हॉर्टिकल्चर हब",
+      "summary": "देश में बागवानी उत्पादन 3,869 लाख टन पहुंचा, आंध्र प्रदेश में बनेगा ग्लोबल हॉर्टिकल्चर हब",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-22",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/horticultural-production-in-the-country-has-reached-386-9-lakh-tonnes-andhra-pradesh-to-become-a-global-horticulture-hub/",
+      "important": false
+    },
+    {
+      "id": "6c407c30",
+      "title": "24 दिसंबर को हैदराबाद जाएंगे कृषि मंत्री शिवराज सिंह चौहान, श्री अन्न और तिलहन अनुसंधान का लेंगे जायजा; किसानों और उद्यम",
+      "summary": "24 दिसंबर को हैदराबाद जाएंगे कृषि मंत्री शिवराज सिंह चौहान, श्री अन्न और तिलहन अनुसंधान का लेंगे जायजा; किसानों और उद्यमियों से करेंगे संवाद",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-22",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/agriculture-minister-shivraj-singh-chouhan-will-visit-hyderabad-on-december-24-he-will-review-research-on-shri-anna-millets-and-oilseeds-and-engage-in-discussions-with-farmers-and-entrepreneurs/",
+      "important": false
+    },
+    {
+      "id": "c2d45366",
+      "title": "देश में पहली बार खेत स्तर पर फसल बीमा का पायलट शुरू, मध्य प्रदेश समेत 4 राज्यों के 12 हजार किसान होंगे शामिल",
+      "summary": "देश में पहली बार खेत स्तर पर फसल बीमा का पायलट शुरू, मध्य प्रदेश समेत 4 राज्यों के 12 हजार किसान होंगे शामिल",
+      "level": "central",
+      "category": "insurance",
+      "date": "2026-12-22",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/pilot-project-for-farm-level-crop-insurance-launched-for-the-first-time-in-the-country-12000-farmers-across-4-states-including-madhya-pradesh-will-participate/",
+      "important": false
+    },
     {
       "id": "0505d9e0",
       "title": "आज का मक्का मंडी रेट (21 दिसंबर 2026)",
@@ -463,94 +551,6 @@
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/relief-for-livestock-farmers-application-deadline-for-nandini-dairy-schemes-extended-now-open-until-december-18/",
       "important": true
-    },
-    {
-      "id": "9c30d45c",
-      "title": "नाबार्ड द्वारा भोपाल में राज्य ग्रामीण विकास सम्मेलन का आयोजन",
-      "summary": "नाबार्ड द्वारा भोपाल में राज्य ग्रामीण विकास सम्मेलन का आयोजन",
-      "level": "state",
-      "category": "general",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/state-rural-development-conference-organized-by-nabard-in-bhopal/",
-      "important": false
-    },
-    {
-      "id": "884645cc",
-      "title": "खाड़ी देशों में भारतीय प्याज निर्यात पर शिपिंग संकट और यमन से बढ़ती प्रतिस्पर्धा का असर",
-      "summary": "खाड़ी देशों में भारतीय प्याज निर्यात पर शिपिंग संकट और यमन से बढ़ती प्रतिस्पर्धा का असर",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/impact-of-the-shipping-crisis-and-rising-competition-from-yemen-on-indian-onion-exports-to-gulf-countries/",
-      "important": false
-    },
-    {
-      "id": "a2305bce",
-      "title": "सीहोर : अमानक बीज लॉट की शेष मात्रा के क्रय-विक्रय एवं स्थानांतरण पर तत्काल प्रभाव से प्रतिबंध",
-      "summary": "सीहोर : अमानक बीज लॉट की शेष मात्रा के क्रय-विक्रय एवं स्थानांतरण पर तत्काल प्रभाव से प्रतिबंध",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/sehore-purchase-sale-and-transfer-of-the-remaining-stock-of-substandard-seed-lots-prohibited-with-immediate-effect/",
-      "important": false
-    },
-    {
-      "id": "4012ff1c",
-      "title": "डिंडोरी में बनेगा आधुनिक ‘श्री अन्न’ अनुसंधान संस्थान",
-      "summary": "डिंडोरी में बनेगा आधुनिक ‘श्री अन्न’ अनुसंधान संस्थान",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/a-modern-shri-anna-research-institute-will-be-established-in-dindori/",
-      "important": false
-    },
-    {
-      "id": "99bd1e54",
-      "title": "महाराष्ट्र में ई-फसल सर्वे अटकने पर भी नहीं रुकेगा किसानों का सरकारी लाभ, 31 दिसंबर तक बढ़ी ऑफलाइन निरीक्षण की तारीख",
-      "summary": "महाराष्ट्र में ई-फसल सर्वे अटकने पर भी नहीं रुकेगा किसानों का सरकारी लाभ, 31 दिसंबर तक बढ़ी ऑफलाइन निरीक्षण की तारीख",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-in-maharashtra-will-continue-to-receive-government-benefits-even-if-the-e-crop-survey-process-faces-delays-the-deadline-for-offline-inspections-has-been-extended-until-december-31/",
-      "important": true
-    },
-    {
-      "id": "6b529f43",
-      "title": "सागर : शासकीय योजना से किसान के खेत में पहुंची सौर ऊर्जा",
-      "summary": "सागर : शासकीय योजना से किसान के खेत में पहुंची सौर ऊर्जा",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/sagar-solar-energy-reaches-a-farmers-field-through-a-government-scheme/",
-      "important": false
-    },
-    {
-      "id": "0238354a",
-      "title": "भारत-अमेरिका व्यापार समझौते से किसानों को मिलेंगे नए बाजार, बासमती चावल, मसाले और चाय के निर्यात को मिलेगा बढ़ावा",
-      "summary": "भारत-अमेरिका व्यापार समझौते से किसानों को मिलेंगे नए बाजार, बासमती चावल, मसाले और चाय के निर्यात को मिलेगा बढ़ावा",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/the-india-us-trade-agreement-will-provide-new-markets-for-farmers-and-boost-the-export-of-basmati-rice-spices-and-tea/",
-      "important": false
-    },
-    {
-      "id": "62aa6315",
-      "title": "जैन इरिगेशन द्वारा 14 दिसंबर से 10 जनवरी तक कृषि महोत्सव का आयोजन",
-      "summary": "जैन इरिगेशन द्वारा 14 दिसंबर से 10 जनवरी तक कृषि महोत्सव का आयोजन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/industry-news/agriculture-festival-organized-by-jain-irrigation-from-14-december-to-10-january/",
-      "important": false
     }
   ]
 }
