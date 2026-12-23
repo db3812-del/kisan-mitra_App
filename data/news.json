@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-23T05:33:47Z",
-  "new_count": 0,
+  "updated": "2026-12-23T13:27:23Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "47123ade",
+      "title": "आज का सोयाबीन मंडी रेट (23 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (23 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-23",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-23-2026/",
+      "important": false
+    },
+    {
+      "id": "ac5ac650",
+      "title": "राष्ट्रीय किसान दिवस पर किसान को मिला खास सम्मान, शिवराज सिंह चौहान ने अपनी कुर्सी पर बैठाकर पहनाई पगड़ी",
+      "summary": "राष्ट्रीय किसान दिवस पर किसान को मिला खास सम्मान, शिवराज सिंह चौहान ने अपनी कुर्सी पर बैठाकर पहनाई पगड़ी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-23",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/farmer-got-special-honor-on-national-farmers-day-shivraj-singh-chouhan-made-him-sit-on-his-chair-and-wore-turban/",
+      "important": false
+    },
+    {
+      "id": "c7da8d7b",
+      "title": "श्री अन्न (मिलेट्स) का नियमित सेवन स्वास्थ्य के लिए अत्यंत उपयोगी-जिला पंचायत अध्यक्ष श्रीमति पटैल",
+      "summary": "श्री अन्न (मिलेट्स) का नियमित सेवन स्वास्थ्य के लिए अत्यंत उपयोगी-जिला पंचायत अध्यक्ष श्रीमति पटैल",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-23",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/regular-consumption-of-millets-shri-anna-is-highly-beneficial-for-health-district-panchayat-president-smt-patel/",
+      "important": false
+    },
+    {
+      "id": "4f567cb1",
+      "title": "मिट्टी की सेहत और मृदा स्वास्थ्य कार्ड !",
+      "summary": "मिट्टी की सेहत और मृदा स्वास्थ्य कार्ड !",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-23",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/soil-health-and-soil-health-cards/",
+      "important": false
+    },
+    {
+      "id": "09de7265",
+      "title": "गुना में राष्ट्रीय किसान दिवस पर कृषक-वैज्ञानिक परिचर्चा आयोजित",
+      "summary": "गुना में राष्ट्रीय किसान दिवस पर कृषक-वैज्ञानिक परिचर्चा आयोजित",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-23",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-scientists-discussion-organized-in-guna-on-national-farmers-day/",
+      "important": false
+    },
+    {
+      "id": "34f66284",
+      "title": "आगर मालवा: वर्मी कम्पोस्ट यूनिट से जितेंद्र को हो रही सालाना सात लाख की आय",
+      "summary": "आगर मालवा: वर्मी कम्पोस्ट यूनिट से जितेंद्र को हो रही सालाना सात लाख की आय",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-23",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/agar-malwa-jitendra-earns-an-annual-income-of-seven-lakh-rupees-from-his-vermicompost-unit/",
+      "important": false
+    },
+    {
+      "id": "db219b20",
+      "title": "सतना : बीज एवं फार्म विकास निगम का क्षेत्रीय कार्यालय नए कलेक्ट्रेट भवन में स्थानांतरित",
+      "summary": "सतना : बीज एवं फार्म विकास निगम का क्षेत्रीय कार्यालय नए कलेक्ट्रेट भवन में स्थानांतरित",
+      "level": "state",
+      "category": "general",
+      "date": "2026-12-23",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/satna-regional-office-of-the-seeds-and-farm-development-corporation-shifted-to-the-new-collectorate-building/",
+      "important": false
+    },
+    {
+      "id": "e597baeb",
+      "title": "फसल बीमा से संबंधित प्रकरण लंबित न रहें – कलेक्टर उज्जैन",
+      "summary": "फसल बीमा से संबंधित प्रकरण लंबित न रहें – कलेक्टर उज्जैन",
+      "level": "central",
+      "category": "insurance",
+      "date": "2026-12-23",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/ensure-no-cases-related-to-crop-insurance-remain-pending-collector-ujjain/",
+      "important": false
+    },
     {
       "id": "189253db",
       "title": "बालाघाट : ग्रीष्मकालीन धान की जगह लगाएं मूंग, उड़द और मक्का",
@@ -463,94 +551,6 @@
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/dindori-demonstration-of-wheat-sowing-using-zero-till-seed-drill-technology-organized/",
       "important": false
-    },
-    {
-      "id": "7a38f1e0",
-      "title": "नरसिंहपुर : रामकुमार ने आधुनिक तकनीक और फसल विविधीकरण से खेती को बनाया लाभ का धंधा",
-      "summary": "नरसिंहपुर : रामकुमार ने आधुनिक तकनीक और फसल विविधीकरण से खेती को बनाया लाभ का धंधा",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-17",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/narsinghpur-ramkumar-has-turned-farming-into-a-profitable-venture-through-modern-technology-and-crop-diversification/",
-      "important": false
-    },
-    {
-      "id": "f74250f9",
-      "title": "नरसिंहपुर में बनेगी प्रदेश की आदर्श एवं मॉडल मंडी – मंत्री श्री पटेल",
-      "summary": "नरसिंहपुर में बनेगी प्रदेश की आदर्श एवं मॉडल मंडी – मंत्री श्री पटेल",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-17",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/narsinghpur-to-host-the-states-ideal-model-agricultural-market-mandi-minister-mr-patel/",
-      "important": false
-    },
-    {
-      "id": "726f2e70",
-      "title": "यूपी का अनुपूरक बजट: किसानों के लिए 12,500 करोड़ रुपये आवंटित, दुर्घटना बीमा और दलहन-तिलहन की खेती को मिलेगा बढ़ावा",
-      "summary": "यूपी का अनुपूरक बजट: किसानों के लिए 12,500 करोड़ रुपये आवंटित, दुर्घटना बीमा और दलहन-तिलहन की खेती को मिलेगा बढ़ावा",
-      "level": "central",
-      "category": "insurance",
-      "date": "2026-12-17",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/ups-supplementary-budget-rs-12500-crore-allocated-for-farmers-to-boost-accident-insurance-and-the-cultivation-of-pulses-and-oilseeds/",
-      "important": false
-    },
-    {
-      "id": "b7b76c41",
-      "title": "नरसिंहपुर : जिला स्तरीय कृषि स्थायी समिति की समीक्षा बैठक संपन्न",
-      "summary": "नरसिंहपुर : जिला स्तरीय कृषि स्थायी समिति की समीक्षा बैठक संपन्न",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-17",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/narsinghpur-review-meeting-of-the-district-level-standing-committee-on-agriculture-concludes/",
-      "important": false
-    },
-    {
-      "id": "d199ac32",
-      "title": "कटनी : धान व मटर का अवैध परिवहन करते चार ट्रक पकड़े",
-      "summary": "कटनी : धान व मटर का अवैध परिवहन करते चार ट्रक पकड़े",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-17",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/katni-four-trucks-intercepted-while-illegally-transporting-paddy-and-peas/",
-      "important": false
-    },
-    {
-      "id": "29b5a18d",
-      "title": "जबलपुर कलेक्टर ने देखी जैविक खेती, जैविक गुड़ एवं साइलेज निर्माण इकाई",
-      "summary": "जबलपुर कलेक्टर ने देखी जैविक खेती, जैविक गुड़ एवं साइलेज निर्माण इकाई",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-17",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/jabalpur-collector-inspected-the-organic-farming-organic-jaggery-and-silage-production-unit/",
-      "important": false
-    },
-    {
-      "id": "3fafdca8",
-      "title": "देवास : मशरूम उत्पादन पर पांच दिवसीय प्रशिक्षण संपन्न",
-      "summary": "देवास : मशरूम उत्पादन पर पांच दिवसीय प्रशिक्षण संपन्न",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/dewas-five-day-training-on-mushroom-production-concludes/",
-      "important": false
-    },
-    {
-      "id": "82d6a672",
-      "title": "पशुपालकों को राहत, नंदिनी डेयरी योजनाओं में आवेदन की तारीख बढ़ी; अब 18 दिसंबर तक मिलेगा मौका",
-      "summary": "पशुपालकों को राहत, नंदिनी डेयरी योजनाओं में आवेदन की तारीख बढ़ी; अब 18 दिसंबर तक मिलेगा मौका",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-16",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/relief-for-livestock-farmers-application-deadline-for-nandini-dairy-schemes-extended-now-open-until-december-18/",
-      "important": true
     }
   ]
 }
