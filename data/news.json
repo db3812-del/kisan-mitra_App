@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-24T05:38:12Z",
-  "new_count": 0,
+  "updated": "2026-12-24T13:34:16Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "31d2ad7f",
+      "title": "आज का मक्का मंडी रेट (24 दिसंबर2026)",
+      "summary": "आज का मक्का मंडी रेट (24 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-24",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-24-2026/",
+      "important": false
+    },
+    {
+      "id": "687bc3cd",
+      "title": "आज का धान मंडी रेट (24 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (24 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-24",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-24-2026/",
+      "important": false
+    },
+    {
+      "id": "571f0473",
+      "title": "धानुका एग्रीटेक ने DART सिहोल में किसान दिवस मनाया, पलवल को मॉडल कृषि जिला बनाने की पहल",
+      "summary": "धानुका एग्रीटेक ने DART सिहोल में किसान दिवस मनाया, पलवल को मॉडल कृषि जिला बनाने की पहल",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-24",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/industry-news/dhanuka-agritech-celebrated-kisan-diwas-farmers-day-at-dart-sihol-as-part-of-an-initiative-to-transform-palwal-into-a-model-agricultural-district/",
+      "important": false
+    },
+    {
+      "id": "2549a199",
+      "title": "आज का सोयाबीन मंडी रेट (24 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (24 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-24",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-24-2026/",
+      "important": false
+    },
+    {
+      "id": "c7c6059d",
+      "title": "शहडोल : एसडीएम ने सर्वेयर से मौके पर कराया धान की गुणवत्ता का परीक्षण",
+      "summary": "शहडोल : एसडीएम ने सर्वेयर से मौके पर कराया धान की गुणवत्ता का परीक्षण",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-24",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/shahdol-sdm-gets-paddy-quality-tested-on-site-by-a-surveyor/",
+      "important": false
+    },
+    {
+      "id": "3c090ba6",
+      "title": "उमरिया: 15 बैगा हितग्राहियों को दुधारू पशु वितरित",
+      "summary": "उमरिया: 15 बैगा हितग्राहियों को दुधारू पशु वितरित",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-24",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/umaria-milch-animals-distributed-to-15-baiga-beneficiaries/",
+      "important": false
+    },
+    {
+      "id": "a53b1b43",
+      "title": "मुरैना : कृषक संगोष्ठी आयोजित",
+      "summary": "मुरैना : कृषक संगोष्ठी आयोजित",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-24",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/morena-farmers-seminar-organized/",
+      "important": false
+    },
+    {
+      "id": "f968b9e1",
+      "title": "25 दिसंबर को तेलंगाना दौरे पर रहेंगे केंद्रीय मंत्री शिवराज सिंह चौहान",
+      "summary": "25 दिसंबर को तेलंगाना दौरे पर रहेंगे केंद्रीय मंत्री शिवराज सिंह चौहान",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-24",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/union-minister-shivraj-singh-chouhan-will-be-on-a-visit-to-telangana-on-december-25/",
+      "important": false
+    },
     {
       "id": "47123ade",
       "title": "आज का सोयाबीन मंडी रेट (23 दिसंबर2026)",
@@ -462,94 +550,6 @@
       "date": "2026-12-18",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/national-news/genome-sequencing-of-ghungroo-indias-first-registered-pig-breed-achieved-by-scientists-in-guwahati-a-major-breakthrough/",
-      "important": false
-    },
-    {
-      "id": "1de7554e",
-      "title": "भारत-अमेरिका और भारत-ईयू व्यापार समझौतों से किसानों के लिए खुलेंगे वैश्विक बाजारों के नए द्वार: शिवराज सिंह चौहान",
-      "summary": "भारत-अमेरिका और भारत-ईयू व्यापार समझौतों से किसानों के लिए खुलेंगे वैश्विक बाजारों के नए द्वार: शिवराज सिंह चौहान",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-18",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/india-us-and-india-eu-trade-agreements-will-open-new-doors-to-global-markets-for-farmers-shivraj-singh-chouhan/",
-      "important": false
-    },
-    {
-      "id": "21bdf307",
-      "title": "आज का गेहूं मंडी रेट (18 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (18 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-18",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-18-2026/",
-      "important": false
-    },
-    {
-      "id": "4df08cb8",
-      "title": "आज का मक्का मंडी रेट (18 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (18 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-18",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-18-2026/",
-      "important": false
-    },
-    {
-      "id": "f1b9842c",
-      "title": "आज का धान मंडी रेट (18 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (18 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-18",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-18-2026/",
-      "important": false
-    },
-    {
-      "id": "100199a0",
-      "title": "इफको की ‘संकट हरण बीमा योजना’ से दो किसान परिवारों को मिली ₹2.80 लाख की राहत",
-      "summary": "इफको की ‘संकट हरण बीमा योजना’ से दो किसान परिवारों को मिली ₹2.80 लाख की राहत",
-      "level": "central",
-      "category": "insurance",
-      "date": "2026-12-18",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/two-farming-families-received-relief-of-%e2%82%b92-80-lakh-through-iffcos-sankat-haran-bima-yojana-crisis-relief-insurance-scheme/",
-      "important": false
-    },
-    {
-      "id": "5fb7fcde",
-      "title": "आज का सोयाबीन मंडी रेट (18 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (18 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-18",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-18-2026/",
-      "important": false
-    },
-    {
-      "id": "7d653a0e",
-      "title": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा की",
-      "summary": "डिंडोरी : उद्यानिकी एवं खाद्य प्रसंस्करण विभाग की योजनाओं की समीक्षा की",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-17",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/dindori-reviewed-the-schemes-of-the-department-of-horticulture-and-food-processing/",
-      "important": false
-    },
-    {
-      "id": "f7ee3f37",
-      "title": "डिंडोरी : जीरो टिल सीड ड्रिल तकनीक से गेहूं की बुवाई का प्रदर्शन आयोजित",
-      "summary": "डिंडोरी : जीरो टिल सीड ड्रिल तकनीक से गेहूं की बुवाई का प्रदर्शन आयोजित",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-17",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/dindori-demonstration-of-wheat-sowing-using-zero-till-seed-drill-technology-organized/",
       "important": false
     }
   ]
