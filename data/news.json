@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-25T05:26:14Z",
-  "new_count": 0,
+  "updated": "2026-12-25T13:25:43Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "5714e16b",
+      "title": "हरदा : जिला पंचायत सीईओ ने किया गौ संवर्धन इकाई का अवलोकन",
+      "summary": "हरदा : जिला पंचायत सीईओ ने किया गौ संवर्धन इकाई का अवलोकन",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/harda-district-panchayat-ceo-inspects-cattle-development-unit/",
+      "important": false
+    },
+    {
+      "id": "5251f15e",
+      "title": "गुना : राष्ट्रीय किसान दिवस पर कृषक-वैज्ञानिक परिचर्चा आयोजित",
+      "summary": "गुना : राष्ट्रीय किसान दिवस पर कृषक-वैज्ञानिक परिचर्चा आयोजित",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/guna-farmer-scientist-discussion-held-on-national-farmers-day/",
+      "important": false
+    },
+    {
+      "id": "635ee528",
+      "title": "मछली उत्पादन में भारत की रफ्तार तेज, 12 साल में दोगुने से ज्यादा हुआ उत्पादन",
+      "summary": "मछली उत्पादन में भारत की रफ्तार तेज, 12 साल में दोगुने से ज्यादा हुआ उत्पादन",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/indias-fish-production-is-growing-rapidly-output-has-more-than-doubled-in-12-years/",
+      "important": false
+    },
+    {
+      "id": "a743e7bb",
+      "title": "अनूपपुर कलेक्टर ने किया धान उपार्जन केंद्र का निरीक्षण",
+      "summary": "अनूपपुर कलेक्टर ने किया धान उपार्जन केंद्र का निरीक्षण",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/anuppur-collector-inspected-the-paddy-procurement-center/",
+      "important": false
+    },
+    {
+      "id": "b2bca1c0",
+      "title": "आज का गेहूं मंडी रेट (25 दिसंबर 2026)",
+      "summary": "आज का गेहूं मंडी रेट (25 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-25-2026/",
+      "important": false
+    },
+    {
+      "id": "d272baab",
+      "title": "आज का मक्का मंडी रेट (25 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (25 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-25-2026/",
+      "important": false
+    },
+    {
+      "id": "ddcf224b",
+      "title": "आज का धान मंडी रेट (25 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (25 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-25-2026/",
+      "important": false
+    },
+    {
+      "id": "718bc872",
+      "title": "आज का सोयाबीन मंडी रेट (25 दिसंबर2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (25 दिसंबर2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-25-2026/",
+      "important": false
+    },
     {
       "id": "31d2ad7f",
       "title": "आज का मक्का मंडी रेट (24 दिसंबर2026)",
@@ -462,94 +550,6 @@
       "date": "2026-12-19",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/moving-away-from-traditional-farming-to-focus-on-market-demand-a-chia-seed-crop-is-now-flourishing-across-40-acres-in-anuppur/",
-      "important": false
-    },
-    {
-      "id": "72da0e1a",
-      "title": "यूपी में 2.74 लाख टन उड़द खरीदेगी केंद्र सरकार, छत्तीसगढ़ में मूंग-तुअर और मूंगफली की भी होगी MSP पर खरीदी",
-      "summary": "यूपी में 2.74 लाख टन उड़द खरीदेगी केंद्र सरकार, छत्तीसगढ़ में मूंग-तुअर और मूंगफली की भी होगी MSP पर खरीदी",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/the-central-government-will-procure-2-74-lakh-tonnes-of-urad-black-gram-in-up-in-chhattisgarh-moong-green-gram-tur-pigeon-pea-and-groundnut-will-also-be-procured-at-msp/",
-      "important": true
-    },
-    {
-      "id": "4dae4d1b",
-      "title": "25 दिसंबर के बाद भी कर सकते हैं गेहूं की बुवाई, ICAR ने जारी की पछेती किस्मों की सलाह; किसानों को प्रमाणित बीज चुनने की ",
-      "summary": "25 दिसंबर के बाद भी कर सकते हैं गेहूं की बुवाई, ICAR ने जारी की पछेती किस्मों की सलाह; किसानों को प्रमाणित बीज चुनने की हिदायत",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/wheat-can-be-sown-even-after-december-25-icar-recommends-late-sown-varieties-and-advises-farmers-to-opt-for-certified-seeds/",
-      "important": false
-    },
-    {
-      "id": "abc4636f",
-      "title": "रबी सीजन में किसानों को कमाई का मौका, दिसंबर में टमाटर, मूली, पालक और पत्ता गोभी की खेती से बढ़ा सकते हैं आमदनी",
-      "summary": "रबी सीजन में किसानों को कमाई का मौका, दिसंबर में टमाटर, मूली, पालक और पत्ता गोभी की खेती से बढ़ा सकते हैं आमदनी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/crop-cultivation/an-opportunity-for-farmers-to-earn-during-the-rabi-season-cultivating-tomatoes-radishes-spinach-and-cabbage-in-december-can-help-increase-their-income/",
-      "important": false
-    },
-    {
-      "id": "77f203b6",
-      "title": "सूखे की मार झेल रहे किसानों को सरकार का भरोसा, दो दिन खेतों में उतरकर नुकसान का आकलन करेंगे मंत्री",
-      "summary": "सूखे की मार झेल रहे किसानों को सरकार का भरोसा, दो दिन खेतों में उतरकर नुकसान का आकलन करेंगे मंत्री",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/government-assures-farmers-hit-by-drought-ministers-to-spend-two-days-in-the-fields-to-assess-the-damage/",
-      "important": false
-    },
-    {
-      "id": "c8143778",
-      "title": "एग्रीज़ी ने जीता खाद्य प्रसंस्करण प्रौद्योगिकी और नवाचार पुरस्कार",
-      "summary": "एग्रीज़ी ने जीता खाद्य प्रसंस्करण प्रौद्योगिकी और नवाचार पुरस्कार",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/agrizy-wins-food-processing-technology-and-innovation-award/",
-      "important": false
-    },
-    {
-      "id": "490ab7b5",
-      "title": "आज का गेहूं मंडी रेट (19 दिसंबर2026)",
-      "summary": "आज का गेहूं मंडी रेट (19 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-19-december-2026/",
-      "important": false
-    },
-    {
-      "id": "944fd081",
-      "title": "खंडवा कलेक्टर ने जावर सिंचाई परियोजना क्षेत्र की व्यवस्थाओं का लिया जायजा",
-      "summary": "खंडवा कलेक्टर ने जावर सिंचाई परियोजना क्षेत्र की व्यवस्थाओं का लिया जायजा",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-18",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/khandwa-collector-inspected-the-arrangements-in-the-jawar-irrigation-project-area/",
-      "important": false
-    },
-    {
-      "id": "ebd3d374",
-      "title": "भारत की पहली पंजीकृत सुअर नस्ल घुंघरू का जीनोम अनुक्रमण, गुवाहाटी के वैज्ञानिकों ने हासिल की बड़ी उपलब्धि",
-      "summary": "भारत की पहली पंजीकृत सुअर नस्ल घुंघरू का जीनोम अनुक्रमण, गुवाहाटी के वैज्ञानिकों ने हासिल की बड़ी उपलब्धि",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-18",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/genome-sequencing-of-ghungroo-indias-first-registered-pig-breed-achieved-by-scientists-in-guwahati-a-major-breakthrough/",
       "important": false
     }
   ]
