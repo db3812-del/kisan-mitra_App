@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-25T13:25:43Z",
-  "new_count": 8,
+  "updated": "2026-12-25T22:38:46Z",
+  "new_count": 4,
   "articles": [
+    {
+      "id": "f4caba20",
+      "title": "₹12-14 किलो बिक रहा प्याज, लागत निकालना भी मुश्किल; महाराष्ट्र के किसानों सरकार को राज्यव्यापी आंदोलन की दी चेतावनी",
+      "summary": "₹12-14 किलो बिक रहा प्याज, लागत निकालना भी मुश्किल; महाराष्ट्र के किसानों सरकार को राज्यव्यापी आंदोलन की दी चेतावनी",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/onions-are-selling-for-%e2%82%b912-14-per-kg-making-it-difficult-even-to-recover-production-costs-farmers-in-maharashtra-have-warned-the-government-of-a-state-wide-agitation/",
+      "important": false
+    },
+    {
+      "id": "72de39e5",
+      "title": "कर्नाटक में किसानों को बड़ी राहत, सरकार लगाएगी 5,600 बोरवेल; सूखे से प्रभावित किसानों को मिलेगा फायदा",
+      "summary": "कर्नाटक में किसानों को बड़ी राहत, सरकार लगाएगी 5,600 बोरवेल; सूखे से प्रभावित किसानों को मिलेगा फायदा",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/major-relief-for-farmers-in-karnataka-government-to-install-5600-borewells-drought-affected-farmers-to-benefit/",
+      "important": false
+    },
+    {
+      "id": "a1814555",
+      "title": "झींगा और खारे पानी में मछली पालन करने वाले किसानों के लिए ऑनलाइन पोर्टल शुरू, 30 दिन में मिलेगा रजिस्ट्रेशन",
+      "summary": "झींगा और खारे पानी में मछली पालन करने वाले किसानों के लिए ऑनलाइन पोर्टल शुरू, 30 दिन में मिलेगा रजिस्ट्रेशन",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/online-portal-launched-for-shrimp-and-saltwater-fish-farmers-registration-to-be-provided-within-30-days/",
+      "important": false
+    },
+    {
+      "id": "ddcd2408",
+      "title": "फलों को पकाने वाले केमिकल एथेफोन पर बढ़ी सख्ती, आयात नियमों और इस्तेमाल को लेकर कानूनी जांच",
+      "summary": "फलों को पकाने वाले केमिकल एथेफोन पर बढ़ी सख्ती, आयात नियमों और इस्तेमाल को लेकर कानूनी जांच",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-25",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/stricter-controls-on-ethephon-a-chemical-used-to-ripen-fruits-with-legal-scrutiny-underway-regarding-import-regulations-and-its-usage/",
+      "important": false
+    },
     {
       "id": "5714e16b",
       "title": "हरदा : जिला पंचायत सीईओ ने किया गौ संवर्धन इकाई का अवलोकन",
@@ -506,50 +550,6 @@
       "date": "2026-12-19",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/a-delegation-from-the-pandhurna-district-congress-committee-met-with-the-collector/",
-      "important": false
-    },
-    {
-      "id": "1dace594",
-      "title": "उमरिया में कृषक संगोष्ठी, कार्यशाला एवं प्रदर्शनी संपन्न",
-      "summary": "उमरिया में कृषक संगोष्ठी, कार्यशाला एवं प्रदर्शनी संपन्न",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-seminar-workshop-and-exhibition-concluded-in-umaria/",
-      "important": false
-    },
-    {
-      "id": "6ad5b76b",
-      "title": "आत्मा से कृषि अनुसंधानो में देखी उन्नत तकनीक",
-      "summary": "आत्मा से कृषि अनुसंधानो में देखी उन्नत तकनीक",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/advanced-techniques-observed-in-agricultural-research-through-atma/",
-      "important": false
-    },
-    {
-      "id": "e6264065",
-      "title": "तीन साल में विकास की नई इबारत, अब युवाओं के लिए ढाई लाख नौकरियों का लक्ष्य",
-      "summary": "तीन साल में विकास की नई इबारत, अब युवाओं के लिए ढाई लाख नौकरियों का लक्ष्य",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/a-new-chapter-of-development-written-in-three-years-now-a-target-of-2-5-lakh-jobs-for-the-youth/",
-      "important": false
-    },
-    {
-      "id": "779b6ae4",
-      "title": "परंपरागत खेती छोड़ बाजार की मांग पर जोर, अनूपपुर के 40 एकड़ में लहलहा रही चिया सीड की फसल",
-      "summary": "परंपरागत खेती छोड़ बाजार की मांग पर जोर, अनूपपुर के 40 एकड़ में लहलहा रही चिया सीड की फसल",
-      "level": "state",
-      "category": "market",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/moving-away-from-traditional-farming-to-focus-on-market-demand-a-chia-seed-crop-is-now-flourishing-across-40-acres-in-anuppur/",
       "important": false
     }
   ]
