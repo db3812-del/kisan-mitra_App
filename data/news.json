@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-26T05:22:30Z",
-  "new_count": 0,
+  "updated": "2026-12-26T12:43:35Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "9d4f3418",
+      "title": "आज का गेहूं मंडी रेट (26 दिसंबर 2026)",
+      "summary": "आज का गेहूं मंडी रेट (26 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-26-2026/",
+      "important": false
+    },
+    {
+      "id": "dd1958c7",
+      "title": "आज का मक्का मंडी रेट (26 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (26 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-26-2026/",
+      "important": false
+    },
+    {
+      "id": "d2a9d4cc",
+      "title": "आज का सोयाबीन मंडी रेट (26 दिसंबर 2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (26 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-26-2026/",
+      "important": false
+    },
+    {
+      "id": "c007d456",
+      "title": "आज का धान मंडी रेट (26 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (26 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-26-2026/",
+      "important": false
+    },
+    {
+      "id": "6ee3723e",
+      "title": "भोपाल : कृषि एवं संबद्ध विभागों की संयुक्त समीक्षा बैठक आयोजित",
+      "summary": "भोपाल : कृषि एवं संबद्ध विभागों की संयुक्त समीक्षा बैठक आयोजित",
+      "level": "state",
+      "category": "general",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/bhopal-joint-review-meeting-of-agriculture-and-allied-departments-held/",
+      "important": false
+    },
+    {
+      "id": "3377f771",
+      "title": "शिवपुरी में एकीकृत नाशीजीव प्रबंधन प्रशिक्षण संपन्न",
+      "summary": "शिवपुरी में एकीकृत नाशीजीव प्रबंधन प्रशिक्षण संपन्न",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/integrated-pest-management-training-concludes-in-shivpuri/",
+      "important": false
+    },
+    {
+      "id": "e32a4261",
+      "title": "गुना कलेक्टर ने प्याज-लहसुन की खेती का किया निरीक्षण",
+      "summary": "गुना कलेक्टर ने प्याज-लहसुन की खेती का किया निरीक्षण",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/guna-collector-inspected-onion-and-garlic-cultivation/",
+      "important": false
+    },
+    {
+      "id": "62288c06",
+      "title": "खाद सब्सिडी का बजट दिसंबर में ही खत्म, सरकार को देने पड़े 21,800 करोड़ रुपये अतिरिक्त",
+      "summary": "खाद सब्सिडी का बजट दिसंबर में ही खत्म, सरकार को देने पड़े 21,800 करोड़ रुपये अतिरिक्त",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/fertilizer-subsidy-budget-exhausted-by-december-government-had-to-provide-an-additional-rs-21800-crore/",
+      "important": false
+    },
     {
       "id": "f4caba20",
       "title": "₹12-14 किलो बिक रहा प्याज, लागत निकालना भी मुश्किल; महाराष्ट्र के किसानों सरकार को राज्यव्यापी आंदोलन की दी चेतावनी",
@@ -462,94 +550,6 @@
       "date": "2026-12-21",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/raisen-plant-fruit-bearing-and-forestry-trees-along-the-field-boundaries-alongside-your-crops/",
-      "important": false
-    },
-    {
-      "id": "ff331400",
-      "title": "रायसेन : गेहूं की फसल में ज़रूरत से ज़्यादा यूरिया का प्रयोग नुकसानदायक",
-      "summary": "रायसेन : गेहूं की फसल में ज़रूरत से ज़्यादा यूरिया का प्रयोग नुकसानदायक",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-21",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/raisen-excessive-use-of-urea-in-wheat-crops-is-harmful/",
-      "important": false
-    },
-    {
-      "id": "0e81ecd2",
-      "title": "ग्राम बुधवाड़ा के प्रगतिशील किसान नारायण मीना की प्रेरणादायक कहानी",
-      "summary": "ग्राम बुधवाड़ा के प्रगतिशील किसान नारायण मीना की प्रेरणादायक कहानी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-21",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/the-inspiring-story-of-narayan-meena-a-progressive-farmer-from-the-village-of-budhwada/",
-      "important": false
-    },
-    {
-      "id": "9b40a03c",
-      "title": "आज का मक्का मंडी रेट (19 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (19 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-19-december-2026/",
-      "important": false
-    },
-    {
-      "id": "ff3ddf34",
-      "title": "आज का धान मंडी रेट (19 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (19 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-19-2026/",
-      "important": false
-    },
-    {
-      "id": "ced63f26",
-      "title": "आज का सोयाबीन मंडी रेट (19 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (19 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-19-2026/",
-      "important": false
-    },
-    {
-      "id": "b5d3db1c",
-      "title": "कृषक वैज्ञानिक संवाद में प्राकृतिक खेती प्रमुख",
-      "summary": "कृषक वैज्ञानिक संवाद में प्राकृतिक खेती प्रमुख",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/natural-farming-takes-center-stage-in-farmer-scientist-dialogue/",
-      "important": false
-    },
-    {
-      "id": "151f62a0",
-      "title": "केस कंस्ट्रक्शन इक्विपमेंट ने 770 एनएक्सई प्लस बैकहो लोडर लॉन्च किया",
-      "summary": "केस कंस्ट्रक्शन इक्विपमेंट ने 770 एनएक्सई प्लस बैकहो लोडर लॉन्च किया",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/case-construction-equipment-has-launched-the-770-nxe-plus-backhoe-loader/",
-      "important": false
-    },
-    {
-      "id": "f0cdd403",
-      "title": "पांढुर्ना जिला कांग्रेस कमेटी प्रतिनिधिमंडल ने कलेक्टर से मुलाकात की",
-      "summary": "पांढुर्ना जिला कांग्रेस कमेटी प्रतिनिधिमंडल ने कलेक्टर से मुलाकात की",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-19",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/a-delegation-from-the-pandhurna-district-congress-committee-met-with-the-collector/",
       "important": false
     }
   ]
