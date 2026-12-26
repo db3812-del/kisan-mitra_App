@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-26T12:43:35Z",
-  "new_count": 8,
+  "updated": "2026-12-26T21:35:25Z",
+  "new_count": 1,
   "articles": [
+    {
+      "id": "0aa7478f",
+      "title": "खाद की नई दरें घोषित, दामों में बड़ा बदलाव",
+      "summary": "खाद की नई दरें घोषित, दामों में बड़ा बदलाव",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-26",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/new-fertilizer-rates-announced-significant-change-in-prices/",
+      "important": false
+    },
     {
       "id": "9d4f3418",
       "title": "आज का गेहूं मंडी रेट (26 दिसंबर 2026)",
@@ -539,17 +550,6 @@
       "date": "2026-12-21",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/farmers-workshop-organized-by-gogawa-farmer-producer-company-2/",
-      "important": false
-    },
-    {
-      "id": "165b010f",
-      "title": "रायसेन : खेती के साथ खेत की मेड़ों पर फलदार एवं वानिकी वृक्ष लगाएं",
-      "summary": "रायसेन : खेती के साथ खेत की मेड़ों पर फलदार एवं वानिकी वृक्ष लगाएं",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-21",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/raisen-plant-fruit-bearing-and-forestry-trees-along-the-field-boundaries-alongside-your-crops/",
       "important": false
     }
   ]
