@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-27T05:09:08Z",
-  "new_count": 0,
+  "updated": "2026-12-27T12:55:12Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "7ca45b93",
+      "title": "कृषक कल्याण वर्ष 2026: विदिशा का KPI स्कोर चार माह में 17.75 अंक बढ़ा, प्रदेश में तीसरे स्थान पर पहुंचा जिला",
+      "summary": "कृषक कल्याण वर्ष 2026: विदिशा का KPI स्कोर चार माह में 17.75 अंक बढ़ा, प्रदेश में तीसरे स्थान पर पहुंचा जिला",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-27",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmer-welfare-year-2026-vidishas-kpi-score-increased-by-17-75-points-in-four-months-the-district-has-now-reached-the-third-position-in-the-state/",
+      "important": false
+    },
+    {
+      "id": "7f1eb715",
+      "title": "मध्यप्रदेश के 82 लाख किसानों के खातों में पहुंचे 1,700 करोड़ रुपये, मुख्यमंत्री किसान कल्याण योजना की 16वीं किस्त जारी",
+      "summary": "मध्यप्रदेश के 82 लाख किसानों के खातों में पहुंचे 1,700 करोड़ रुपये, मुख्यमंत्री किसान कल्याण योजना की 16वीं किस्त जारी",
+      "level": "state",
+      "category": "scheme",
+      "date": "2026-12-27",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/rs-1700-crore-transferred-to-the-accounts-of-8-2-million-farmers-in-madhya-pradesh-16th-installment-of-the-chief-ministers-farmer-welfare-scheme-mukhyamantri-kisan-kalyan-yojana-released/",
+      "important": false
+    },
+    {
+      "id": "db851181",
+      "title": "देश में गेहूं की बुवाई 7.64% घटी, 2017 के बाद सबसे निचले स्तर पर पहुंचा रकबा",
+      "summary": "देश में गेहूं की बुवाई 7.64% घटी, 2017 के बाद सबसे निचले स्तर पर पहुंचा रकबा",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-27",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/wheat-sowing-in-the-country-has-declined-by-7-64-the-area-under-cultivation-has-reached-its-lowest-level-since-2017/",
+      "important": false
+    },
+    {
+      "id": "97b13bd9",
+      "title": "खंडवा: रबी फसलों का बीमा 31 दिसंबर तक करा लें",
+      "summary": "खंडवा: रबी फसलों का बीमा 31 दिसंबर तक करा लें",
+      "level": "central",
+      "category": "insurance",
+      "date": "2026-12-27",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/khandwa-get-your-rabi-crops-insured-by-december-31/",
+      "important": true
+    },
+    {
+      "id": "8f5be00b",
+      "title": "खाद की आपूर्ति बनाए रखने के लिए भारत की नई रणनीति, जॉर्डन और मोरक्को से बढ़ाएगा आयात के विकल्प",
+      "summary": "खाद की आपूर्ति बनाए रखने के लिए भारत की नई रणनीति, जॉर्डन और मोरक्को से बढ़ाएगा आयात के विकल्प",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-27",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/indias-new-strategy-to-maintain-fertilizer-supply-to-expand-import-options-from-jordan-and-morocco/",
+      "important": false
+    },
+    {
+      "id": "b1b760af",
+      "title": "2026 में भारतीय कृषि की उपलब्धियां और चुनौतियां: 2027 में उत्पादन बढ़ाने के साथ फसल सुरक्षा पर रहेगा जोर",
+      "summary": "2026 में भारतीय कृषि की उपलब्धियां और चुनौतियां: 2027 में उत्पादन बढ़ाने के साथ फसल सुरक्षा पर रहेगा जोर",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-27",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/achievements-and-challenges-of-indian-agriculture-in-2026-focus-in-2027-to-be-on-increasing-production-and-crop-protection/",
+      "important": false
+    },
+    {
+      "id": "ab42b3bc",
+      "title": "बड़वानी : कृषक संगोष्ठी का आयोजन किया",
+      "summary": "बड़वानी : कृषक संगोष्ठी का आयोजन किया",
+      "level": "central",
+      "category": "scheme",
+      "date": "2026-12-27",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/barwani-a-farmers-seminar-was-organized/",
+      "important": false
+    },
+    {
+      "id": "505ebd5a",
+      "title": "किसान सप्ताह पर रिलायंस फाउंडेशन की पहल, आठ राज्यों की 500 से अधिक ग्राम पंचायतों के किसानों का सम्मान",
+      "summary": "किसान सप्ताह पर रिलायंस फाउंडेशन की पहल, आठ राज्यों की 500 से अधिक ग्राम पंचायतों के किसानों का सम्मान",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-27",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/reliance-foundations-initiative-during-farmers-week-honoring-farmers-from-over-500-village-panchayats-across-eight-states/",
+      "important": false
+    },
     {
       "id": "0aa7478f",
       "title": "खाद की नई दरें घोषित, दामों में बड़ा बदलाव",
@@ -462,94 +550,6 @@
       "date": "2026-12-22",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/national-news/maize-production-has-more-than-doubled-in-10-years-reaching-55-million-tonnes/",
-      "important": false
-    },
-    {
-      "id": "27a1cfa7",
-      "title": "देश में बागवानी उत्पादन 3,869 लाख टन पहुंचा, आंध्र प्रदेश में बनेगा ग्लोबल हॉर्टिकल्चर हब",
-      "summary": "देश में बागवानी उत्पादन 3,869 लाख टन पहुंचा, आंध्र प्रदेश में बनेगा ग्लोबल हॉर्टिकल्चर हब",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-22",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/horticultural-production-in-the-country-has-reached-386-9-lakh-tonnes-andhra-pradesh-to-become-a-global-horticulture-hub/",
-      "important": false
-    },
-    {
-      "id": "6c407c30",
-      "title": "24 दिसंबर को हैदराबाद जाएंगे कृषि मंत्री शिवराज सिंह चौहान, श्री अन्न और तिलहन अनुसंधान का लेंगे जायजा; किसानों और उद्यम",
-      "summary": "24 दिसंबर को हैदराबाद जाएंगे कृषि मंत्री शिवराज सिंह चौहान, श्री अन्न और तिलहन अनुसंधान का लेंगे जायजा; किसानों और उद्यमियों से करेंगे संवाद",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-22",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/agriculture-minister-shivraj-singh-chouhan-will-visit-hyderabad-on-december-24-he-will-review-research-on-shri-anna-millets-and-oilseeds-and-engage-in-discussions-with-farmers-and-entrepreneurs/",
-      "important": false
-    },
-    {
-      "id": "c2d45366",
-      "title": "देश में पहली बार खेत स्तर पर फसल बीमा का पायलट शुरू, मध्य प्रदेश समेत 4 राज्यों के 12 हजार किसान होंगे शामिल",
-      "summary": "देश में पहली बार खेत स्तर पर फसल बीमा का पायलट शुरू, मध्य प्रदेश समेत 4 राज्यों के 12 हजार किसान होंगे शामिल",
-      "level": "central",
-      "category": "insurance",
-      "date": "2026-12-22",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/pilot-project-for-farm-level-crop-insurance-launched-for-the-first-time-in-the-country-12000-farmers-across-4-states-including-madhya-pradesh-will-participate/",
-      "important": false
-    },
-    {
-      "id": "0505d9e0",
-      "title": "आज का मक्का मंडी रेट (21 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (21 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-21",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-21-2026/",
-      "important": false
-    },
-    {
-      "id": "7186c850",
-      "title": "आज का धान मंडी रेट (21 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (21 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-21",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-21-2026/",
-      "important": false
-    },
-    {
-      "id": "ff4c4bf5",
-      "title": "आज का सोयाबीन मंडी रेट (21 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (21 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-21",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-21-2026/",
-      "important": false
-    },
-    {
-      "id": "7e799cff",
-      "title": "मशरूम उत्पादन को उद्यमिता से जोड़ पुष्पक ने भरी उड़ान",
-      "summary": "मशरूम उत्पादन को उद्यमिता से जोड़ पुष्पक ने भरी उड़ान",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-21",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/pushpak-takes-flight-by-linking-mushroom-production-with-entrepreneurship/",
-      "important": false
-    },
-    {
-      "id": "ddcb8d99",
-      "title": "गोगांवा फार्मर प्रोड्यूसर कंपनी द्वारा किसान कार्यशाला आयोजित",
-      "summary": "गोगांवा फार्मर प्रोड्यूसर कंपनी द्वारा किसान कार्यशाला आयोजित",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-21",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-workshop-organized-by-gogawa-farmer-producer-company-2/",
       "important": false
     }
   ]
