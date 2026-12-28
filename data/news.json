@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-28T05:41:05Z",
-  "new_count": 5,
+  "updated": "2026-12-28T16:00:03Z",
+  "new_count": 2,
   "articles": [
+    {
+      "id": "9f631f3e",
+      "title": "वर्षांत समीक्षा 2026: कृषि में नवाचार और आत्मनिर्भरता का नया अध्याय, ICAR की उपलब्धियों से मजबूत हुई किसानों की समृद्धि",
+      "summary": "वर्षांत समीक्षा 2026: कृषि में नवाचार और आत्मनिर्भरता का नया अध्याय, ICAR की उपलब्धियों से मजबूत हुई किसानों की समृद्धि",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-28",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/uncategorized/year-end-review-2026-a-new-chapter-of-innovation-and-self-reliance-in-agriculture-farmers-prosperity-strengthened-by-icars-achievements/",
+      "important": false
+    },
+    {
+      "id": "e8b7bd72",
+      "title": "छिंदवाड़ा : 25 हितग्राहियों को मिली उन्नत नस्ल की मुर्रा भैंसें",
+      "summary": "छिंदवाड़ा : 25 हितग्राहियों को मिली उन्नत नस्ल की मुर्रा भैंसें",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-28",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/uncategorized/chhindwara-25-beneficiaries-receive-murrah-buffaloes-of-an-improved-breed/",
+      "important": false
+    },
     {
       "id": "3d4b27db",
       "title": "कृषि विभाग के मार्गदर्शन में प्राकृतिक खेती अपनाकर किसान ने बदली खेती की तस्वीर",
@@ -528,28 +550,6 @@
       "date": "2026-12-23",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/agar-malwa-jitendra-earns-an-annual-income-of-seven-lakh-rupees-from-his-vermicompost-unit/",
-      "important": false
-    },
-    {
-      "id": "db219b20",
-      "title": "सतना : बीज एवं फार्म विकास निगम का क्षेत्रीय कार्यालय नए कलेक्ट्रेट भवन में स्थानांतरित",
-      "summary": "सतना : बीज एवं फार्म विकास निगम का क्षेत्रीय कार्यालय नए कलेक्ट्रेट भवन में स्थानांतरित",
-      "level": "state",
-      "category": "general",
-      "date": "2026-12-23",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/satna-regional-office-of-the-seeds-and-farm-development-corporation-shifted-to-the-new-collectorate-building/",
-      "important": false
-    },
-    {
-      "id": "e597baeb",
-      "title": "फसल बीमा से संबंधित प्रकरण लंबित न रहें – कलेक्टर उज्जैन",
-      "summary": "फसल बीमा से संबंधित प्रकरण लंबित न रहें – कलेक्टर उज्जैन",
-      "level": "central",
-      "category": "insurance",
-      "date": "2026-12-23",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/ensure-no-cases-related-to-crop-insurance-remain-pending-collector-ujjain/",
       "important": false
     }
   ]
