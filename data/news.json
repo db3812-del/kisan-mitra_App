@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-27T21:59:49Z",
-  "new_count": 0,
+  "updated": "2026-12-28T05:41:05Z",
+  "new_count": 5,
   "articles": [
+    {
+      "id": "3d4b27db",
+      "title": "कृषि विभाग के मार्गदर्शन में प्राकृतिक खेती अपनाकर किसान ने बदली खेती की तस्वीर",
+      "summary": "कृषि विभाग के मार्गदर्शन में प्राकृतिक खेती अपनाकर किसान ने बदली खेती की तस्वीर",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-28",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/uncategorized/under-the-guidance-of-the-agriculture-department-a-farmer-has-transformed-the-agricultural-landscape-by-adopting-natural-farming/",
+      "important": false
+    },
+    {
+      "id": "5c9c07d6",
+      "title": "सूखे के बीच 38 करोड़ के उत्सव पर सियासी घमासान, CPI(M) ने तमिलनाडु सरकार से आयोजन रद्द करने को कहा",
+      "summary": "सूखे के बीच 38 करोड़ के उत्सव पर सियासी घमासान, CPI(M) ने तमिलनाडु सरकार से आयोजन रद्द करने को कहा",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-28",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/uncategorized/political-row-erupts-over-%e2%82%b938-crore-festival-amid-drought-cpim-asks-tamil-nadu-government-to-cancel-the-event/",
+      "important": false
+    },
+    {
+      "id": "0863f52b",
+      "title": "सोयाबीन के भाव 7400 रुपये तक पहुंचे, लेकिन सूखे ने किसानों की उम्मीदों पर फेरा पानी",
+      "summary": "सोयाबीन के भाव 7400 रुपये तक पहुंचे, लेकिन सूखे ने किसानों की उम्मीदों पर फेरा पानी",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-28",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/uncategorized/soybean-prices-reached-as-high-as-%e2%82%b97400-but-the-drought-dashed-the-farmers-hopes/",
+      "important": false
+    },
+    {
+      "id": "55868607",
+      "title": "हर जिले में खुलेंगी मछली हैचरी और स्मार्ट फिश पार्लर, मत्स्य पालन को मिलेगा बढ़ावा",
+      "summary": "हर जिले में खुलेंगी मछली हैचरी और स्मार्ट फिश पार्लर, मत्स्य पालन को मिलेगा बढ़ावा",
+      "level": "state",
+      "category": "insurance",
+      "date": "2026-12-28",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/uncategorized/fish-hatcheries-and-smart-fish-parlors-will-be-opened-in-every-district-giving-a-boost-to-fisheries/",
+      "important": false
+    },
+    {
+      "id": "03c0d993",
+      "title": "कृषि अनुसंधान में नवाचारों का साल बना 2026, हर एक रुपये के निवेश पर मिला 13.85 रुपये का प्रतिफल",
+      "summary": "कृषि अनुसंधान में नवाचारों का साल बना 2026, हर एक रुपये के निवेश पर मिला 13.85 रुपये का प्रतिफल",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-28",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/uncategorized/2026-proved-to-be-a-year-of-innovations-in-agricultural-research-yielding-a-return-of-%e2%82%b913-85-for-every-rupee-invested/",
+      "important": false
+    },
     {
       "id": "7ca45b93",
       "title": "कृषक कल्याण वर्ष 2026: विदिशा का KPI स्कोर चार माह में 17.75 अंक बढ़ा, प्रदेश में तीसरे स्थान पर पहुंचा जिला",
@@ -495,61 +550,6 @@
       "date": "2026-12-23",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/ensure-no-cases-related-to-crop-insurance-remain-pending-collector-ujjain/",
-      "important": false
-    },
-    {
-      "id": "189253db",
-      "title": "बालाघाट : ग्रीष्मकालीन धान की जगह लगाएं मूंग, उड़द और मक्का",
-      "summary": "बालाघाट : ग्रीष्मकालीन धान की जगह लगाएं मूंग, उड़द और मक्का",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-22",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/balaghat-cultivate-mung-bean-urad-bean-and-maize-instead-of-summer-paddy/",
-      "important": false
-    },
-    {
-      "id": "94b679e9",
-      "title": "देश का खाद्यान्न उत्पादन 378 मिलियन टन पहुंचा, चावल उत्पादन में भारत दुनिया में नंबर वन- कृषि मंत्री शिवराज सिंह",
-      "summary": "देश का खाद्यान्न उत्पादन 378 मिलियन टन पहुंचा, चावल उत्पादन में भारत दुनिया में नंबर वन- कृषि मंत्री शिवराज सिंह",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-22",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/the-countrys-food-grain-production-has-reached-378-million-tonnes-india-ranks-number-one-in-the-world-in-rice-production-agriculture-minister-shivraj-singh/",
-      "important": false
-    },
-    {
-      "id": "a78e4889",
-      "title": "तमिलनाडु को सूक्ष्म सिंचाई योजना के तहत मिले 3,229 करोड़ रुपये, 13.74 लाख हेक्टेयर में पहुंची सुविधा",
-      "summary": "तमिलनाडु को सूक्ष्म सिंचाई योजना के तहत मिले 3,229 करोड़ रुपये, 13.74 लाख हेक्टेयर में पहुंची सुविधा",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-22",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/tamil-nadu-receives-rs-3229-crore-under-the-micro-irrigation-scheme-facility-extended-to-13-74-lakh-hectares/",
-      "important": false
-    },
-    {
-      "id": "20b4717c",
-      "title": "वित्त वर्ष 2027 में धीमी पड़ सकती है ट्रैक्टर बिक्री की रफ्तार, ICRA ने जताई 1-4% ग्रोथ की उम्मीद",
-      "summary": "वित्त वर्ष 2027 में धीमी पड़ सकती है ट्रैक्टर बिक्री की रफ्तार, ICRA ने जताई 1-4% ग्रोथ की उम्मीद",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-22",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/tractor-sales-growth-may-slow-down-in-fy2027-icra-projects-1-4-growth/",
-      "important": false
-    },
-    {
-      "id": "fc0fb83e",
-      "title": "10 साल में दोगुने से ज्यादा हुआ मक्का उत्पादन, 550 लाख टन पहुंचा आंकड़ा",
-      "summary": "10 साल में दोगुने से ज्यादा हुआ मक्का उत्पादन, 550 लाख टन पहुंचा आंकड़ा",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-22",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/maize-production-has-more-than-doubled-in-10-years-reaching-55-million-tonnes/",
       "important": false
     }
   ]
