@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-28T16:00:03Z",
-  "new_count": 2,
+  "updated": "2026-12-29T01:39:11Z",
+  "new_count": 3,
   "articles": [
+    {
+      "id": "0e9238aa",
+      "title": "देश के 50 करोड़ लोगों को गरीबी से बाहर निकालने में पशुपालन और डेयरी क्षेत्र की अहम भूमिका: केंद्रीय मंत्री राजीव रंजन सि",
+      "summary": "देश के 50 करोड़ लोगों को गरीबी से बाहर निकालने में पशुपालन और डेयरी क्षेत्र की अहम भूमिका: केंद्रीय मंत्री राजीव रंजन सिंह",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/animal-husbandry-and-dairy-sector-play-an-important-role-in-bringing-50-crore-people-of-the-country-out-of-poverty-union-minister-rajiv-ranjan-singh/",
+      "important": false
+    },
+    {
+      "id": "0b991793",
+      "title": "पिज्जा, पास्ता और मोमोज में अपनाएं देसी मिर्च का स्वाद, पीएम मोदी ने स्वदेशी हॉट सॉस को बढ़ावा देने की अपील की",
+      "summary": "पिज्जा, पास्ता और मोमोज में अपनाएं देसी मिर्च का स्वाद, पीएम मोदी ने स्वदेशी हॉट सॉस को बढ़ावा देने की अपील की",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/add-a-touch-of-desi-indigenous-chili-flavor-to-your-pizza-pasta-and-momos-pm-modi-urges-the-promotion-of-homegrown-hot-sauces/",
+      "important": false
+    },
+    {
+      "id": "fb2ccb3d",
+      "title": "उर्वरक प्रबंधन में उत्कृष्ट प्रदर्शन के लिए विदिशा जिला सम्मानित",
+      "summary": "उर्वरक प्रबंधन में उत्कृष्ट प्रदर्शन के लिए विदिशा जिला सम्मानित",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/vidisha-district-honored-for-outstanding-performance-in-fertilizer-management/",
+      "important": false
+    },
     {
       "id": "9f631f3e",
       "title": "वर्षांत समीक्षा 2026: कृषि में नवाचार और आत्मनिर्भरता का नया अध्याय, ICAR की उपलब्धियों से मजबूत हुई किसानों की समृद्धि",
@@ -517,39 +550,6 @@
       "date": "2026-12-23",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/regular-consumption-of-millets-shri-anna-is-highly-beneficial-for-health-district-panchayat-president-smt-patel/",
-      "important": false
-    },
-    {
-      "id": "4f567cb1",
-      "title": "मिट्टी की सेहत और मृदा स्वास्थ्य कार्ड !",
-      "summary": "मिट्टी की सेहत और मृदा स्वास्थ्य कार्ड !",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-23",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/soil-health-and-soil-health-cards/",
-      "important": false
-    },
-    {
-      "id": "09de7265",
-      "title": "गुना में राष्ट्रीय किसान दिवस पर कृषक-वैज्ञानिक परिचर्चा आयोजित",
-      "summary": "गुना में राष्ट्रीय किसान दिवस पर कृषक-वैज्ञानिक परिचर्चा आयोजित",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-23",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmers-scientists-discussion-organized-in-guna-on-national-farmers-day/",
-      "important": false
-    },
-    {
-      "id": "34f66284",
-      "title": "आगर मालवा: वर्मी कम्पोस्ट यूनिट से जितेंद्र को हो रही सालाना सात लाख की आय",
-      "summary": "आगर मालवा: वर्मी कम्पोस्ट यूनिट से जितेंद्र को हो रही सालाना सात लाख की आय",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-23",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/agar-malwa-jitendra-earns-an-annual-income-of-seven-lakh-rupees-from-his-vermicompost-unit/",
       "important": false
     }
   ]
