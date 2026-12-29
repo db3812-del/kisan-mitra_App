@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-29T01:39:11Z",
-  "new_count": 3,
+  "updated": "2026-12-29T14:47:43Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "c659f52e",
+      "title": "मुक्त व्यापार समझौतों से भारतीय किसानों के लिए खुले वैश्विक बाजार के रास्ते: शिवराज सिंह चौहान",
+      "summary": "मुक्त व्यापार समझौतों से भारतीय किसानों के लिए खुले वैश्विक बाजार के रास्ते: शिवराज सिंह चौहान",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/free-trade-agreements-have-opened-up-global-market-avenues-for-indian-farmers-shivraj-singh-chouhan/",
+      "important": false
+    },
+    {
+      "id": "49df025d",
+      "title": "कृषक-वैज्ञानिक परिचर्चा में किसानों को दी गई उन्नत कृषि तकनीकों की जानकारी",
+      "summary": "कृषक-वैज्ञानिक परिचर्चा में किसानों को दी गई उन्नत कृषि तकनीकों की जानकारी",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/farmers-provided-with-information-on-advanced-agricultural-techniques-during-a-farmer-scientist-discussion/",
+      "important": false
+    },
+    {
+      "id": "fd070ee6",
+      "title": "श्रीश्री नैसर्गिक ने पेश किया जैविक उर्वरक ‘वरदान’, 14 लाभकारी सूक्ष्मजीवों से बढ़ेगी मिट्टी की सेहत",
+      "summary": "श्रीश्री नैसर्गिक ने पेश किया जैविक उर्वरक ‘वरदान’, 14 लाभकारी सूक्ष्मजीवों से बढ़ेगी मिट्टी की सेहत",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/sri-sri-naisargik-introduces-organic-fertilizer-vardan-14-beneficial-microorganisms-to-boost-soil-health/",
+      "important": false
+    },
+    {
+      "id": "2e6e995b",
+      "title": "आज का गेहूं मंडी रेट (29 दिसंबर 2026)",
+      "summary": "आज का गेहूं मंडी रेट (29 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-29-2026/",
+      "important": false
+    },
+    {
+      "id": "fb39c576",
+      "title": "आज का मक्का मंडी रेट (29 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (29 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-29-2026/",
+      "important": false
+    },
+    {
+      "id": "7d781aed",
+      "title": "आज का धान मंडी रेट (29 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (29 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-29-2026/",
+      "important": false
+    },
+    {
+      "id": "17aadc78",
+      "title": "आज का सोयाबीन मंडी रेट (29 दिसंबर 2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (29 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-market-rate-december-29-2026/",
+      "important": false
+    },
+    {
+      "id": "2b460486",
+      "title": "दालों के दाम में फिलहाल तेजी के आसार कम, बढ़ते आयात और कमजोर मांग से अरहर, उड़द और चना की कीमतों पर दबाव",
+      "summary": "दालों के दाम में फिलहाल तेजी के आसार कम, बढ़ते आयात और कमजोर मांग से अरहर, उड़द और चना की कीमतों पर दबाव",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-29",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/there-is-little-likelihood-of-a-rise-in-pulse-prices-for-now-increased-imports-and-weak-demand-are-exerting-downward-pressure-on-the-prices-of-arhar-pigeon-pea-urad-black-gram-and-chana-chickp/",
+      "important": false
+    },
     {
       "id": "0e9238aa",
       "title": "देश के 50 करोड़ लोगों को गरीबी से बाहर निकालने में पशुपालन और डेयरी क्षेत्र की अहम भूमिका: केंद्रीय मंत्री राजीव रंजन सि",
@@ -462,94 +550,6 @@
       "date": "2026-12-24",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/industry-news/dhanuka-agritech-celebrated-kisan-diwas-farmers-day-at-dart-sihol-as-part-of-an-initiative-to-transform-palwal-into-a-model-agricultural-district/",
-      "important": false
-    },
-    {
-      "id": "2549a199",
-      "title": "आज का सोयाबीन मंडी रेट (24 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (24 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-24",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-24-2026/",
-      "important": false
-    },
-    {
-      "id": "c7c6059d",
-      "title": "शहडोल : एसडीएम ने सर्वेयर से मौके पर कराया धान की गुणवत्ता का परीक्षण",
-      "summary": "शहडोल : एसडीएम ने सर्वेयर से मौके पर कराया धान की गुणवत्ता का परीक्षण",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-24",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/shahdol-sdm-gets-paddy-quality-tested-on-site-by-a-surveyor/",
-      "important": false
-    },
-    {
-      "id": "3c090ba6",
-      "title": "उमरिया: 15 बैगा हितग्राहियों को दुधारू पशु वितरित",
-      "summary": "उमरिया: 15 बैगा हितग्राहियों को दुधारू पशु वितरित",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-24",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/umaria-milch-animals-distributed-to-15-baiga-beneficiaries/",
-      "important": false
-    },
-    {
-      "id": "a53b1b43",
-      "title": "मुरैना : कृषक संगोष्ठी आयोजित",
-      "summary": "मुरैना : कृषक संगोष्ठी आयोजित",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-24",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/morena-farmers-seminar-organized/",
-      "important": false
-    },
-    {
-      "id": "f968b9e1",
-      "title": "25 दिसंबर को तेलंगाना दौरे पर रहेंगे केंद्रीय मंत्री शिवराज सिंह चौहान",
-      "summary": "25 दिसंबर को तेलंगाना दौरे पर रहेंगे केंद्रीय मंत्री शिवराज सिंह चौहान",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-24",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/union-minister-shivraj-singh-chouhan-will-be-on-a-visit-to-telangana-on-december-25/",
-      "important": false
-    },
-    {
-      "id": "47123ade",
-      "title": "आज का सोयाबीन मंडी रेट (23 दिसंबर2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (23 दिसंबर2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-23",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-23-2026/",
-      "important": false
-    },
-    {
-      "id": "ac5ac650",
-      "title": "राष्ट्रीय किसान दिवस पर किसान को मिला खास सम्मान, शिवराज सिंह चौहान ने अपनी कुर्सी पर बैठाकर पहनाई पगड़ी",
-      "summary": "राष्ट्रीय किसान दिवस पर किसान को मिला खास सम्मान, शिवराज सिंह चौहान ने अपनी कुर्सी पर बैठाकर पहनाई पगड़ी",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-23",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/farmer-got-special-honor-on-national-farmers-day-shivraj-singh-chouhan-made-him-sit-on-his-chair-and-wore-turban/",
-      "important": false
-    },
-    {
-      "id": "c7da8d7b",
-      "title": "श्री अन्न (मिलेट्स) का नियमित सेवन स्वास्थ्य के लिए अत्यंत उपयोगी-जिला पंचायत अध्यक्ष श्रीमति पटैल",
-      "summary": "श्री अन्न (मिलेट्स) का नियमित सेवन स्वास्थ्य के लिए अत्यंत उपयोगी-जिला पंचायत अध्यक्ष श्रीमति पटैल",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-23",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/regular-consumption-of-millets-shri-anna-is-highly-beneficial-for-health-district-panchayat-president-smt-patel/",
       "important": false
     }
   ]
