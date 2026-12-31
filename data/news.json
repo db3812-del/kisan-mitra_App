@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-31T05:47:18Z",
-  "new_count": 0,
+  "updated": "2026-12-31T14:10:09Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "783fe6e7",
+      "title": "आज का मक्का मंडी रेट (31 दिसंबर 2026)",
+      "summary": "आज का मक्का मंडी रेट (31 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-31",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-31-december-2026/",
+      "important": false
+    },
+    {
+      "id": "1c55fbe3",
+      "title": "आज का धान मंडी रेट (31 दिसंबर 2026)",
+      "summary": "आज का धान मंडी रेट (31 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-31",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-31-2026/",
+      "important": false
+    },
+    {
+      "id": "0e27c52a",
+      "title": "आज का सोयाबीन मंडी रेट (31 दिसंबर 2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (31 दिसंबर 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2026-12-31",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-31-2026/",
+      "important": false
+    },
+    {
+      "id": "74c6ad5f",
+      "title": "गन्ना किसानों को 430 के बजाय 200-225 रुपये प्रति क्विंटल मिले दाम, हरियाणा कृषि मंत्री ने किसान यूनियन को ठहराया जिम्मेद",
+      "summary": "गन्ना किसानों को 430 के बजाय 200-225 रुपये प्रति क्विंटल मिले दाम, हरियाणा कृषि मंत्री ने किसान यूनियन को ठहराया जिम्मेदार",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-31",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/sugarcane-farmers-received-rs-200-225-per-quintal-instead-of-rs-430-haryana-agriculture-minister-holds-farmers-union-responsible/",
+      "important": false
+    },
+    {
+      "id": "708fddd8",
+      "title": "केंद्र सरकार का बड़ा फैसला: 31 जुलाई 2027 तक कच्ची चीनी के आयात पर 100% बेसिक कस्टम ड्यूटी माफ",
+      "summary": "केंद्र सरकार का बड़ा फैसला: 31 जुलाई 2027 तक कच्ची चीनी के आयात पर 100% बेसिक कस्टम ड्यूटी माफ",
+      "level": "central",
+      "category": "general",
+      "date": "2026-12-31",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/major-decision-by-the-central-government-100-basic-customs-duty-on-raw-sugar-imports-waived-until-july-31-2027/",
+      "important": false
+    },
+    {
+      "id": "513fc138",
+      "title": "2027 में किसानों की बढ़ेंगी मुश्किलें? रबी की बुवाई घटी, अल-नीनो और पानी की कमी ने बढ़ाई चिंता",
+      "summary": "2027 में किसानों की बढ़ेंगी मुश्किलें? रबी की बुवाई घटी, अल-नीनो और पानी की कमी ने बढ़ाई चिंता",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-31",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/will-farmers-face-greater-hardships-in-2027-rabi-sowing-has-declined-while-el-nino-and-water-scarcity-have-fueled-concerns/",
+      "important": false
+    },
+    {
+      "id": "f65b5448",
+      "title": "भुली जलाशय भू अर्जन प्रक्रिया पर जन सुनवाई में आपत्ति दर्ज़ कराई",
+      "summary": "भुली जलाशय भू अर्जन प्रक्रिया पर जन सुनवाई में आपत्ति दर्ज़ कराई",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-31",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/objections-were-raised-during-the-public-hearing-on-the-land-acquisition-process-for-the-bhuli-reservoir/",
+      "important": false
+    },
+    {
+      "id": "5f0bfae5",
+      "title": "किसानों और उपभोक्ताओं के बीच कीमतों का अंतर कम करने के लिए कृषि मंत्रालय ने बनाई कमेटी, दो महीने में देगी रिपोर्ट",
+      "summary": "किसानों और उपभोक्ताओं के बीच कीमतों का अंतर कम करने के लिए कृषि मंत्रालय ने बनाई कमेटी, दो महीने में देगी रिपोर्ट",
+      "level": "central",
+      "category": "price",
+      "date": "2026-12-31",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/the-ministry-of-agriculture-has-set-up-a-committee-to-reduce-the-price-gap-between-farmers-and-consumers-it-will-submit-its-report-within-two-months/",
+      "important": false
+    },
     {
       "id": "639a5b37",
       "title": "इफको ने देवास केवीके में किया कृषक प्रशिक्षण",
@@ -462,94 +550,6 @@
       "date": "2026-12-26",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/guna-collector-inspected-onion-and-garlic-cultivation/",
-      "important": false
-    },
-    {
-      "id": "62288c06",
-      "title": "खाद सब्सिडी का बजट दिसंबर में ही खत्म, सरकार को देने पड़े 21,800 करोड़ रुपये अतिरिक्त",
-      "summary": "खाद सब्सिडी का बजट दिसंबर में ही खत्म, सरकार को देने पड़े 21,800 करोड़ रुपये अतिरिक्त",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/fertilizer-subsidy-budget-exhausted-by-december-government-had-to-provide-an-additional-rs-21800-crore/",
-      "important": false
-    },
-    {
-      "id": "f4caba20",
-      "title": "₹12-14 किलो बिक रहा प्याज, लागत निकालना भी मुश्किल; महाराष्ट्र के किसानों सरकार को राज्यव्यापी आंदोलन की दी चेतावनी",
-      "summary": "₹12-14 किलो बिक रहा प्याज, लागत निकालना भी मुश्किल; महाराष्ट्र के किसानों सरकार को राज्यव्यापी आंदोलन की दी चेतावनी",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/onions-are-selling-for-%e2%82%b912-14-per-kg-making-it-difficult-even-to-recover-production-costs-farmers-in-maharashtra-have-warned-the-government-of-a-state-wide-agitation/",
-      "important": false
-    },
-    {
-      "id": "72de39e5",
-      "title": "कर्नाटक में किसानों को बड़ी राहत, सरकार लगाएगी 5,600 बोरवेल; सूखे से प्रभावित किसानों को मिलेगा फायदा",
-      "summary": "कर्नाटक में किसानों को बड़ी राहत, सरकार लगाएगी 5,600 बोरवेल; सूखे से प्रभावित किसानों को मिलेगा फायदा",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/major-relief-for-farmers-in-karnataka-government-to-install-5600-borewells-drought-affected-farmers-to-benefit/",
-      "important": false
-    },
-    {
-      "id": "a1814555",
-      "title": "झींगा और खारे पानी में मछली पालन करने वाले किसानों के लिए ऑनलाइन पोर्टल शुरू, 30 दिन में मिलेगा रजिस्ट्रेशन",
-      "summary": "झींगा और खारे पानी में मछली पालन करने वाले किसानों के लिए ऑनलाइन पोर्टल शुरू, 30 दिन में मिलेगा रजिस्ट्रेशन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/online-portal-launched-for-shrimp-and-saltwater-fish-farmers-registration-to-be-provided-within-30-days/",
-      "important": false
-    },
-    {
-      "id": "ddcd2408",
-      "title": "फलों को पकाने वाले केमिकल एथेफोन पर बढ़ी सख्ती, आयात नियमों और इस्तेमाल को लेकर कानूनी जांच",
-      "summary": "फलों को पकाने वाले केमिकल एथेफोन पर बढ़ी सख्ती, आयात नियमों और इस्तेमाल को लेकर कानूनी जांच",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/stricter-controls-on-ethephon-a-chemical-used-to-ripen-fruits-with-legal-scrutiny-underway-regarding-import-regulations-and-its-usage/",
-      "important": false
-    },
-    {
-      "id": "5714e16b",
-      "title": "हरदा : जिला पंचायत सीईओ ने किया गौ संवर्धन इकाई का अवलोकन",
-      "summary": "हरदा : जिला पंचायत सीईओ ने किया गौ संवर्धन इकाई का अवलोकन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/harda-district-panchayat-ceo-inspects-cattle-development-unit/",
-      "important": false
-    },
-    {
-      "id": "5251f15e",
-      "title": "गुना : राष्ट्रीय किसान दिवस पर कृषक-वैज्ञानिक परिचर्चा आयोजित",
-      "summary": "गुना : राष्ट्रीय किसान दिवस पर कृषक-वैज्ञानिक परिचर्चा आयोजित",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/guna-farmer-scientist-discussion-held-on-national-farmers-day/",
-      "important": false
-    },
-    {
-      "id": "635ee528",
-      "title": "मछली उत्पादन में भारत की रफ्तार तेज, 12 साल में दोगुने से ज्यादा हुआ उत्पादन",
-      "summary": "मछली उत्पादन में भारत की रफ्तार तेज, 12 साल में दोगुने से ज्यादा हुआ उत्पादन",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-25",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/indias-fish-production-is-growing-rapidly-output-has-more-than-doubled-in-12-years/",
       "important": false
     }
   ]
