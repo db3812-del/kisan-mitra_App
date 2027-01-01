@@ -1,7 +1,95 @@
 {
-  "updated": "2027-01-01T06:08:26Z",
-  "new_count": 0,
+  "updated": "2027-01-01T19:39:24Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "1ac6ff1a",
+      "title": "राजस्थान की हर ग्राम पंचायत में खुलेंगे कृषि मशीनरी किराया केंद्र, किसानों को किराए पर मिलेंगे ट्रैक्टर और आधुनिक उपकरण",
+      "summary": "राजस्थान की हर ग्राम पंचायत में खुलेंगे कृषि मशीनरी किराया केंद्र, किसानों को किराए पर मिलेंगे ट्रैक्टर और आधुनिक उपकरण",
+      "level": "central",
+      "category": "general",
+      "date": "2027-01-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/agricultural-machinery-rental-centers-will-be-opened-in-every-gram-panchayat-in-rajasthan-farmers-will-be-able-to-rent-tractors-and-modern-equipment/",
+      "important": false
+    },
+    {
+      "id": "144cc657",
+      "title": "कटनी: किनोवा और चिया की खेती को बढ़ावा देने की पहल",
+      "summary": "कटनी: किनोवा और चिया की खेती को बढ़ावा देने की पहल",
+      "level": "central",
+      "category": "general",
+      "date": "2027-01-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/katni-an-initiative-to-promote-the-cultivation-of-quinoa-and-chia/",
+      "important": false
+    },
+    {
+      "id": "04a133d7",
+      "title": "कटनी : अरहर की धारवाड़ पद्धति का दिया तकनीकी प्रशिक्षण",
+      "summary": "कटनी : अरहर की धारवाड़ पद्धति का दिया तकनीकी प्रशिक्षण",
+      "level": "central",
+      "category": "general",
+      "date": "2027-01-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/katni-technical-training-provided-on-the-dharwad-method-for-pigeon-pea-arhar-cultivation/",
+      "important": false
+    },
+    {
+      "id": "c52d4667",
+      "title": "महिंद्रा फार्म इक्विपमेंट बिजनेस ने दिसंबर 2026 में 24,850 ट्रैक्टर बेचे",
+      "summary": "महिंद्रा फार्म इक्विपमेंट बिजनेस ने दिसंबर 2026 में 24,850 ट्रैक्टर बेचे",
+      "level": "central",
+      "category": "general",
+      "date": "2027-01-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/agriculture-machinery/mahindras-farm-equipment-business-sold-24850-tractors-in-december-2026/",
+      "important": false
+    },
+    {
+      "id": "673e7aba",
+      "title": "नरसिंहपुर : धान खरीदी के लिए 9 केंद्र निर्धारित",
+      "summary": "नरसिंहपुर : धान खरीदी के लिए 9 केंद्र निर्धारित",
+      "level": "central",
+      "category": "price",
+      "date": "2027-01-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/narsinghpur-9-centers-designated-for-paddy-procurement/",
+      "important": false
+    },
+    {
+      "id": "c7abf420",
+      "title": "डिंडोरी: ग्रामीण युवा कृषकों के लिए निःशुल्क कौशल विकास प्रशिक्षण",
+      "summary": "डिंडोरी: ग्रामीण युवा कृषकों के लिए निःशुल्क कौशल विकास प्रशिक्षण",
+      "level": "state",
+      "category": "scheme",
+      "date": "2027-01-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/dindori-free-skill-development-training-for-rural-young-farmers/",
+      "important": false
+    },
+    {
+      "id": "21b9f67f",
+      "title": "मंडला : धान उपार्जन केंद्र में अनियमितता पर दो सर्वेयरों की सेवाएं समाप्त",
+      "summary": "मंडला : धान उपार्जन केंद्र में अनियमितता पर दो सर्वेयरों की सेवाएं समाप्त",
+      "level": "central",
+      "category": "general",
+      "date": "2027-01-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/mandla-services-of-two-surveyors-terminated-over-irregularities-at-paddy-procurement-center/",
+      "important": false
+    },
+    {
+      "id": "f2ee494e",
+      "title": "खेती से ज्यादा पशुपालन और मत्स्य पालन ने बढ़ाई कृषि क्षेत्र की रफ्तार, 10 साल में 3.89% रही विकास दर",
+      "summary": "खेती से ज्यादा पशुपालन और मत्स्य पालन ने बढ़ाई कृषि क्षेत्र की रफ्तार, 10 साल में 3.89% रही विकास दर",
+      "level": "central",
+      "category": "general",
+      "date": "2027-01-01",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/livestock-and-fisheries-have-driven-the-growth-of-the-agricultural-sector-more-than-crop-farming-with-a-growth-rate-of-3-89-over-the-last-10-years/",
+      "important": false
+    },
     {
       "id": "783fe6e7",
       "title": "आज का मक्का मंडी रेट (31 दिसंबर 2026)",
@@ -462,94 +550,6 @@
       "date": "2026-12-27",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/news/reliance-foundations-initiative-during-farmers-week-honoring-farmers-from-over-500-village-panchayats-across-eight-states/",
-      "important": false
-    },
-    {
-      "id": "0aa7478f",
-      "title": "खाद की नई दरें घोषित, दामों में बड़ा बदलाव",
-      "summary": "खाद की नई दरें घोषित, दामों में बड़ा बदलाव",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/new-fertilizer-rates-announced-significant-change-in-prices/",
-      "important": false
-    },
-    {
-      "id": "9d4f3418",
-      "title": "आज का गेहूं मंडी रेट (26 दिसंबर 2026)",
-      "summary": "आज का गेहूं मंडी रेट (26 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-december-26-2026/",
-      "important": false
-    },
-    {
-      "id": "dd1958c7",
-      "title": "आज का मक्का मंडी रेट (26 दिसंबर 2026)",
-      "summary": "आज का मक्का मंडी रेट (26 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-december-26-2026/",
-      "important": false
-    },
-    {
-      "id": "d2a9d4cc",
-      "title": "आज का सोयाबीन मंडी रेट (26 दिसंबर 2026)",
-      "summary": "आज का सोयाबीन मंडी रेट (26 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-december-26-2026/",
-      "important": false
-    },
-    {
-      "id": "c007d456",
-      "title": "आज का धान मंडी रेट (26 दिसंबर 2026)",
-      "summary": "आज का धान मंडी रेट (26 दिसंबर 2026)",
-      "level": "central",
-      "category": "market",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-december-26-2026/",
-      "important": false
-    },
-    {
-      "id": "6ee3723e",
-      "title": "भोपाल : कृषि एवं संबद्ध विभागों की संयुक्त समीक्षा बैठक आयोजित",
-      "summary": "भोपाल : कृषि एवं संबद्ध विभागों की संयुक्त समीक्षा बैठक आयोजित",
-      "level": "state",
-      "category": "general",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/bhopal-joint-review-meeting-of-agriculture-and-allied-departments-held/",
-      "important": false
-    },
-    {
-      "id": "3377f771",
-      "title": "शिवपुरी में एकीकृत नाशीजीव प्रबंधन प्रशिक्षण संपन्न",
-      "summary": "शिवपुरी में एकीकृत नाशीजीव प्रबंधन प्रशिक्षण संपन्न",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/integrated-pest-management-training-concludes-in-shivpuri/",
-      "important": false
-    },
-    {
-      "id": "e32a4261",
-      "title": "गुना कलेक्टर ने प्याज-लहसुन की खेती का किया निरीक्षण",
-      "summary": "गुना कलेक्टर ने प्याज-लहसुन की खेती का किया निरीक्षण",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-26",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/guna-collector-inspected-onion-and-garlic-cultivation/",
       "important": false
     }
   ]
