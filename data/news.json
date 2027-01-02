@@ -1,7 +1,95 @@
 {
-  "updated": "2027-01-02T05:37:51Z",
-  "new_count": 0,
+  "updated": "2027-01-02T13:20:37Z",
+  "new_count": 8,
   "articles": [
+    {
+      "id": "0353076a",
+      "title": "रजनीश पांडेय बने इफको ई-बाजार के नए CEO",
+      "summary": "रजनीश पांडेय बने इफको ई-बाजार के नए CEO",
+      "level": "central",
+      "category": "market",
+      "date": "2027-01-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/national-news/rajnish-pandey-appointed-as-the-new-ceo-of-iffco-e-bazar/",
+      "important": false
+    },
+    {
+      "id": "9384fb36",
+      "title": "आज का गेहूं मंडी रेट (02 जनवरी 2026)",
+      "summary": "आज का गेहूं मंडी रेट (02 जनवरी 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2027-01-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-wheat-mandi-rate-02-january-2026/",
+      "important": false
+    },
+    {
+      "id": "7e5a0c4a",
+      "title": "आज का मक्का मंडी रेट (02 जनवरी 2026)",
+      "summary": "आज का मक्का मंडी रेट (02 जनवरी 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2027-01-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-maize-market-rate-january-02-2026/",
+      "important": false
+    },
+    {
+      "id": "b71d59c9",
+      "title": "आज का धान मंडी रेट (02 जनवरी 2026)",
+      "summary": "आज का धान मंडी रेट (02 जनवरी 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2027-01-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-paddy-mandi-rates-january-02-2026/",
+      "important": false
+    },
+    {
+      "id": "8ce4cf03",
+      "title": "नर्मदापुरम कलेक्टर ने एपीसी बैठक से संबंधित विषयों की समीक्षा की",
+      "summary": "नर्मदापुरम कलेक्टर ने एपीसी बैठक से संबंधित विषयों की समीक्षा की",
+      "level": "central",
+      "category": "scheme",
+      "date": "2027-01-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/the-narmadapuram-collector-reviewed-matters-related-to-the-apc-meeting/",
+      "important": false
+    },
+    {
+      "id": "f5b456dd",
+      "title": "आज का सोयाबीन मंडी रेट (02 जनवरी 2026)",
+      "summary": "आज का सोयाबीन मंडी रेट (02 जनवरी 2026)",
+      "level": "central",
+      "category": "market",
+      "date": "2027-01-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/mandi-rate/todays-soybean-mandi-rate-january-02-2026/",
+      "important": false
+    },
+    {
+      "id": "118b271d",
+      "title": "नर्मदा नगर : कृषि एवं राजस्व विभाग की संयुक्त टीम ने खाद दुकानों का किया औचक निरीक्षण",
+      "summary": "नर्मदा नगर : कृषि एवं राजस्व विभाग की संयुक्त टीम ने खाद दुकानों का किया औचक निरीक्षण",
+      "level": "central",
+      "category": "general",
+      "date": "2027-01-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/narmada-nagar-a-joint-team-from-the-agriculture-and-revenue-departments-conducted-surprise-inspections-of-fertilizer-shops/",
+      "important": false
+    },
+    {
+      "id": "56b0113b",
+      "title": "आत्मा योजना अंतर्गत मल्चिंग विधि से आलू की उन्नत खेती का प्रदर्शन",
+      "summary": "आत्मा योजना अंतर्गत मल्चिंग विधि से आलू की उन्नत खेती का प्रदर्शन",
+      "level": "central",
+      "category": "scheme",
+      "date": "2027-01-02",
+      "source": "Krishak Jagat",
+      "link": "https://www.krishakjagat.org/news/demonstration-of-advanced-potato-cultivation-using-the-mulching-method-under-the-atma-scheme/",
+      "important": false
+    },
     {
       "id": "1ac6ff1a",
       "title": "राजस्थान की हर ग्राम पंचायत में खुलेंगे कृषि मशीनरी किराया केंद्र, किसानों को किराए पर मिलेंगे ट्रैक्टर और आधुनिक उपकरण",
@@ -462,94 +550,6 @@
       "date": "2026-12-28",
       "source": "Krishak Jagat",
       "link": "https://www.krishakjagat.org/uncategorized/2026-proved-to-be-a-year-of-innovations-in-agricultural-research-yielding-a-return-of-%e2%82%b913-85-for-every-rupee-invested/",
-      "important": false
-    },
-    {
-      "id": "7ca45b93",
-      "title": "कृषक कल्याण वर्ष 2026: विदिशा का KPI स्कोर चार माह में 17.75 अंक बढ़ा, प्रदेश में तीसरे स्थान पर पहुंचा जिला",
-      "summary": "कृषक कल्याण वर्ष 2026: विदिशा का KPI स्कोर चार माह में 17.75 अंक बढ़ा, प्रदेश में तीसरे स्थान पर पहुंचा जिला",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/farmer-welfare-year-2026-vidishas-kpi-score-increased-by-17-75-points-in-four-months-the-district-has-now-reached-the-third-position-in-the-state/",
-      "important": false
-    },
-    {
-      "id": "7f1eb715",
-      "title": "मध्यप्रदेश के 82 लाख किसानों के खातों में पहुंचे 1,700 करोड़ रुपये, मुख्यमंत्री किसान कल्याण योजना की 16वीं किस्त जारी",
-      "summary": "मध्यप्रदेश के 82 लाख किसानों के खातों में पहुंचे 1,700 करोड़ रुपये, मुख्यमंत्री किसान कल्याण योजना की 16वीं किस्त जारी",
-      "level": "state",
-      "category": "scheme",
-      "date": "2026-12-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/rs-1700-crore-transferred-to-the-accounts-of-8-2-million-farmers-in-madhya-pradesh-16th-installment-of-the-chief-ministers-farmer-welfare-scheme-mukhyamantri-kisan-kalyan-yojana-released/",
-      "important": false
-    },
-    {
-      "id": "db851181",
-      "title": "देश में गेहूं की बुवाई 7.64% घटी, 2017 के बाद सबसे निचले स्तर पर पहुंचा रकबा",
-      "summary": "देश में गेहूं की बुवाई 7.64% घटी, 2017 के बाद सबसे निचले स्तर पर पहुंचा रकबा",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/wheat-sowing-in-the-country-has-declined-by-7-64-the-area-under-cultivation-has-reached-its-lowest-level-since-2017/",
-      "important": false
-    },
-    {
-      "id": "97b13bd9",
-      "title": "खंडवा: रबी फसलों का बीमा 31 दिसंबर तक करा लें",
-      "summary": "खंडवा: रबी फसलों का बीमा 31 दिसंबर तक करा लें",
-      "level": "central",
-      "category": "insurance",
-      "date": "2026-12-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/khandwa-get-your-rabi-crops-insured-by-december-31/",
-      "important": true
-    },
-    {
-      "id": "8f5be00b",
-      "title": "खाद की आपूर्ति बनाए रखने के लिए भारत की नई रणनीति, जॉर्डन और मोरक्को से बढ़ाएगा आयात के विकल्प",
-      "summary": "खाद की आपूर्ति बनाए रखने के लिए भारत की नई रणनीति, जॉर्डन और मोरक्को से बढ़ाएगा आयात के विकल्प",
-      "level": "central",
-      "category": "price",
-      "date": "2026-12-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/indias-new-strategy-to-maintain-fertilizer-supply-to-expand-import-options-from-jordan-and-morocco/",
-      "important": false
-    },
-    {
-      "id": "b1b760af",
-      "title": "2026 में भारतीय कृषि की उपलब्धियां और चुनौतियां: 2027 में उत्पादन बढ़ाने के साथ फसल सुरक्षा पर रहेगा जोर",
-      "summary": "2026 में भारतीय कृषि की उपलब्धियां और चुनौतियां: 2027 में उत्पादन बढ़ाने के साथ फसल सुरक्षा पर रहेगा जोर",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/national-news/achievements-and-challenges-of-indian-agriculture-in-2026-focus-in-2027-to-be-on-increasing-production-and-crop-protection/",
-      "important": false
-    },
-    {
-      "id": "ab42b3bc",
-      "title": "बड़वानी : कृषक संगोष्ठी का आयोजन किया",
-      "summary": "बड़वानी : कृषक संगोष्ठी का आयोजन किया",
-      "level": "central",
-      "category": "scheme",
-      "date": "2026-12-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/barwani-a-farmers-seminar-was-organized/",
-      "important": false
-    },
-    {
-      "id": "505ebd5a",
-      "title": "किसान सप्ताह पर रिलायंस फाउंडेशन की पहल, आठ राज्यों की 500 से अधिक ग्राम पंचायतों के किसानों का सम्मान",
-      "summary": "किसान सप्ताह पर रिलायंस फाउंडेशन की पहल, आठ राज्यों की 500 से अधिक ग्राम पंचायतों के किसानों का सम्मान",
-      "level": "central",
-      "category": "general",
-      "date": "2026-12-27",
-      "source": "Krishak Jagat",
-      "link": "https://www.krishakjagat.org/news/reliance-foundations-initiative-during-farmers-week-honoring-farmers-from-over-500-village-panchayats-across-eight-states/",
       "important": false
     }
   ]
